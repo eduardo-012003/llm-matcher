@@ -1,0 +1,27 @@
+[project]
+name = "schema-matching-tool"
+version = "0.1.0"
+description = "Match database schemas with three LLM APIs and score them against a ground-truth dataset."
+readme = "README.md"
+authors = [
+    { name = "Eduardo S." }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+]
+
+[project.scripts]
+schema-match = "schema_matching_tool.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
