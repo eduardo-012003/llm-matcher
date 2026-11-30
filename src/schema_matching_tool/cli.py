@@ -67,7 +67,7 @@ def _parser() -> argparse.ArgumentParser:
 
     match = sub.add_parser("match", help="Match one case with one provider")
     match.add_argument("--case", required=True, help="Bundled case id or path to a case JSON file")
-    match.add_argument("--provider", default="baseline", help="baseline, openai, anthropic, or gemini")
+    match.add_argument("--provider", default="baseline", help="baseline, openai, anthropic, gemini, or groq")
     match.add_argument("--model", help="Override the model id for an LLM provider")
     match.add_argument("--timeout", type=float, default=90)
     match.add_argument("--output", type=Path, help="Write the prediction JSON to this path")

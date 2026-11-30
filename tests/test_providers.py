@@ -10,6 +10,8 @@ from schema_matching_tool.providers.anthropic import AnthropicProvider
 from schema_matching_tool.providers.chat import ProviderError
 from schema_matching_tool.providers.factory import MissingCredential, build_provider
 from schema_matching_tool.providers.gemini import GeminiProvider
+from schema_matching_tool.providers.groq import GroqProvider
+from schema_matching_tool.providers.http import RateLimited
 from schema_matching_tool.providers.openai import OpenAIProvider
 
 CASE = bundled_cases()[0]
@@ -79,6 +81,34 @@ def test_gemini_sends_the_key_as_a_header() -> None:
     provider = GeminiProvider("gem-test", "gemini-test", client=httpx.Client(transport=httpx.MockTransport(handler)))
     result = provider.match(CASE)
     assert result.matches[0].confidence == 0.95
+
+
+def test_groq_uses_its_openai_compatible_endpoint() -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert str(request.url) == "https://api.groq.com/openai/v1/chat/completions"
+        assert request.headers["authorization"] == "Bearer gsk-test"
+        body = json.loads(request.content)
+        assert body["model"] == "openai/gpt-oss-120b"
+        assert body["reasoning_effort"] == "low"
+        return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(MAPPING)}}]})
+
+    provider = build_provider(
+        "groq",
+        env={"GROQ_API_KEY": "gsk-test"},
+        client=httpx.Client(transport=httpx.MockTransport(handler)),
+    )
+    assert isinstance(provider, GroqProvider)
+    assert provider.match(CASE).pairs() == {("customers.email", "party.email_address")}
+
+
+def test_rate_limit_carries_retry_after() -> None:
+    def handler(_request: httpx.Request) -> httpx.Response:
+        return httpx.Response(429, headers={"retry-after": "7"}, json={"error": {"message": "slow down"}})
+
+    provider = GroqProvider("gsk-test", client=httpx.Client(transport=httpx.MockTransport(handler)))
+    with pytest.raises(RateLimited) as caught:
+        provider.match(CASE)
+    assert caught.value.retry_after == 7.0
 
 
 def test_http_error_includes_the_provider_message() -> None:

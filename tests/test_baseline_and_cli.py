@@ -35,17 +35,19 @@ def test_cli_evaluate_baseline(capsys) -> None:
     assert "macro" in output
 
 
-def test_cli_evaluate_all_skips_missing_keys(capsys, monkeypatch) -> None:
-    for name in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY", "GEMINI_API_KEY", "GOOGLE_API_KEY"):
+def test_cli_evaluate_all_skips_missing_keys(capsys, monkeypatch, tmp_path) -> None:
+    monkeypatch.chdir(tmp_path)
+    for name in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY", "GEMINI_API_KEY", "GOOGLE_API_KEY", "GROQ_API_KEY"):
         monkeypatch.delenv(name, raising=False)
     assert main(["evaluate", "--provider", "all", "--json"]) == 0
     captured = capsys.readouterr()
     assert "skipping openai" in captured.err
     assert "skipping anthropic" in captured.err
     assert "skipping gemini" in captured.err
+    assert "skipping groq" in captured.err
     payload = json.loads(captured.out)
     names = [item["provider"] for item in payload["providers"]]
-    assert names == ["baseline", "openai", "anthropic", "gemini"]
+    assert names == ["baseline", "openai", "anthropic", "gemini", "groq"]
     assert "f1" in payload["providers"][0]["macro"]
 
 
@@ -53,6 +55,7 @@ def test_cli_match_unknown_case() -> None:
     assert main(["match", "--case", "does-not-exist", "--provider", "baseline"]) == 1
 
 
-def test_cli_explicit_provider_without_a_key(monkeypatch) -> None:
+def test_cli_explicit_provider_without_a_key(monkeypatch, tmp_path) -> None:
+    monkeypatch.chdir(tmp_path)
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
     assert main(["match", "--case", "ecommerce", "--provider", "openai"]) == 2

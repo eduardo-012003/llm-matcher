@@ -12,13 +12,15 @@ from schema_matching_tool.providers.baseline import BaselineProvider
 from schema_matching_tool.providers.chat import ProviderError
 from schema_matching_tool.providers.gemini import DEFAULT_MODEL as GEMINI_MODEL
 from schema_matching_tool.providers.gemini import GeminiProvider
+from schema_matching_tool.providers.groq import DEFAULT_MODEL as GROQ_MODEL
+from schema_matching_tool.providers.groq import GroqProvider
 from schema_matching_tool.providers.openai import DEFAULT_MODEL as OPENAI_MODEL
 from schema_matching_tool.providers.openai import OpenAIProvider
 
-LLM_PROVIDERS = ("openai", "anthropic", "gemini")
+LLM_PROVIDERS = ("openai", "anthropic", "gemini", "groq")
 ALL_PROVIDERS = ("baseline", *LLM_PROVIDERS)
 
-Provider = BaselineProvider | OpenAIProvider | AnthropicProvider | GeminiProvider
+Provider = BaselineProvider | OpenAIProvider | AnthropicProvider | GeminiProvider | GroqProvider
 
 
 class MissingCredential(ProviderError):
@@ -74,6 +76,13 @@ def build_provider(
             client=client,
             timeout=timeout,
         )
+    if name == "groq":
+        return GroqProvider(
+            _require_key(name, values),
+            model or values.get("GROQ_MODEL") or GROQ_MODEL,
+            client=client,
+            timeout=timeout,
+        )
     known = ", ".join(ALL_PROVIDERS)
     raise ProviderError(f"Unknown provider {name!r}. Choose from: {known}")
 
@@ -96,4 +105,5 @@ def _env_var(name: str) -> str:
         "openai": "OPENAI_API_KEY",
         "anthropic": "ANTHROPIC_API_KEY",
         "gemini": "GEMINI_API_KEY",
+        "groq": "GROQ_API_KEY",
     }[name]

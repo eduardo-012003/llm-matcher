@@ -11,9 +11,10 @@ Each provider gets the same instructions. A match is a one-to-one pair of column
 | `openai` | [Chat Completions](https://api.openai.com/v1/chat/completions) | `OPENAI_API_KEY` | `gpt-4.1-mini` |
 | `anthropic` | [Messages](https://api.anthropic.com/v1/messages) | `ANTHROPIC_API_KEY` | `claude-sonnet-4-5` |
 | `gemini` | [generateContent](https://generativelanguage.googleapis.com/v1beta/models) | `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) | `gemini-2.5-flash` |
+| `groq` | [OpenAI-compatible Chat Completions](https://api.groq.com/openai/v1/chat/completions) | `GROQ_API_KEY` | `openai/gpt-oss-120b` |
 | `baseline` | none | none | name similarity only |
 
-Override a model with `OPENAI_MODEL`, `ANTHROPIC_MODEL`, `GEMINI_MODEL`, or pass `--model` when you run a single provider. Keys are read from the environment or a `.env` file in the working directory. They are sent as request headers and are not written into reports.
+Override a model with `OPENAI_MODEL`, `ANTHROPIC_MODEL`, `GEMINI_MODEL`, `GROQ_MODEL`, or pass `--model` when you run a single provider. Keys are read from the environment or a `.env` file in the working directory. They are sent as request headers and are not written into reports.
 
 `baseline` is a deterministic lexical matcher (token overlap, a short abbreviation list such as `qty`/`quantity`, and compatible types). It keeps a pair when the score is at least 0.40. It is there so you can check the metrics before spending API calls. Renames such as `customer_id` → `party_id` are left for the models.
 
@@ -112,6 +113,18 @@ Bundled cases live in `src/schema_matching_tool/data/ground_truth/`. A case file
 Ground truth is one-to-one: a column may appear on only one side of `matches`, and both ids must exist. Table and column names cannot contain `.`. `samples` is optional and is included in the prompt.
 
 Add a file under that directory, or point `--data` at your own directory. `uv run pytest` checks that the bundled files are valid and that precision, recall, and F1 behave on known pairs. The LLM clients are tested with recorded HTTP responses, so the suite does not call the network.
+
+## SOTAB-SM benchmark
+
+`benchmarks/sotab_sm.py` scores Gemini and Groq on the test split of [WDC SOTAB-SM](https://webdatacommons.org/structureddata/smb/) (100-table variant) next to COMA, Cupid, and Jaccard-Levenshtein from [Valentine](https://github.com/delftdata/valentine). SOTAB-SM tables have no column headers, so columns are identified by position and matched on their values. Each method runs once per table pair, and precision, recall, and F1 are computed over the 1,522 labeled candidate correspondences (226 positive). Classical matcher parameters and thresholds are chosen on the validation split.
+
+On Windows, one command sets up a virtualenv, downloads the data, runs the tests and every matcher, and writes `reports/sotab_sm.md` and `reports/sotab_sm.json`:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\run_experiment.ps1
+```
+
+LLM predictions are cached in `reports/sotab_sm_predictions/`, so a rerun only asks for pairs that are still missing. Per-minute rate limits are waited out. When a daily quota runs out, the script stops that provider, marks its row incomplete, and exits with status 3; rerun it later to finish.
 
 ## Layout
 
