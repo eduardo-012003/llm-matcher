@@ -15,6 +15,7 @@ from schema_matching_tool.models import Case, SchemaError
 from schema_matching_tool.providers.chat import ProviderError
 from schema_matching_tool.providers.factory import (
     ALL_PROVIDERS,
+    LOCAL_PROVIDERS,
     MissingCredential,
     build_provider,
     provider_status,
@@ -180,7 +181,7 @@ def _one_case(spec: str) -> Case:
 
 def _provider_names(value: str) -> list[str]:
     if value.strip() == "all":
-        return list(ALL_PROVIDERS)
+        return [name for name in ALL_PROVIDERS if name not in LOCAL_PROVIDERS]
     names = [part.strip() for part in value.split(",") if part.strip()]
     if not names:
         raise ProviderError("Pass at least one provider")

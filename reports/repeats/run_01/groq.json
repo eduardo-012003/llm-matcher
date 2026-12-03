@@ -1,0 +1,3242 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "calls": {
+  "Book_helpp.me.uk__Book_jasabandarq.co": {
+   "case_id": "Book_helpp.me.uk__Book_jasabandarq.co",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.655,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.655,
+   "api_seconds": 1.655,
+   "wait_seconds": 0.0,
+   "total_seconds": 1.655,
+   "finished_at": "2026-12-02T23:48:10+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.96,\"rationale\":\"both contain book titles with similar formatting and content\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"both list author names for each book\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.97,\"rationale\":\"both contain ISBN strings\"},{\"source\":\"left.3\",\"target\":\"right.8\",\"confidence\":0.94,\"rationale\":\"both hold ISO\u20118601 timestamps of the record\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"both describe the book's physical or digital format (Hardcover, Paperback, Kindle, etc.)\"},{\"source\":\"left.5\",\"target\":\"right.5\",\"confidence\":0.99,\"rationale\":\"both indicate the language of the book\"},{\"source\":\"left.6\",\"target\":\"right.6\",\"confidence\":0.90,\"rationale\":\"duplicate column of author names matching the second author list in target\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.95,\"rationale\":\"both are numeric rating scores\"},{\"source\":\"left.8\",\"target\":\"right.4\",\"confidence\":0.93,\"rationale\":\"both appear to be page counts or similar size metrics\"},{\"source\":\"left.9\",\"target\":\"right.9\",\"confidence\":0.88,\"rationale\":\"both are numeric counts likely representing reviews or sales figures\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.96
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.97
+    },
+    {
+     "source": "3",
+     "target": "8",
+     "confidence": 0.94
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.92
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.99
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.95
+    },
+    {
+     "source": "8",
+     "target": "4",
+     "confidence": 0.93
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_helpp.me.uk__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.95,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.95,
+   "api_seconds": 0.95,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.95,
+   "finished_at": "2026-12-02T23:48:10+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.96,\"rationale\":\"both contain language identifiers (e.g., 'English' vs 'en-gb')\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.96
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_datingagencyconference.com": {
+   "case_id": "Book_helpp.me.uk__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.849,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.849,
+   "api_seconds": 0.849,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.849,
+   "finished_at": "2026-12-02T23:48:11+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.8\",\"confidence\":0.62,\"rationale\":\"both indicate language of the item (English vs en-US locale)\"},{\"source\":\"left.7\",\"target\":\"right.15\",\"confidence\":0.78,\"rationale\":\"both represent a rating score on a similar scale\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "8",
+     "confidence": 0.62
+    },
+    {
+     "source": "7",
+     "target": "15",
+     "confidence": 0.78
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_idate2029.com": {
+   "case_id": "Book_helpp.me.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.05,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.05,
+   "api_seconds": 1.05,
+   "wait_seconds": 0.0,
+   "total_seconds": 1.05,
+   "finished_at": "2026-12-02T23:48:12+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.7\",\"confidence\":0.8,\"rationale\":\"both represent language of the item (e.g., English vs en-US)\"},{\"source\":\"left.7\",\"target\":\"right.13\",\"confidence\":0.85,\"rationale\":\"both are numeric ratings of the item\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.8
+    },
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Hotel_trivago.com.ph": {
+   "case_id": "Book_helpp.me.uk__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.421,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.421,
+   "api_seconds": 0.421,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.421,
+   "finished_at": "2026-12-02T23:48:13+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.078,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7173, Requested 1455. Please try again in 4.71s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 0.596,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.596,
+   "api_seconds": 0.674,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.674,
+   "finished_at": "2026-12-02T23:48:20+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Movie_bollywoodmdb.com": {
+   "case_id": "Book_helpp.me.uk__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.081,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7525, Requested 1751. Please try again in 9.57s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 1.554,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.554,
+   "api_seconds": 1.635,
+   "wait_seconds": 11.0,
+   "total_seconds": 12.635,
+   "finished_at": "2026-12-02T23:48:32+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.96,\"rationale\":\"both contain the title of the work (book titles vs movie titles)\"},{\"source\":\"left.3\",\"target\":\"right.1\",\"confidence\":0.78,\"rationale\":\"both are ISO\u20118601 timestamps representing when the item was created/released\"},{\"source\":\"left.5\",\"target\":\"right.3\",\"confidence\":0.94,\"rationale\":\"both indicate the language of the work\"},{\"source\":\"left.7\",\"target\":\"right.8\",\"confidence\":0.88,\"rationale\":\"both represent a rating score (numeric rating vs rating expressed as X/5)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.96
+    },
+    {
+     "source": "3",
+     "target": "1",
+     "confidence": 0.78
+    },
+    {
+     "source": "5",
+     "target": "3",
+     "confidence": 0.94
+    },
+    {
+     "source": "7",
+     "target": "8",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__MusicAlbum_epitaph.com": {
+   "case_id": "Book_helpp.me.uk__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.13,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7867, Requested 1394. Please try again in 9.4575s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.138,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6378, Requested 1651. Please try again in 217.5ms. Need more tokens? U"
+    },
+    {
+     "seconds": 0.634,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.634,
+   "api_seconds": 0.902,
+   "wait_seconds": 13.0,
+   "total_seconds": 13.903,
+   "finished_at": "2026-12-02T23:48:46+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.3\",\"target\":\"right.2\",\"confidence\":0.62,\"rationale\":\"both contain date values; source has full timestamps, target has release dates\"}]}",
+   "matches": [
+    {
+     "source": "3",
+     "target": "2",
+     "confidence": 0.62
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_helpp.me.uk__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.078,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7460, Requested 1013. Please try again in 3.5475s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.348,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.348,
+   "api_seconds": 1.426,
+   "wait_seconds": 5.0,
+   "total_seconds": 6.426,
+   "finished_at": "2026-12-02T23:48:53+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.6,\"rationale\":\"both contain the main title of the work (book title vs song title)\"},{\"source\":\"left.1\",\"target\":\"right.2\",\"confidence\":0.7,\"rationale\":\"both list the creator/author/artist names\"},{\"source\":\"left.3\",\"target\":\"right.1\",\"confidence\":0.5,\"rationale\":\"both are time representations (ISO timestamp vs ISO 8601 duration)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.6
+    },
+    {
+     "source": "1",
+     "target": "2",
+     "confidence": 0.7
+    },
+    {
+     "source": "3",
+     "target": "1",
+     "confidence": 0.5
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Recipe_amycaseycooks.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.061,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7988, Requested 2128. Please try again in 15.87s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.121,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5706, Requested 2506. Please try again in 1.589999999s. Need more toke"
+    },
+    {
+     "seconds": 0.457,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.457,
+   "api_seconds": 0.639,
+   "wait_seconds": 20.0,
+   "total_seconds": 20.639,
+   "finished_at": "2026-12-02T23:49:13+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Recipe_contentednesscooking.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.061,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7321, Requested 2370. Please try again in 12.6825s. Need more tokens? "
+    },
+    {
+     "seconds": 0.642,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.642,
+   "api_seconds": 0.703,
+   "wait_seconds": 14.0,
+   "total_seconds": 14.704,
+   "finished_at": "2026-12-02T23:49:28+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_jasabandarq.co__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.08,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7159, Requested 1249. Please try again in 3.059999999s. Need more toke"
+    },
+    {
+     "seconds": 1.171,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.171,
+   "api_seconds": 1.251,
+   "wait_seconds": 5.0,
+   "total_seconds": 6.252,
+   "finished_at": "2026-12-02T23:49:34+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.92,\"rationale\":\"both represent language codes (English vs en-gb)\"},{\"source\":\"left.8\",\"target\":\"right.1\",\"confidence\":0.88,\"rationale\":\"both contain ISO8601 timestamps likely representing creation or publication dates\"},{\"source\":\"left.1\",\"target\":\"right.6\",\"confidence\":0.75,\"rationale\":\"both contain person names (authors vs a person name)\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "6",
+     "confidence": 0.75
+    },
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.92
+    },
+    {
+     "source": "8",
+     "target": "1",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Event_datingagencyconference.com": {
+   "case_id": "Book_jasabandarq.co__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.072,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7764, Requested 1641. Please try again in 10.5375s. Need more tokens? "
+    },
+    {
+     "seconds": 0.623,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.623,
+   "api_seconds": 0.695,
+   "wait_seconds": 12.0,
+   "total_seconds": 12.695,
+   "finished_at": "2026-12-02T23:49:47+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Event_idate2029.com": {
+   "case_id": "Book_jasabandarq.co__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.043,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7367, Requested 1407. Please try again in 5.805s. Need more tokens? Up"
+    },
+    {
+     "seconds": 1.503,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.503,
+   "api_seconds": 1.546,
+   "wait_seconds": 7.0,
+   "total_seconds": 8.547,
+   "finished_at": "2026-12-02T23:49:56+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.7\",\"confidence\":0.9,\"rationale\":\"both indicate language of the item (e.g., English vs en-US)\"},{\"source\":\"left.7\",\"target\":\"right.13\",\"confidence\":0.85,\"rationale\":\"both represent a rating score (numeric values like 3.2\u20114.9 vs 4.7)\"},{\"source\":\"left.8\",\"target\":\"right.1\",\"confidence\":0.7,\"rationale\":\"both contain ISO\u20118601 timestamps representing a date/time\"},{\"source\":\"left.9\",\"target\":\"right.15\",\"confidence\":0.6,\"rationale\":\"both are numeric values that could represent a quantity such as price or capacity\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.85
+    },
+    {
+     "source": "8",
+     "target": "1",
+     "confidence": 0.7
+    },
+    {
+     "source": "9",
+     "target": "15",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Hotel_trivago.com.ph": {
+   "case_id": "Book_jasabandarq.co__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.046,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7731, Requested 1562. Please try again in 9.6975s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.078,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.078,
+   "api_seconds": 1.124,
+   "wait_seconds": 11.0,
+   "total_seconds": 12.125,
+   "finished_at": "2026-12-02T23:50:08+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.9\",\"target\":\"right.9\",\"confidence\":0.8,\"rationale\":\"both columns contain numeric values that appear to represent monetary amounts (e.g., 310, 164 vs 558.0, 2049.0)\"}]}",
+   "matches": [
+    {
+     "source": "9",
+     "target": "9",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.043,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7835, Requested 1254. Please try again in 8.1675s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.454,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.454,
+   "api_seconds": 0.497,
+   "wait_seconds": 10.0,
+   "total_seconds": 10.498,
+   "finished_at": "2026-12-02T23:50:18+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.062,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7617, Requested 1538. Please try again in 8.6625s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.423,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.423,
+   "api_seconds": 0.485,
+   "wait_seconds": 10.0,
+   "total_seconds": 10.486,
+   "finished_at": "2026-12-02T23:50:29+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Movie_bollywoodmdb.com": {
+   "case_id": "Book_jasabandarq.co__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.066,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7328, Requested 1566. Please try again in 6.705s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.122,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6245, Requested 1944. Please try again in 1.4175s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.12,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.12,
+   "api_seconds": 1.308,
+   "wait_seconds": 11.0,
+   "total_seconds": 12.309,
+   "finished_at": "2026-12-02T23:50:41+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.8\",\"target\":\"right.1\",\"confidence\":0.85,\"rationale\":\"both contain ISO\u20118601 timestamps representing when the record was created/updated\"},{\"source\":\"left.7\",\"target\":\"right.8\",\"confidence\":0.78,\"rationale\":\"both represent a numeric rating of the item (left as a plain number, right as a string like \\\"3.6/5\\\")\"},{\"source\":\"left.5\",\"target\":\"right.3\",\"confidence\":0.65,\"rationale\":\"both store the language of the work (English in source, Hindi in target)\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "3",
+     "confidence": 0.65
+    },
+    {
+     "source": "7",
+     "target": "8",
+     "confidence": 0.78
+    },
+    {
+     "source": "8",
+     "target": "1",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__MusicAlbum_epitaph.com": {
+   "case_id": "Book_jasabandarq.co__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.151,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7524, Requested 1730. Please try again in 9.405s. Need more tokens? Up"
+    },
+    {
+     "seconds": 1.383,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.383,
+   "api_seconds": 1.534,
+   "wait_seconds": 11.0,
+   "total_seconds": 12.534,
+   "finished_at": "2026-12-02T23:50:54+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.88,\"rationale\":\"both contain textual titles of works (book titles vs song titles)\"},{\"source\":\"left.1\",\"target\":\"right.5\",\"confidence\":0.92,\"rationale\":\"both list creator names (authors of books vs artists of songs)\"},{\"source\":\"left.8\",\"target\":\"right.2\",\"confidence\":0.85,\"rationale\":\"both hold date-time values (publication timestamps vs release dates)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.88
+    },
+    {
+     "source": "1",
+     "target": "5",
+     "confidence": 0.92
+    },
+    {
+     "source": "8",
+     "target": "2",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_jasabandarq.co__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.094,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7294, Requested 1280. Please try again in 4.305s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.733,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.733,
+   "api_seconds": 0.827,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.827,
+   "finished_at": "2026-12-02T23:51:00+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.62,\"rationale\":\"both columns contain textual titles of works (books vs songs)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.62
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Product_danvilleflorist.org": {
+   "case_id": "Book_jasabandarq.co__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.073,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7448, Requested 1461. Please try again in 6.8175s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.607,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.607,
+   "api_seconds": 0.68,
+   "wait_seconds": 8.0,
+   "total_seconds": 8.681,
+   "finished_at": "2026-12-02T23:51:09+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Recipe_amycaseycooks.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.076,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7053, Requested 2395. Please try again in 10.86s. Need more tokens? Up"
+    },
+    {
+     "seconds": 1.215,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.215,
+   "api_seconds": 1.291,
+   "wait_seconds": 12.0,
+   "total_seconds": 13.291,
+   "finished_at": "2026-12-02T23:51:22+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.8\",\"target\":\"right.4\",\"confidence\":0.6,\"rationale\":\"both contain date values representing when the item was created or published\"},{\"source\":\"left.7\",\"target\":\"right.12\",\"confidence\":0.7,\"rationale\":\"both represent a rating score (numeric, e.g., 4.2 vs 5.0)\"}]}",
+   "matches": [
+    {
+     "source": "7",
+     "target": "12",
+     "confidence": 0.7
+    },
+    {
+     "source": "8",
+     "target": "4",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Recipe_contentednesscooking.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.055,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7333, Requested 2116. Please try again in 10.8675s. Need more tokens? "
+    },
+    {
+     "seconds": 0.158,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5709, Requested 2449. Please try again in 1.185s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.386,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.386,
+   "api_seconds": 0.599,
+   "wait_seconds": 15.0,
+   "total_seconds": 15.602,
+   "finished_at": "2026-12-02T23:51:38+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.069,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7297, Requested 1562. Please try again in 6.4425s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.637,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.637,
+   "api_seconds": 1.706,
+   "wait_seconds": 8.0,
+   "total_seconds": 9.707,
+   "finished_at": "2026-12-02T23:51:48+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.78,\"rationale\":\"both contain ISO 8601 timestamps likely representing the start date/time of the event\"},{\"source\":\"left.3\",\"target\":\"right.2\",\"confidence\":0.78,\"rationale\":\"both contain ISO 8601 timestamps likely representing the end date/time of the event\"},{\"source\":\"left.4\",\"target\":\"right.8\",\"confidence\":0.65,\"rationale\":\"both are language codes (e.g., en-gb vs en-US) indicating the language/locale of the content\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.78
+    },
+    {
+     "source": "3",
+     "target": "2",
+     "confidence": 0.78
+    },
+    {
+     "source": "4",
+     "target": "8",
+     "confidence": 0.65
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Event_idate2029.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.052,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7700, Requested 1686. Please try again in 10.395s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.396,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.396,
+   "api_seconds": 1.448,
+   "wait_seconds": 12.0,
+   "total_seconds": 13.449,
+   "finished_at": "2026-12-02T23:52:01+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.7\",\"confidence\":0.92,\"rationale\":\"both contain language codes (e.g., en-gb vs en-US)\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "7",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph": {
+   "case_id": "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.065,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7307, Requested 1759. Please try again in 7.995s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.888,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.888,
+   "api_seconds": 0.953,
+   "wait_seconds": 9.0,
+   "total_seconds": 9.954,
+   "finished_at": "2026-12-02T23:52:11+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.073,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7316, Requested 1865. Please try again in 8.8575s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.606,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.606,
+   "api_seconds": 1.679,
+   "wait_seconds": 10.0,
+   "total_seconds": 11.68,
+   "finished_at": "2026-12-02T23:52:23+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.8,\"rationale\":\"both contain ISO8601 timestamps likely representing creation/publishing dates\"},{\"source\":\"left.3\",\"target\":\"right.5\",\"confidence\":0.8,\"rationale\":\"both contain ISO8601 timestamps likely representing modification dates\"},{\"source\":\"left.6\",\"target\":\"right.6\",\"confidence\":0.6,\"rationale\":\"both hold personal names (author vs director) and share similar format\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.8
+    },
+    {
+     "source": "3",
+     "target": "5",
+     "confidence": 0.8
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.042,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7709, Requested 1784. Please try again in 11.1975s. Need more tokens? "
+    },
+    {
+     "seconds": 1.219,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.219,
+   "api_seconds": 1.261,
+   "wait_seconds": 13.0,
+   "total_seconds": 14.262,
+   "finished_at": "2026-12-02T23:52:37+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.6\",\"target\":\"right.5\",\"confidence\":0.94,\"rationale\":\"both contain artist/person names (e.g., Chris Dyer vs. music artist names)\"},{\"source\":\"left.1\",\"target\":\"right.2\",\"confidence\":0.88,\"rationale\":\"both hold date values; left.1 includes full timestamps, right.2 includes release dates\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "2",
+     "confidence": 0.88
+    },
+    {
+     "source": "6",
+     "target": "5",
+     "confidence": 0.94
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.095,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7144, Requested 1253. Please try again in 2.9775s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.818,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.818,
+   "api_seconds": 0.913,
+   "wait_seconds": 4.0,
+   "total_seconds": 4.914,
+   "finished_at": "2026-12-02T23:52:42+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.8,\"rationale\":\"both represent a year value (source as a decimal string, target as a number)\"},{\"source\":\"left.6\",\"target\":\"right.2\",\"confidence\":0.6,\"rationale\":\"both contain the name of the performing artist/creator\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.8
+    },
+    {
+     "source": "6",
+     "target": "2",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.065,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7589, Requested 2411. Please try again in 15s. Need more tokens? Upgra"
+    },
+    {
+     "seconds": 1.465,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.465,
+   "api_seconds": 1.53,
+   "wait_seconds": 16.0,
+   "total_seconds": 17.53,
+   "finished_at": "2026-12-02T23:53:00+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.4\",\"confidence\":0.78,\"rationale\":\"both contain ISO\u20118601 timestamps representing when the record was created/published\"},{\"source\":\"left.3\",\"target\":\"right.4\",\"confidence\":0.78,\"rationale\":\"both contain ISO\u20118601 timestamps (date\u2011time) that represent publication dates\"},{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.65,\"rationale\":\"both represent a year component of a date (e.g., 2020)\"} ,{\"source\":\"left.6\",\"target\":\"right.11\",\"confidence\":0.85,\"rationale\":\"both hold author/creator identifiers (person name vs. username)\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "4",
+     "confidence": 0.78
+    },
+    {
+     "source": "6",
+     "target": "11",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": [
+    "dropped left.3 -> right.4: column already matched",
+    "dropped left.5 -> right.4: column already matched"
+   ]
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.045,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7616, Requested 2043. Please try again in 12.4425s. Need more tokens? "
+    },
+    {
+     "seconds": 1.278,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.278,
+   "api_seconds": 1.323,
+   "wait_seconds": 14.0,
+   "total_seconds": 15.324,
+   "finished_at": "2026-12-02T23:53:15+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.6\",\"target\":\"right.16\",\"confidence\":0.88,\"rationale\":\"both contain the name of the content creator/author (e.g., Chris Dyer vs Contentedness Cooking, Florian)\"}]}",
+   "matches": [
+    {
+     "source": "6",
+     "target": "16",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Event_idate2029.com": {
+   "case_id": "Event_datingagencyconference.com__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.041,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7596, Requested 1552. Please try again in 8.61s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 2.229,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.229,
+   "api_seconds": 2.27,
+   "wait_seconds": 10.0,
+   "total_seconds": 12.27,
+   "finished_at": "2026-12-02T23:53:27+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.98,\"rationale\":\"both contain ISO datetime start values like 2021-05-21T07:00:00\"},{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.98,\"rationale\":\"both hold event title/description strings\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.98,\"rationale\":\"both contain ISO datetime end values\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.99,\"rationale\":\"identical organization name\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.99,\"rationale\":\"identical duration strings\"},{\"source\":\"left.5\",\"target\":\"right.5\",\"confidence\":0.97,\"rationale\":\"both list age ranges in similar format\"},{\"source\":\"left.6\",\"target\":\"right.8\",\"confidence\":0.99,\"rationale\":\"identical conference name\"},{\"source\":\"left.7\",\"target\":\"right.6\",\"confidence\":0.99,\"rationale\":\"identical time strings\"},{\"source\":\"left.8\",\"target\":\"right.7\",\"confidence\":0.99,\"rationale\":\"identical language code\"},{\"source\":\"left.9\",\"target\":\"right.12\",\"confidence\":0.95,\"rationale\":\"both contain venue status 'To Be Announced'\"} ,{\"source\":\"left.10\",\"target\":\"right.9\",\"confidence\":0.99,\"rationale\":\"identical availability URL\"},{\"source\":\"left.11\",\"target\":\"right.10\",\"confidence\":0.99,\"rationale\":\"identical currency code\"},{\"source\":\"left.12\",\"target\":\"right.11\",\"confidence\":0.99,\"rationale\":\"identical placeholder datetime\"},{\"source\":\"left.13\",\"target\":\"right.15\",\"confidence\":0.99,\"rationale\":\"identical numeric value 280\"},{\"source\":\"left.14\",\"target\":\"right.14\",\"confidence\":0.98,\"rationale\":\"numeric value 1500 matches 1500.0\"},{\"source\":\"left.15\",\"target\":\"right.13\",\"confidence\":0.98,\"rationale\":\"rating value 4.7 matches\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.98
+    },
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.98
+    },
+    {
+     "source": "10",
+     "target": "9",
+     "confidence": 0.99
+    },
+    {
+     "source": "11",
+     "target": "10",
+     "confidence": 0.99
+    },
+    {
+     "source": "12",
+     "target": "11",
+     "confidence": 0.99
+    },
+    {
+     "source": "13",
+     "target": "15",
+     "confidence": 0.99
+    },
+    {
+     "source": "14",
+     "target": "14",
+     "confidence": 0.98
+    },
+    {
+     "source": "15",
+     "target": "13",
+     "confidence": 0.98
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.98
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.99
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.99
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.97
+    },
+    {
+     "source": "6",
+     "target": "8",
+     "confidence": 0.99
+    },
+    {
+     "source": "7",
+     "target": "6",
+     "confidence": 0.99
+    },
+    {
+     "source": "8",
+     "target": "7",
+     "confidence": 0.99
+    },
+    {
+     "source": "9",
+     "target": "12",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Hotel_trivago.com.ph": {
+   "case_id": "Event_datingagencyconference.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.075,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7987, Requested 1826. Please try again in 13.5975s. Need more tokens? "
+    },
+    {
+     "seconds": 1.228,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.228,
+   "api_seconds": 1.303,
+   "wait_seconds": 15.0,
+   "total_seconds": 16.304,
+   "finished_at": "2026-12-02T23:53:44+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.7\",\"target\":\"right.1\",\"confidence\":0.78,\"rationale\":\"both contain time-of-day values like T07:00 and 11:00:00\"}]}",
+   "matches": [
+    {
+     "source": "7",
+     "target": "1",
+     "confidence": 0.78
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.072,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7576, Requested 1611. Please try again in 8.9025s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.733,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.733,
+   "api_seconds": 0.805,
+   "wait_seconds": 10.0,
+   "total_seconds": 10.805,
+   "finished_at": "2026-12-02T23:53:55+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.064,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7449, Requested 1545. Please try again in 7.455s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.759,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.759,
+   "api_seconds": 0.823,
+   "wait_seconds": 9.0,
+   "total_seconds": 9.824,
+   "finished_at": "2026-12-02T23:54:04+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Movie_bollywoodmdb.com": {
+   "case_id": "Event_datingagencyconference.com__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.044,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7430, Requested 1580. Please try again in 7.575s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.148,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6208, Requested 1951. Please try again in 1.1925s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.432,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.432,
+   "api_seconds": 1.624,
+   "wait_seconds": 12.0,
+   "total_seconds": 13.626,
+   "finished_at": "2026-12-02T23:54:18+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.78,\"rationale\":\"both contain ISO 8601 timestamps representing a specific date and time\"},{\"source\":\"left.2\",\"target\":\"right.5\",\"confidence\":0.75,\"rationale\":\"both contain ISO 8601 timestamps; likely represent another datetime attribute (e.g., end time vs a different event timestamp)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.78
+    },
+    {
+     "source": "2",
+     "target": "5",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__MusicAlbum_epitaph.com": {
+   "case_id": "Event_datingagencyconference.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.072,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7348, Requested 1737. Please try again in 8.137499999s. Need more toke"
+    },
+    {
+     "seconds": 0.15,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5995, Requested 2141. Please try again in 1.02s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 0.734,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.734,
+   "api_seconds": 0.956,
+   "wait_seconds": 13.0,
+   "total_seconds": 13.957,
+   "finished_at": "2026-12-02T23:54:32+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.2\",\"confidence\":0.6,\"rationale\":\"both contain calendar dates (ISO format) representing when something occurs\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "2",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__MusicAlbum_linga.org": {
+   "case_id": "Event_datingagencyconference.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.062,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6713, Requested 1760. Please try again in 3.5475s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.628,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.628,
+   "api_seconds": 0.69,
+   "wait_seconds": 5.0,
+   "total_seconds": 5.69,
+   "finished_at": "2026-12-02T23:54:38+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Event_datingagencyconference.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.063,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7226, Requested 1786. Please try again in 7.59s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 1.103,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.103,
+   "api_seconds": 1.166,
+   "wait_seconds": 9.0,
+   "total_seconds": 10.166,
+   "finished_at": "2026-12-02T23:54:48+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.1\",\"confidence\":0.62,\"rationale\":\"both contain ISO duration strings representing lengths of time (e.g., P0Y0M2DT0H0M0S vs PT5M4S)\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.62
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Product_danvilleflorist.org": {
+   "case_id": "Event_datingagencyconference.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.07,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6844, Requested 1472. Please try again in 2.37s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 0.513,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.513,
+   "api_seconds": 0.583,
+   "wait_seconds": 4.0,
+   "total_seconds": 4.584,
+   "finished_at": "2026-12-02T23:54:52+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Product_flowers-idaho.com": {
+   "case_id": "Event_datingagencyconference.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.069,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7252, Requested 1457. Please try again in 5.3175s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.626,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.626,
+   "api_seconds": 0.695,
+   "wait_seconds": 7.0,
+   "total_seconds": 7.695,
+   "finished_at": "2026-12-02T23:55:00+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Recipe_amycaseycooks.com": {
+   "case_id": "Event_datingagencyconference.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.102,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7004, Requested 2558. Please try again in 11.715s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.56,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.56,
+   "api_seconds": 1.662,
+   "wait_seconds": 13.0,
+   "total_seconds": 14.662,
+   "finished_at": "2026-12-02T23:55:15+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.15\",\"target\":\"right.12\",\"confidence\":0.88,\"rationale\":\"both represent a numeric rating of the item (e.g., 4.7 vs 5.0)\"},{\"source\":\"left.13\",\"target\":\"right.15\",\"confidence\":0.75,\"rationale\":\"both hold numeric values that correspond to a quantity like calories or energy content (e.g., 280 vs 392.0)\"}]}",
+   "matches": [
+    {
+     "source": "13",
+     "target": "15",
+     "confidence": 0.75
+    },
+    {
+     "source": "15",
+     "target": "12",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Recipe_contentednesscooking.com": {
+   "case_id": "Event_datingagencyconference.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.098,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7202, Requested 2570. Please try again in 13.29s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.371,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5150, Requested 2860. Please try again in 75ms. Need more tokens? Upgr"
+    },
+    {
+     "seconds": 1.187,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.187,
+   "api_seconds": 1.656,
+   "wait_seconds": 17.0,
+   "total_seconds": 18.658,
+   "finished_at": "2026-12-02T23:55:34+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.15\",\"target\":\"right.13\",\"confidence\":0.95,\"rationale\":\"both contain numeric rating values such as 4.7\"},{\"source\":\"left.0\",\"target\":\"right.2\",\"confidence\":0.6,\"rationale\":\"both hold date strings in ISO format, e.g., 2021-05-21T07:00:00 and 2020-08-17\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "2",
+     "confidence": 0.6
+    },
+    {
+     "source": "15",
+     "target": "13",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Event_datingagencyconference.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.085,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6782, Requested 2157. Please try again in 7.0425s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.398,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.398,
+   "api_seconds": 1.483,
+   "wait_seconds": 9.0,
+   "total_seconds": 10.483,
+   "finished_at": "2026-12-02T23:55:44+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.96,\"rationale\":\"both contain ISO8601 timestamps representing the start of the event/match\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.94,\"rationale\":\"both contain ISO8601 timestamps representing the end of the event/match\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.96
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.94
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__Hotel_trivago.com.ph": {
+   "case_id": "Event_idate2029.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.081,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6755, Requested 1792. Please try again in 4.1025s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.847,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.847,
+   "api_seconds": 1.928,
+   "wait_seconds": 6.0,
+   "total_seconds": 7.928,
+   "finished_at": "2026-12-02T23:55:52+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.6\",\"target\":\"right.1\",\"confidence\":0.6,\"rationale\":\"both contain time-of-day values (e.g., T07:00 vs 11:00:00)\"} ,{\"source\":\"left.12\",\"target\":\"right.0\",\"confidence\":0.7,\"rationale\":\"both list venue/place names such as conference locations and hotel names\"} ,{\"source\":\"left.14\",\"target\":\"right.9\",\"confidence\":0.8,\"rationale\":\"both represent monetary amounts (e.g., 1500.0 vs 558.0)\"}]}",
+   "matches": [
+    {
+     "source": "12",
+     "target": "0",
+     "confidence": 0.7
+    },
+    {
+     "source": "14",
+     "target": "9",
+     "confidence": 0.8
+    },
+    {
+     "source": "6",
+     "target": "1",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Event_idate2029.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.16,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7435, Requested 1692. Please try again in 8.4525s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.73,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.73,
+   "api_seconds": 0.89,
+   "wait_seconds": 10.0,
+   "total_seconds": 10.891,
+   "finished_at": "2026-12-02T23:56:03+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Event_idate2029.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.073,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7341, Requested 1240. Please try again in 4.3575s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.168,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6519, Requested 1687. Please try again in 1.545s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.93,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.93,
+   "api_seconds": 1.171,
+   "wait_seconds": 9.0,
+   "total_seconds": 10.172,
+   "finished_at": "2026-12-02T23:56:13+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__Movie_bollywoodmdb.com": {
+   "case_id": "Event_idate2029.com__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.089,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7393, Requested 1646. Please try again in 7.7925s. Need more tokens? U"
+    },
+    {
+     "seconds": 2.271,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.271,
+   "api_seconds": 2.36,
+   "wait_seconds": 9.0,
+   "total_seconds": 11.36,
+   "finished_at": "2026-12-02T23:56:24+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.6,\"rationale\":\"both contain the main title/name of the item (event title vs movie title)\"},{\"source\":\"left.3\",\"target\":\"right.12\",\"confidence\":0.65,\"rationale\":\"both represent the organization/company responsible for the item (event organizer vs film production company)\"},{\"source\":\"left.4\",\"target\":\"right.7\",\"confidence\":0.9,\"rationale\":\"both store a duration (ISO 8601 period vs human\u2011readable hours/minutes)\"},{\"source\":\"left.7\",\"target\":\"right.3\",\"confidence\":0.95,\"rationale\":\"both indicate the language of the item (language code vs language name)\"},{\"source\":\"left.12\",\"target\":\"right.4\",\"confidence\":0.8,\"rationale\":\"both describe the location/geographic region (event venue/city vs country of the film)\"},{\"source\":\"left.13\",\"target\":\"right.8\",\"confidence\":0.85,\"rationale\":\"both are ratings expressed on a numeric scale (e.g., 4.7 vs 3.6/5)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.6
+    },
+    {
+     "source": "12",
+     "target": "4",
+     "confidence": 0.8
+    },
+    {
+     "source": "13",
+     "target": "8",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "12",
+     "confidence": 0.65
+    },
+    {
+     "source": "4",
+     "target": "7",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "3",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__MusicAlbum_epitaph.com": {
+   "case_id": "Event_idate2029.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.048,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7991, Requested 1430. Please try again in 10.6575s. Need more tokens? "
+    },
+    {
+     "seconds": 0.174,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6370, Requested 1710. Please try again in 600ms. Need more tokens? Upg"
+    },
+    {
+     "seconds": 1.111,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.111,
+   "api_seconds": 1.333,
+   "wait_seconds": 14.0,
+   "total_seconds": 15.333,
+   "finished_at": "2026-12-02T23:56:40+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.78,\"rationale\":\"both store duration values in ISO 8601 format (e.g., P0Y0M2DT0H0M0S vs PT3M08S)\"},{\"source\":\"left.9\",\"target\":\"right.3\",\"confidence\":0.75,\"rationale\":\"both contain URL strings; left holds a schema.org URL, right holds URLs to music releases\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.78
+    },
+    {
+     "source": "9",
+     "target": "3",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__MusicAlbum_linga.org": {
+   "case_id": "Event_idate2029.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.081,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7426, Requested 1425. Please try again in 6.3825s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.105,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6344, Requested 1686. Please try again in 224.999999ms. Need more toke"
+    },
+    {
+     "seconds": 0.46,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.46,
+   "api_seconds": 0.646,
+   "wait_seconds": 10.0,
+   "total_seconds": 10.646,
+   "finished_at": "2026-12-02T23:56:51+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Event_idate2029.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.046,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7122, Requested 1249. Please try again in 2.782499999s. Need more toke"
+    },
+    {
+     "seconds": 0.048,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6582, Requested 1577. Please try again in 1.1925s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.258,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.258,
+   "api_seconds": 1.352,
+   "wait_seconds": 7.0,
+   "total_seconds": 8.354,
+   "finished_at": "2026-12-02T23:56:59+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.1\",\"confidence\":0.85,\"rationale\":\"both contain ISO 8601 duration strings (e.g., P0Y0M2DT0H0M0S vs PT5M4S)\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__Product_danvilleflorist.org": {
+   "case_id": "Event_idate2029.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.04,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7063, Requested 1292. Please try again in 2.662499999s. Need more toke"
+    },
+    {
+     "seconds": 0.057,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6522, Requested 1620. Please try again in 1.065s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.707,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.707,
+   "api_seconds": 0.804,
+   "wait_seconds": 7.0,
+   "total_seconds": 7.805,
+   "finished_at": "2026-12-02T23:57:07+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__Product_flowers-idaho.com": {
+   "case_id": "Event_idate2029.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.04,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6944, Requested 1338. Please try again in 2.114999999s. Need more toke"
+    },
+    {
+     "seconds": 0.281,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.281,
+   "api_seconds": 0.321,
+   "wait_seconds": 4.0,
+   "total_seconds": 4.322,
+   "finished_at": "2026-12-02T23:57:11+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__Recipe_contentednesscooking.com": {
+   "case_id": "Event_idate2029.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.076,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7415, Requested 2598. Please try again in 15.0975s. Need more tokens? "
+    },
+    {
+     "seconds": 0.952,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.952,
+   "api_seconds": 1.028,
+   "wait_seconds": 17.0,
+   "total_seconds": 18.029,
+   "finished_at": "2026-12-02T23:57:29+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.13\",\"target\":\"right.13\",\"confidence\":0.94,\"rationale\":\"both contain average rating values like 4.7\"},{\"source\":\"left.15\",\"target\":\"right.20\",\"confidence\":0.68,\"rationale\":\"both represent numeric nutritional/energy values; left.15 sample 280 aligns with calorie counts in right.20\"}]}",
+   "matches": [
+    {
+     "source": "13",
+     "target": "13",
+     "confidence": 0.94
+    },
+    {
+     "source": "15",
+     "target": "20",
+     "confidence": 0.68
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Event_idate2029.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.102,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7032, Requested 1409. Please try again in 3.3075s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.124,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6357, Requested 2238. Please try again in 4.462499999s. Need more toke"
+    },
+    {
+     "seconds": 1.308,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.308,
+   "api_seconds": 1.534,
+   "wait_seconds": 11.0,
+   "total_seconds": 12.535,
+   "finished_at": "2026-12-02T23:57:42+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.96,\"rationale\":\"both contain ISO8601 timestamps representing the event start time\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.94,\"rationale\":\"both contain ISO8601 timestamps representing the event end time\"},{\"source\":\"left.8\",\"target\":\"right.0\",\"confidence\":0.88,\"rationale\":\"both hold textual titles/descriptions of the event (conference name vs match description)\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.96
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.94
+    },
+    {
+     "source": "8",
+     "target": "0",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__Hotel_trivago.com.ph": {
+   "case_id": "Hotel_elounda.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.048,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6932, Requested 2065. Please try again in 7.4775s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.723,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.723,
+   "api_seconds": 1.771,
+   "wait_seconds": 9.0,
+   "total_seconds": 10.772,
+   "finished_at": "2026-12-02T23:57:52+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.96,\"rationale\":\"both contain hotel names\"},{\"source\":\"left.1\",\"target\":\"right.7\",\"confidence\":0.62,\"rationale\":\"both contain city or locality information in address strings\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.91,\"rationale\":\"both hold typical checkout times (e.g., 14:00,12:00)\"},{\"source\":\"left.6\",\"target\":\"right.1\",\"confidence\":0.89,\"rationale\":\"both hold typical check\u2011in times (e.g., 12:00,10:00)\"},{\"source\":\"left.4\",\"target\":\"right.10\",\"confidence\":0.94,\"rationale\":\"both are latitude coordinates\"},{\"source\":\"left.5\",\"target\":\"right.11\",\"confidence\":0.94,\"rationale\":\"both are longitude coordinates\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.96
+    },
+    {
+     "source": "1",
+     "target": "7",
+     "confidence": 0.62
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.91
+    },
+    {
+     "source": "4",
+     "target": "10",
+     "confidence": 0.94
+    },
+    {
+     "source": "5",
+     "target": "11",
+     "confidence": 0.94
+    },
+    {
+     "source": "6",
+     "target": "1",
+     "confidence": 0.89
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Hotel_elounda.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.071,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7064, Requested 1333. Please try again in 2.9775s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.07,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6521, Requested 1600. Please try again in 907.5ms. Need more tokens? U"
+    },
+    {
+     "seconds": 1.186,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.186,
+   "api_seconds": 1.327,
+   "wait_seconds": 6.0,
+   "total_seconds": 7.328,
+   "finished_at": "2026-12-02T23:58:00+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.92,\"rationale\":\"both contain the business name (hotel name vs. company name)\"},{\"source\":\"left.1\",\"target\":\"right.6\",\"confidence\":0.78,\"rationale\":\"both contain locality information (city/town name)\"},{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"both are telephone numbers\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.92
+    },
+    {
+     "source": "1",
+     "target": "6",
+     "confidence": 0.78
+    },
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Hotel_elounda.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.074,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7524, Requested 1312. Please try again in 6.27s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 0.214,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6439, Requested 1824. Please try again in 1.9725s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.274,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.274,
+   "api_seconds": 1.562,
+   "wait_seconds": 11.0,
+   "total_seconds": 12.564,
+   "finished_at": "2026-12-02T23:58:12+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"both contain telephone numbers in similar format (+30-... vs (918) ...)\"},{\"source\":\"left.4\",\"target\":\"right.14\",\"confidence\":0.96,\"rationale\":\"both are numeric latitude values (\u224835\u201136 range)\"},{\"source\":\"left.5\",\"target\":\"right.13\",\"confidence\":0.96,\"rationale\":\"both are numeric longitude values (\u2248-95 to 25 range, matching coordinate pattern)\"}]}",
+   "matches": [
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.92
+    },
+    {
+     "source": "4",
+     "target": "14",
+     "confidence": 0.96
+    },
+    {
+     "source": "5",
+     "target": "13",
+     "confidence": 0.96
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__MusicAlbum_linga.org": {
+   "case_id": "Hotel_elounda.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.083,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6913, Requested 1635. Please try again in 4.11s. Need more tokens? Upg"
+    },
+    {
+     "seconds": 0.551,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.551,
+   "api_seconds": 0.634,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.634,
+   "finished_at": "2026-12-02T23:58:19+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Hotel_elounda.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Hotel_elounda.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.065,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7183, Requested 1559. Please try again in 5.564999999s. Need more toke"
+    },
+    {
+     "seconds": 0.515,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.515,
+   "api_seconds": 0.58,
+   "wait_seconds": 7.0,
+   "total_seconds": 7.582,
+   "finished_at": "2026-12-02T23:58:27+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Hotel_trivago.com.ph__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.079,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6739, Requested 1898. Please try again in 4.7775s. Need more tokens? U"
+    },
+    {
+     "seconds": 2.76,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.76,
+   "api_seconds": 2.839,
+   "wait_seconds": 6.0,
+   "total_seconds": 8.839,
+   "finished_at": "2026-12-02T23:58:35+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.6,\"rationale\":\"both contain the name of the establishment (hotel name vs business name)\"},{\"source\":\"left.1\",\"target\":\"right.15\",\"confidence\":0.7,\"rationale\":\"both represent a time of day likely related to check\u2011in/opening hours\"},{\"source\":\"left.3\",\"target\":\"right.17\",\"confidence\":0.7,\"rationale\":\"both represent a time of day likely related to check\u2011out/closing hours\"},{\"source\":\"left.5\",\"target\":\"right.7\",\"confidence\":0.8,\"rationale\":\"both contain street address information\"},{\"source\":\"left.6\",\"target\":\"right.1\",\"confidence\":0.5,\"rationale\":\"both appear to be numeric identifiers that could be phone numbers or postal codes; limited similarity\"},{\"source\":\"left.7\",\"target\":\"right.6\",\"confidence\":0.9,\"rationale\":\"both contain city names\"},{\"source\":\"left.10\",\"target\":\"right.14\",\"confidence\":0.6,\"rationale\":\"both are geographic coordinate values (latitude)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.6
+    },
+    {
+     "source": "1",
+     "target": "15",
+     "confidence": 0.7
+    },
+    {
+     "source": "10",
+     "target": "14",
+     "confidence": 0.6
+    },
+    {
+     "source": "3",
+     "target": "17",
+     "confidence": 0.7
+    },
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.8
+    },
+    {
+     "source": "6",
+     "target": "1",
+     "confidence": 0.5
+    },
+    {
+     "source": "7",
+     "target": "6",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Hotel_trivago.com.ph__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.067,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7347, Requested 2189. Please try again in 11.52s. Need more tokens? Up"
+    },
+    {
+     "seconds": 1.787,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.787,
+   "api_seconds": 1.854,
+   "wait_seconds": 13.0,
+   "total_seconds": 14.855,
+   "finished_at": "2026-12-02T23:58:50+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.2\",\"target\":\"right.5\",\"confidence\":0.94,\"rationale\":\"both list accepted payment methods such as Mastercard, Visa, Cash\"},{\"source\":\"left.4\",\"target\":\"right.6\",\"confidence\":0.96,\"rationale\":\"both contain country names\"},{\"source\":\"left.5\",\"target\":\"right.9\",\"confidence\":0.93,\"rationale\":\"both provide street address details\"},{\"source\":\"left.6\",\"target\":\"right.10\",\"confidence\":0.92,\"rationale\":\"both are postal/zip codes\"},{\"source\":\"left.7\",\"target\":\"right.11\",\"confidence\":0.95,\"rationale\":\"both contain city names\"},{\"source\":\"left.10\",\"target\":\"right.14\",\"confidence\":0.97,\"rationale\":\"both are latitude coordinates\"},{\"source\":\"left.11\",\"target\":\"right.13\",\"confidence\":0.97,\"rationale\":\"both are longitude coordinates\"},{\"source\":\"left.12\",\"target\":\"right.15\",\"confidence\":0.90,\"rationale\":\"both represent a numeric rating or score for the hotel\"}]}",
+   "matches": [
+    {
+     "source": "10",
+     "target": "14",
+     "confidence": 0.97
+    },
+    {
+     "source": "11",
+     "target": "13",
+     "confidence": 0.97
+    },
+    {
+     "source": "12",
+     "target": "15",
+     "confidence": 0.9
+    },
+    {
+     "source": "2",
+     "target": "5",
+     "confidence": 0.94
+    },
+    {
+     "source": "4",
+     "target": "6",
+     "confidence": 0.96
+    },
+    {
+     "source": "5",
+     "target": "9",
+     "confidence": 0.93
+    },
+    {
+     "source": "6",
+     "target": "10",
+     "confidence": 0.92
+    },
+    {
+     "source": "7",
+     "target": "11",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__Movie_bollywoodmdb.com": {
+   "case_id": "Hotel_trivago.com.ph__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.064,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7342, Requested 2595. Please try again in 14.5275s. Need more tokens? "
+    },
+    {
+     "seconds": 1.231,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.231,
+   "api_seconds": 1.295,
+   "wait_seconds": 16.0,
+   "total_seconds": 17.295,
+   "finished_at": "2026-12-02T23:59:08+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.78,\"rationale\":\"both columns contain country names (e.g., Spain, India, USA) indicating geographic location\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.78
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__Person_fite.tv": {
+   "case_id": "Hotel_trivago.com.ph__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.107,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6695, Requested 2056. Please try again in 5.6325s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.926,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.926,
+   "api_seconds": 1.033,
+   "wait_seconds": 7.0,
+   "total_seconds": 8.034,
+   "finished_at": "2026-12-02T23:59:16+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.6\",\"confidence\":0.82,\"rationale\":\"both contain country names (e.g., Spain, Switzerland vs United States, New Zealand)\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.78,\"rationale\":\"both contain city/locality names (e.g., Cordoba, Hong Kong vs Miami, South Auckland)\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "6",
+     "confidence": 0.82
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.78
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__Recipe_contentednesscooking.com": {
+   "case_id": "Hotel_trivago.com.ph__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.047,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7012, Requested 2439. Please try again in 10.8825s. Need more tokens? "
+    },
+    {
+     "seconds": 0.393,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5361, Requested 2650. Please try again in 82.499999ms. Need more token"
+    },
+    {
+     "seconds": 1.063,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.063,
+   "api_seconds": 1.503,
+   "wait_seconds": 14.0,
+   "total_seconds": 15.504,
+   "finished_at": "2026-12-02T23:59:31+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.8\",\"target\":\"right.13\",\"confidence\":0.62,\"rationale\":\"both columns contain numeric scores representing quality or rating (hotel star rating vs recipe rating)\"}]}",
+   "matches": [
+    {
+     "source": "8",
+     "target": "13",
+     "confidence": 0.62
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__SportsEvent_footballzz.co.uk": {
+   "case_id": "Hotel_trivago.com.ph__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.093,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7111, Requested 2295. Please try again in 10.545s. Need more tokens? U"
+    },
+    {
+     "seconds": 0.877,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.877,
+   "api_seconds": 0.97,
+   "wait_seconds": 12.0,
+   "total_seconds": 12.971,
+   "finished_at": "2026-12-02T23:59:44+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.71,\"rationale\":\"both columns contain country names\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.71
+    }
+   ],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__LocalBusiness_seedtechnologies.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.08,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7077, Requested 1462. Please try again in 4.0425s. Need more tokens? U"
+    },
+    {
+     "seconds": 2.009,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.009,
+   "api_seconds": 2.089,
+   "wait_seconds": 6.0,
+   "total_seconds": 8.089,
+   "finished_at": "2026-12-02T23:59:52+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.96,\"rationale\":\"both contain the business name\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.97,\"rationale\":\"both are phone numbers\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.98,\"rationale\":\"both are contact email addresses\"},{\"source\":\"left.5\",\"target\":\"right.6\",\"confidence\":0.94,\"rationale\":\"both represent the country code\"},{\"source\":\"left.6\",\"target\":\"right.11\",\"confidence\":0.93,\"rationale\":\"both are city/suburb names\"},{\"source\":\"left.7\",\"target\":\"right.9\",\"confidence\":0.95,\"rationale\":\"both are street addresses\"},{\"source\":\"left.14\",\"target\":\"right.13\",\"confidence\":0.92,\"rationale\":\"both are latitude values\"},{\"source\":\"left.20\",\"target\":\"right.14\",\"confidence\":0.92,\"rationale\":\"both are longitude values\"},{\"source\":\"left.12\",\"target\":\"right.15\",\"confidence\":0.90,\"rationale\":\"both indicate a rating or count of 5\"},{\"source\":\"left.16\",\"target\":\"right.3\",\"confidence\":0.88,\"rationale\":\"both describe opening days and hours schedule\"},{\"source\":\"left.18\",\"target\":\"right.16\",\"confidence\":0.94,\"rationale\":\"both describe customer service/support\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.96
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.97
+    },
+    {
+     "source": "12",
+     "target": "15",
+     "confidence": 0.9
+    },
+    {
+     "source": "14",
+     "target": "13",
+     "confidence": 0.92
+    },
+    {
+     "source": "16",
+     "target": "3",
+     "confidence": 0.88
+    },
+    {
+     "source": "18",
+     "target": "16",
+     "confidence": 0.94
+    },
+    {
+     "source": "20",
+     "target": "14",
+     "confidence": 0.92
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.98
+    },
+    {
+     "source": "5",
+     "target": "6",
+     "confidence": 0.94
+    },
+    {
+     "source": "6",
+     "target": "11",
+     "confidence": 0.93
+    },
+    {
+     "source": "7",
+     "target": "9",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Movie_bollywoodmdb.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.075,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7823, Requested 2028. Please try again in 13.8825s. Need more tokens? "
+    },
+    {
+     "seconds": 0.206,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5798, Requested 2216. Please try again in 105ms. Need more tokens? Upg"
+    },
+    {
+     "seconds": 1.07,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.07,
+   "api_seconds": 1.351,
+   "wait_seconds": 17.0,
+   "total_seconds": 18.352,
+   "finished_at": "2026-12-03T00:00:11+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Person_fite.tv": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.074,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6852, Requested 1779. Please try again in 4.7325s. Need more tokens? U"
+    },
+    {
+     "seconds": 1.709,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.709,
+   "api_seconds": 1.783,
+   "wait_seconds": 6.0,
+   "total_seconds": 7.785,
+   "finished_at": "2026-12-03T00:00:19+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.19\",\"target\":\"right.6\",\"confidence\":0.85,\"rationale\":\"both contain country information (AU/Australia vs country names)\"},{\"source\":\"left.6\",\"target\":\"right.7\",\"confidence\":0.8,\"rationale\":\"both contain city/locality names (Benowa vs city names)\"}]}",
+   "matches": [
+    {
+     "source": "19",
+     "target": "6",
+     "confidence": 0.85
+    },
+    {
+     "source": "6",
+     "target": "7",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Product_flowers-idaho.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.077,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7255, Requested 1436. Please try again in 5.182499999s. Need more toke"
+    },
+    {
+     "seconds": 0.597,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.597,
+   "api_seconds": 0.674,
+   "wait_seconds": 7.0,
+   "total_seconds": 7.675,
+   "finished_at": "2026-12-03T00:00:26+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Recipe_amycaseycooks.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.086,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7199, Requested 2460. Please try again in 12.4425s. Need more tokens? "
+    },
+    {
+     "seconds": 0.744,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.744,
+   "api_seconds": 0.83,
+   "wait_seconds": 14.0,
+   "total_seconds": 14.83,
+   "finished_at": "2026-12-03T00:00:41+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Recipe_contentednesscooking.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.1,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7248, Requested 2823. Please try again in 15.5325s. Need more tokens? "
+    },
+    {
+     "seconds": 0.577,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.577,
+   "api_seconds": 0.677,
+   "wait_seconds": 17.0,
+   "total_seconds": 17.678,
+   "finished_at": "2026-12-03T00:00:59+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_seedtechnologies.com__Person_fite.tv": {
+   "case_id": "LocalBusiness_seedtechnologies.com__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.066,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6878, Requested 1784. Please try again in 4.965s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.856,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.856,
+   "api_seconds": 0.922,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.922,
+   "finished_at": "2026-12-03T00:01:06+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.6\",\"target\":\"right.6\",\"confidence\":0.94,\"rationale\":\"both contain country names, e.g., US / United States\"}]}",
+   "matches": [
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.94
+    }
+   ],
+   "warnings": []
+  },
+  "LocalBusiness_seedtechnologies.com__Recipe_amycaseycooks.com": {
+   "case_id": "LocalBusiness_seedtechnologies.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.065,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7212, Requested 2579. Please try again in 13.4325s. Need more tokens? "
+    },
+    {
+     "seconds": 0.521,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.521,
+   "api_seconds": 0.586,
+   "wait_seconds": 15.0,
+   "total_seconds": 15.587,
+   "finished_at": "2026-12-03T00:01:21+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__MusicAlbum_epitaph.com": {
+   "case_id": "Movie_bollywoodmdb.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.081,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7127, Requested 1775. Please try again in 6.765s. Need more tokens? Up"
+    },
+    {
+     "seconds": 1.275,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.275,
+   "api_seconds": 1.356,
+   "wait_seconds": 8.0,
+   "total_seconds": 9.356,
+   "finished_at": "2026-12-03T00:01:31+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.7,\"rationale\":\"both contain titles/names of works (movie titles vs music track titles)\"},{\"source\":\"left.1\",\"target\":\"right.2\",\"confidence\":0.8,\"rationale\":\"both hold ISO\u20118601 timestamps representing release or publication dates\"},{\"source\":\"left.7\",\"target\":\"right.4\",\"confidence\":0.75,\"rationale\":\"both represent duration of the item (human\u2011readable hours/minutes vs ISO\u20118601 PT format)\"},{\"source\":\"left.6\",\"target\":\"right.5\",\"confidence\":0.6,\"rationale\":\"both list person names associated with the work (directors/producers vs musical artists)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.7
+    },
+    {
+     "source": "1",
+     "target": "2",
+     "confidence": 0.8
+    },
+    {
+     "source": "6",
+     "target": "5",
+     "confidence": 0.6
+    },
+    {
+     "source": "7",
+     "target": "4",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__MusicAlbum_linga.org": {
+   "case_id": "Movie_bollywoodmdb.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.063,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7782, Requested 1751. Please try again in 11.497499999s. Need more tok"
+    },
+    {
+     "seconds": 0.142,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6030, Requested 2420. Please try again in 3.375s. Need more tokens? Up"
+    },
+    {
+     "seconds": 0.59,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.59,
+   "api_seconds": 0.795,
+   "wait_seconds": 18.0,
+   "total_seconds": 18.797,
+   "finished_at": "2026-12-03T00:01:50+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Movie_bollywoodmdb.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.069,
+     "error": "Groq returned HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8f55t4geq687mvhqy37tass` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6846, Requested 1856. Please try again in 5.265s. Need more tokens? Up"
+    },
+    {
+     "seconds": 1.311,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.311,
+   "api_seconds": 1.38,
+   "wait_seconds": 7.0,
+   "total_seconds": 8.381,
+   "finished_at": "2026-12-03T00:01:58+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.96,\"rationale\":\"both contain music recording titles\"},{\"source\":\"left.7\",\"target\":\"right.1\",\"confidence\":0.94,\"rationale\":\"both represent duration of the recording, one in human readable form, the other in ISO\u20118601 duration format\"},{\"source\":\"left.2\",\"target\":\"right.4\",\"confidence\":0.78,\"rationale\":\"both convey the year of the recording; left.2 includes full date strings that contain a year, while right.4 is a numeric year\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.96
+    },
+    {
+     "source": "2",
+     "target": "4",
+     "confidence": 0.78
+    },
+    {
+     "source": "7",
+     "target": "1",
+     "confidence": 0.94
+    }
+   ],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__Recipe_amycaseycooks.com": {
+   "case_id": "Movie_bollywoodmdb.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.948,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.948,
+   "api_seconds": 0.948,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 251.334,
+   "total_seconds": 0.949,
+   "finished_at": "2026-12-03T00:15:59+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.8\",\"target\":\"right.12\",\"confidence\":0.92,\"rationale\":\"both contain movie/recipe ratings expressed on a 5-point scale (e.g., 3.6/5 vs 5.0)\"}]}",
+   "matches": [
+    {
+     "source": "8",
+     "target": "12",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__Recipe_contentednesscooking.com": {
+   "case_id": "Movie_bollywoodmdb.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.03,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.03,
+   "api_seconds": 1.03,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 916.996,
+   "total_seconds": 1.03,
+   "finished_at": "2026-12-03T00:31:17+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.6,\"rationale\":\"both contain date values (e.g., \\\"02 February, 2018\\\" vs ISO dates like \\\"2020-08-17\\\")\"}]}",
+   "matches": [
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__MusicAlbum_linga.org": {
+   "case_id": "MusicAlbum_epitaph.com__MusicAlbum_linga.org",
+   "ok": false,
+   "error": "Groq returned HTTP 400: Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.161,
+     "error": "Groq returned HTTP 400: Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details."
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.161,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 549.384,
+   "total_seconds": 1.161,
+   "finished_at": "2026-12-03T00:40:28+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "MusicAlbum_epitaph.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.876,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.876,
+   "api_seconds": 0.876,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 539.425,
+   "total_seconds": 0.876,
+   "finished_at": "2026-12-03T00:49:28+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.94,\"rationale\":\"both contain track titles\"},{\"source\":\"left.4\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"both store duration strings in ISO\u20118601 format\"},{\"source\":\"left.2\",\"target\":\"right.4\",\"confidence\":0.38,\"rationale\":\"both represent release dates/years, though formats differ (full date vs year)\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.94
+    },
+    {
+     "source": "2",
+     "target": "4",
+     "confidence": 0.38
+    },
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__Product_flowers-idaho.com": {
+   "case_id": "MusicAlbum_epitaph.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.636,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.636,
+   "api_seconds": 0.636,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 580.06,
+   "total_seconds": 0.636,
+   "finished_at": "2026-12-03T00:59:09+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__Recipe_amycaseycooks.com": {
+   "case_id": "MusicAlbum_epitaph.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.633,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.633,
+   "api_seconds": 1.633,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 874.301,
+   "total_seconds": 1.633,
+   "finished_at": "2026-12-03T01:13:45+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.2\",\"target\":\"right.4\",\"confidence\":0.93,\"rationale\":\"both columns contain ISO\u20118601 date strings representing release/publish dates\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.88,\"rationale\":\"both columns contain ISO\u20118601 duration strings (PT\u2026) representing length of a track or cooking time\"}]}",
+   "matches": [
+    {
+     "source": "2",
+     "target": "4",
+     "confidence": 0.93
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  },
+  "MusicAlbum_linga.org__MusicRecording_fourfreshmen.com": {
+   "case_id": "MusicAlbum_linga.org__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.081,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.081,
+   "api_seconds": 1.081,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 501.074,
+   "total_seconds": 1.081,
+   "finished_at": "2026-12-03T01:22:07+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.94,\"rationale\":\"both contain song titles\"},{\"source\":\"left.5\",\"target\":\"right.1\",\"confidence\":0.96,\"rationale\":\"both store duration strings in ISO\u20118601 format\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.94
+    },
+    {
+     "source": "5",
+     "target": "1",
+     "confidence": 0.96
+    }
+   ],
+   "warnings": []
+  },
+  "MusicRecording_fourfreshmen.com__Product_danvilleflorist.org": {
+   "case_id": "MusicRecording_fourfreshmen.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.489,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.489,
+   "api_seconds": 0.489,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 389.556,
+   "total_seconds": 0.489,
+   "finished_at": "2026-12-03T01:28:37+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "MusicRecording_fourfreshmen.com__Recipe_amycaseycooks.com": {
+   "case_id": "MusicRecording_fourfreshmen.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.977,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.977,
+   "api_seconds": 0.977,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 927.775,
+   "total_seconds": 0.978,
+   "finished_at": "2026-12-03T01:44:06+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.3\",\"confidence\":0.75,\"rationale\":\"both contain ISO 8601 duration strings (e.g., PT5M4S) representing length/time\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "3",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Person_fite.tv__Product_flowers-idaho.com": {
+   "case_id": "Person_fite.tv__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.707,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.707,
+   "api_seconds": 0.707,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 414.168,
+   "total_seconds": 0.707,
+   "finished_at": "2026-12-03T01:51:01+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Person_fite.tv__Recipe_contentednesscooking.com": {
+   "case_id": "Person_fite.tv__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.511,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.511,
+   "api_seconds": 0.511,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 913.123,
+   "total_seconds": 0.511,
+   "finished_at": "2026-12-03T02:06:14+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Person_fite.tv__TVEpisode_tvnz.co.nz": {
+   "case_id": "Person_fite.tv__TVEpisode_tvnz.co.nz",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.495,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.495,
+   "api_seconds": 0.495,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 453.431,
+   "total_seconds": 0.495,
+   "finished_at": "2026-12-03T02:13:47+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Product_danvilleflorist.org__Product_flowers-idaho.com": {
+   "case_id": "Product_danvilleflorist.org__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.028,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.028,
+   "api_seconds": 1.028,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 375.714,
+   "total_seconds": 1.029,
+   "finished_at": "2026-12-03T02:20:04+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.96,\"rationale\":\"both contain product names/descriptions\"},{\"source\":\"left.1\",\"target\":\"right.4\",\"confidence\":0.93,\"rationale\":\"both list product categories or occasion tags\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.99,\"rationale\":\"identical delivery mode URI values\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.90,\"rationale\":\"both indicate stock availability status\"},{\"source\":\"left.4\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"both contain SKU-like codes (UFN prefixes)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.96
+    },
+    {
+     "source": "1",
+     "target": "4",
+     "confidence": 0.93
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.99
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Product_danvilleflorist.org__SportsEvent_footballzz.co.uk": {
+   "case_id": "Product_danvilleflorist.org__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.645,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.645,
+   "api_seconds": 0.645,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 553.682,
+   "total_seconds": 0.645,
+   "finished_at": "2026-12-03T02:29:18+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Product_flowers-idaho.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Product_flowers-idaho.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.68,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.68,
+   "api_seconds": 0.68,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 479.316,
+   "total_seconds": 0.68,
+   "finished_at": "2026-12-03T02:37:18+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Recipe_amycaseycooks.com__Recipe_contentednesscooking.com": {
+   "case_id": "Recipe_amycaseycooks.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.454,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.454,
+   "api_seconds": 2.454,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 1271.239,
+   "total_seconds": 2.454,
+   "finished_at": "2026-12-03T02:58:32+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.97,\"rationale\":\"both contain the recipe name\"},{\"source\":\"left.1\",\"target\":\"right.10\",\"confidence\":0.94,\"rationale\":\"both list ingredient text for the recipe\"},{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.93,\"rationale\":\"both give the number of servings or portions\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"both represent preparation time in ISO 8601 duration format\"},{\"source\":\"left.5\",\"target\":\"right.5\",\"confidence\":0.91,\"rationale\":\"both represent cooking time in ISO 8601 duration format\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.95,\"rationale\":\"both indicate the cuisine type\"},{\"source\":\"left.8\",\"target\":\"right.8\",\"confidence\":0.90,\"rationale\":\"both contain keyword tags describing the recipe\"},{\"source\":\"left.9\",\"target\":\"right.9\",\"confidence\":0.88,\"rationale\":\"both list cooking method or equipment time values\"},{\"source\":\"left.12\",\"target\":\"right.13\",\"confidence\":0.85,\"rationale\":\"both are numeric rating values (e.g., 5.0)\"},{\"source\":\"left.13\",\"target\":\"right.14\",\"confidence\":0.84,\"rationale\":\"both are numeric values likely representing a secondary rating or score\"},{\"source\":\"left.14\",\"target\":\"right.6\",\"confidence\":0.89,\"rationale\":\"both categorize the meal type (e.g., entree, appetizer)\"},{\"source\":\"left.15\",\"target\":\"right.20\",\"confidence\":0.90,\"rationale\":\"both give calorie information\"},{\"source\":\"left.16\",\"target\":\"right.15\",\"confidence\":0.91,\"rationale\":\"both express total fat in grams\"},{\"source\":\"left.17\",\"target\":\"right.24\",\"confidence\":0.88,\"rationale\":\"both provide protein amount in grams\"},{\"source\":\"left.18\",\"target\":\"right.18\",\"confidence\":0.93,\"rationale\":\"both specify trans fat content\"},{\"source\":\"left.19\",\"target\":\"right.19\",\"confidence\":0.92,\"rationale\":\"both specify unsaturated fat content\"},{\"source\":\"left.20\",\"target\":\"right.25\",\"confidence\":0.90,\"rationale\":\"both give sugar amount in grams\"},{\"source\":\"left.21\",\"target\":\"right.27\",\"confidence\":0.89,\"rationale\":\"both give sodium amount in grams\"},{\"source\":\"left.22\",\"target\":\"right.22\",\"confidence\":0.87,\"rationale\":\"both give cholesterol amount\"},{\"source\":\"left.23\",\"target\":\"right.23\",\"confidence\":0.94,\"rationale\":\"both give carbohydrate amount in grams\"},{\"source\":\"left.24\",\"target\":\"right.21\",\"confidence\":0.86,\"rationale\":\"both give fiber amount in grams\"},{\"source\":\"left.25\",\"target\":\"right.26\",\"confidence\":0.88,\"rationale\":\"both give saturated fat amount in grams\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.97
+    },
+    {
+     "source": "1",
+     "target": "10",
+     "confidence": 0.94
+    },
+    {
+     "source": "12",
+     "target": "13",
+     "confidence": 0.85
+    },
+    {
+     "source": "13",
+     "target": "14",
+     "confidence": 0.84
+    },
+    {
+     "source": "14",
+     "target": "6",
+     "confidence": 0.89
+    },
+    {
+     "source": "15",
+     "target": "20",
+     "confidence": 0.9
+    },
+    {
+     "source": "16",
+     "target": "15",
+     "confidence": 0.91
+    },
+    {
+     "source": "17",
+     "target": "24",
+     "confidence": 0.88
+    },
+    {
+     "source": "18",
+     "target": "18",
+     "confidence": 0.93
+    },
+    {
+     "source": "19",
+     "target": "19",
+     "confidence": 0.92
+    },
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.93
+    },
+    {
+     "source": "20",
+     "target": "25",
+     "confidence": 0.9
+    },
+    {
+     "source": "21",
+     "target": "27",
+     "confidence": 0.89
+    },
+    {
+     "source": "22",
+     "target": "22",
+     "confidence": 0.87
+    },
+    {
+     "source": "23",
+     "target": "23",
+     "confidence": 0.94
+    },
+    {
+     "source": "24",
+     "target": "21",
+     "confidence": 0.86
+    },
+    {
+     "source": "25",
+     "target": "26",
+     "confidence": 0.88
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.92
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.91
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.95
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "confidence": 0.9
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": []
+  }
+ }
+}

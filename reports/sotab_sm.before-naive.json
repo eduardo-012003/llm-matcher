@@ -1,0 +1,3442 @@
+{
+  "rows": [
+    {
+      "method": "same_index",
+      "test": {
+        "precision": 0.4667,
+        "recall": 0.2168,
+        "f1": 0.2961,
+        "tp": 49,
+        "fp": 56,
+        "fn": 177
+      },
+      "seconds": 0.0
+    },
+    {
+      "method": "coma",
+      "params": {
+        "use_instances": true,
+        "use_schema": false,
+        "delta": 0.5
+      },
+      "threshold": 0.0,
+      "valid_f1": 0.4858,
+      "test": {
+        "precision": 0.5766,
+        "recall": 0.3496,
+        "f1": 0.4353,
+        "tp": 79,
+        "fp": 58,
+        "fn": 147
+      },
+      "grid": [
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": null,
+          "valid_f1": 0.3836
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.4386
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.375
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.35
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3282
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3263
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3191
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.2826
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.2667
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.2472
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.2171
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.2093
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1882
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1882
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1882
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.1566
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1455
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.1235
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.05
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0759
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": null,
+          "valid_f1": 0.3946
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.4444
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3868
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3627
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3417
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3402
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3333
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.2888
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.2732
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.2541
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.2247
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.2184
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.1687
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1463
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.1235
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.15
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0759
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": null,
+          "valid_f1": 0.3929
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.4667
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.4147
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3846
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3645
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3636
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3571
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3053
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.2903
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.2717
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.2333
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.2159
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.186
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.186
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.186
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.1566
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.135
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.3
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0759
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": null,
+          "valid_f1": 0.4483
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.4858
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.4525
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.4135
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3824
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3819
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3655
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3229
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.2995
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.2811
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.2444
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.2286
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.1687
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1463
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.1235
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 0.5
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0759
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": null,
+          "valid_f1": 0.4634
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.4729
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.4554
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.4131
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3942
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3861
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.37
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3282
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3158
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.2995
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.2541
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.2273
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1977
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1988
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.1687
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1463
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.1235
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": false,
+            "delta": 1.0
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0759
+        }
+      ],
+      "seconds": 52.1
+    },
+    {
+      "method": "coma_schema_instances",
+      "params": {
+        "use_instances": true,
+        "use_schema": true,
+        "delta": 0.05
+      },
+      "threshold": 0.0,
+      "valid_f1": 0.3347,
+      "test": {
+        "precision": 0.4954,
+        "recall": 0.2389,
+        "f1": 0.3224,
+        "tp": 54,
+        "fp": 55,
+        "fn": 172
+      },
+      "grid": [
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": null,
+          "valid_f1": 0.3207
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1714
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1529
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1212
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.122
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1111
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.0994
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0881
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.05
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": null,
+          "valid_f1": 0.3207
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1714
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1529
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1212
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.122
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1111
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.0994
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0881
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.15
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": null,
+          "valid_f1": 0.3207
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1714
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1529
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1212
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.122
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1111
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.0994
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0881
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.3
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": null,
+          "valid_f1": 0.3277
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1714
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1529
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1212
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.122
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1111
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.0994
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0881
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 0.5
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": null,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.3347
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.1714
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.1529
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.1212
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.122
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1111
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.0994
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0881
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "use_instances": true,
+            "use_schema": true,
+            "delta": 1.0
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0513
+        }
+      ],
+      "seconds": 52.7
+    },
+    {
+      "method": "cupid",
+      "params": {
+        "th_accept": 0.5,
+        "w_struct": 0.2
+      },
+      "threshold": 0.7,
+      "valid_f1": 0.3794,
+      "test": {
+        "precision": 0.6204,
+        "recall": 0.2965,
+        "f1": 0.4012,
+        "tp": 67,
+        "fp": 41,
+        "fn": 159
+      },
+      "grid": [
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": null,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.368
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.3644
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.3421
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1047
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.2
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": null,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.368
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.368
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.3421
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.3421
+        },
+        {
+          "params": {
+            "th_accept": 0.5,
+            "w_struct": 0.5
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": null,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.3794
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.368
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.3644
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.3421
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1047
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.2
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": null,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.378
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.368
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.368
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.3421
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.3421
+        },
+        {
+          "params": {
+            "th_accept": 0.7,
+            "w_struct": 0.5
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0
+        }
+      ],
+      "seconds": 5.1
+    },
+    {
+      "method": "jaccard_levenshtein",
+      "params": {
+        "threshold_dist": 0.6
+      },
+      "threshold": 0.0,
+      "valid_f1": 0.3902,
+      "test": {
+        "precision": 0.6667,
+        "recall": 0.2655,
+        "f1": 0.3797,
+        "tp": 60,
+        "fp": 30,
+        "fn": 166
+      },
+      "grid": [
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": null,
+          "valid_f1": 0.3592
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3524
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3618
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3655
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3505
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3455
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3368
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3404
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.3316
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.3152
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.3152
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.2983
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.2983
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.2793
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.2599
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.2299
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.2197
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.2093
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.2093
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1893
+        },
+        {
+          "params": {
+            "threshold_dist": 0.5
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.1566
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": null,
+          "valid_f1": 0.37
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3902
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.3646
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.3333
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.3169
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.3094
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.3
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.3
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.2712
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.2614
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.2514
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.2414
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.2312
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.2209
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.2
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.1786
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.1566
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.1566
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.1227
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "threshold_dist": 0.6
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.0759
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": null,
+          "valid_f1": 0.3216
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3529
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.2919
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.2444
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.2373
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.2386
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.2386
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.2184
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.1977
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.1765
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.1667
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.1557
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.122
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.0988
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.0988
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.087
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.087
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.087
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0755
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.0633
+        },
+        {
+          "params": {
+            "threshold_dist": 0.7
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.051
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": null,
+          "valid_f1": 0.3109
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3452
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.2556
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.2159
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.2171
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.2093
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.2
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.1786
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.1566
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.1455
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.1341
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.0875
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.0637
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.0387
+        },
+        {
+          "params": {
+            "threshold_dist": 0.8
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.026
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": null,
+          "valid_f1": 0.3109
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.0,
+          "valid_f1": 0.3535
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.05,
+          "valid_f1": 0.2556
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.1,
+          "valid_f1": 0.2159
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.15,
+          "valid_f1": 0.2171
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.2,
+          "valid_f1": 0.2093
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.25,
+          "valid_f1": 0.1893
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.3,
+          "valid_f1": 0.1677
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.35,
+          "valid_f1": 0.135
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.4,
+          "valid_f1": 0.1235
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.45,
+          "valid_f1": 0.1118
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.5,
+          "valid_f1": 0.0759
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.55,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.6,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.65,
+          "valid_f1": 0.0513
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.7,
+          "valid_f1": 0.0387
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.75,
+          "valid_f1": 0.0387
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.8,
+          "valid_f1": 0.0387
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.85,
+          "valid_f1": 0.0387
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.9,
+          "valid_f1": 0.026
+        },
+        {
+          "params": {
+            "threshold_dist": 0.9
+          },
+          "threshold": 0.95,
+          "valid_f1": 0.026
+        }
+      ],
+      "seconds": 80.8
+    },
+    {
+      "method": "baseline",
+      "model": null,
+      "answered": 93,
+      "pairs": 93,
+      "test": {
+        "precision": 0.4667,
+        "recall": 0.2168,
+        "f1": 0.2961,
+        "tp": 49,
+        "fp": 56,
+        "fn": 177
+      },
+      "errors": [],
+      "seconds": 1.0
+    },
+    {
+      "method": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "answered": 93,
+      "pairs": 93,
+      "test": {
+        "precision": 0.9608,
+        "recall": 0.4336,
+        "f1": 0.5976,
+        "tp": 98,
+        "fp": 4,
+        "fn": 128
+      },
+      "errors": [],
+      "seconds": 289.8
+    },
+    {
+      "method": "groq",
+      "model": "openai/gpt-oss-120b",
+      "answered": 93,
+      "pairs": 93,
+      "test": {
+        "precision": 0.8952,
+        "recall": 0.4159,
+        "f1": 0.568,
+        "tp": 94,
+        "fp": 11,
+        "fn": 132
+      },
+      "errors": [],
+      "seconds": 978.7
+    }
+  ]
+}

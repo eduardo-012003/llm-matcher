@@ -99,8 +99,8 @@ def main() -> None:
     for index, pair in enumerate(pairs, 1):
         key = (pair.left, pair.right)
         case = s.to_case(pair, tables)
-        predicted["gemini"][key] = {tuple(item) for item in gemini[case.id]}
-        predicted["groq"][key] = {tuple(item) for item in groq[case.id]}
+        predicted["gemini"][key] = _pair_set(gemini[case.id])
+        predicted["groq"][key] = _pair_set(groq[case.id])
         predicted["same_index"][key] = {
             (left, right) for left, right, _ in pair.candidates if left == right
         }
@@ -404,6 +404,16 @@ def main() -> None:
     lines.extend(case_blocks)
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {OUT} ({OUT.stat().st_size:,} bytes), cartesian {cartesian}, labeled {labeled_n}")
+
+
+def _pair_set(entry: list[object]) -> set[tuple[str, str]]:
+    pairs = set()
+    for item in entry:
+        if isinstance(item, dict):
+            pairs.add((str(item["source"]), str(item["target"])))
+        else:
+            pairs.add((str(item[0]), str(item[1])))
+    return pairs
 
 
 def fmt(pairs: list[tuple[str, str]]) -> str:

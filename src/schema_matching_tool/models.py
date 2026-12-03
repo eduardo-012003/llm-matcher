@@ -54,7 +54,7 @@ class Schema:
                 if column.description:
                     text += f": {column.description}"
                 if column.samples:
-                    shown = ", ".join(column.samples[:5])
+                    shown = ", ".join(column.samples)
                     text += f"  samples: {shown}"
                 lines.append(text)
         return "\n".join(lines)

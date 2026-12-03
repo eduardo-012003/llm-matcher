@@ -101,6 +101,25 @@ def test_groq_uses_its_openai_compatible_endpoint() -> None:
     assert provider.match(CASE).pairs() == {("customers.email", "party.email_address")}
 
 
+def test_ollama_needs_no_key_and_sets_the_context_window() -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert str(request.url) == "http://localhost:9999/api/chat"
+        body = json.loads(request.content)
+        assert body["model"] == "gpt-oss:20b"
+        assert body["think"] == "low"
+        assert body["format"] == "json"
+        assert body["options"]["num_ctx"] >= 8192
+        return httpx.Response(200, json={"message": {"content": json.dumps(MAPPING)}, "eval_count": 42})
+
+    provider = build_provider(
+        "ollama",
+        env={"OLLAMA_URL": "http://localhost:9999/"},
+        client=httpx.Client(transport=httpx.MockTransport(handler)),
+    )
+    assert provider.match(CASE).pairs() == {("customers.email", "party.email_address")}
+    assert provider.last_stats["eval_count"] == 42
+
+
 def test_rate_limit_carries_retry_after() -> None:
     def handler(_request: httpx.Request) -> httpx.Response:
         return httpx.Response(429, headers={"retry-after": "7"}, json={"error": {"message": "slow down"}})

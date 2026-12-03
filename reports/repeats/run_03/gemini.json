@@ -1,0 +1,2667 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "calls": {
+  "Book_helpp.me.uk__Book_jasabandarq.co": {
+   "case_id": "Book_helpp.me.uk__Book_jasabandarq.co",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.015,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.015,
+   "api_seconds": 1.015,
+   "wait_seconds": 0.0,
+   "total_seconds": 1.015,
+   "finished_at": "2026-12-03T00:06:15+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both represent the book title/description strings containing promotional text and book names.\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"Both represent the author names.\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.95,\"rationale\":\"Both represent ISBN numbers.\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.95,\"rationale\":\"Both represent book formats like Hardcover, Paperback.\"},{\"source\":\"left.5\",\"target\":\"right.5\",\"confidence\":0.95,\"rationale\":\"Both represent the language of the book.\"},{\"source\":\"left.6\",\"target\":\"right.6\",\"confidence\":0.95,\"rationale\":\"Both represent author names redundantly.\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.95,\"rationale\":\"Both represent rating numbers.\"},{\"source\":\"left.3\",\"target\":\"right.8\",\"confidence\":0.95,\"rationale\":\"Both represent timestamps.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "8",
+     "confidence": 0.95
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.95
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.95
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.95
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_helpp.me.uk__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.58,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.58,
+   "api_seconds": 0.58,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.58,
+   "finished_at": "2026-12-03T00:06:15+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.85,\"rationale\":\"Both represent timestamp strings in ISO 8601 format.\"},{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.85,\"rationale\":\"Both represent language codes.\"}]}",
+   "matches": [
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.85
+    },
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_datingagencyconference.com": {
+   "case_id": "Book_helpp.me.uk__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.681,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.681,
+   "api_seconds": 0.681,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.681,
+   "finished_at": "2026-12-03T00:06:16+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.8\",\"confidence\":0.75,\"rationale\":\"Both represent language codes (English vs en-US)\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "8",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_idate2029.com": {
+   "case_id": "Book_helpp.me.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.493,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.493,
+   "api_seconds": 0.493,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.493,
+   "finished_at": "2026-12-03T00:06:17+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Hotel_trivago.com.ph": {
+   "case_id": "Book_helpp.me.uk__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.484,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.484,
+   "api_seconds": 0.484,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.484,
+   "finished_at": "2026-12-03T00:06:17+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.115,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.617,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.617,
+   "api_seconds": 0.918,
+   "wait_seconds": 17.0,
+   "total_seconds": 17.918,
+   "finished_at": "2026-12-03T00:06:35+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Movie_bollywoodmdb.com": {
+   "case_id": "Book_helpp.me.uk__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.57,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.57,
+   "api_seconds": 0.57,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.57,
+   "finished_at": "2026-12-03T00:06:36+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.3\",\"target\":\"right.1\",\"confidence\":0.75,\"rationale\":\"both represent ISO date-time strings\"},{\"source\":\"left.5\",\"target\":\"right.3\",\"confidence\":0.9,\"rationale\":\"both represent language names (English, Hindi)\"}]}",
+   "matches": [
+    {
+     "source": "3",
+     "target": "1",
+     "confidence": 0.75
+    },
+    {
+     "source": "5",
+     "target": "3",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__MusicAlbum_epitaph.com": {
+   "case_id": "Book_helpp.me.uk__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.476,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.476,
+   "api_seconds": 0.476,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.476,
+   "finished_at": "2026-12-03T00:06:36+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_helpp.me.uk__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 4,
+   "attempt_log": [
+    {
+     "seconds": 0.096,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.193,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.243,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.934,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.934,
+   "api_seconds": 1.466,
+   "wait_seconds": 38.0,
+   "total_seconds": 39.468,
+   "finished_at": "2026-12-03T00:07:16+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Recipe_amycaseycooks.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.445,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.445,
+   "api_seconds": 0.445,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.445,
+   "finished_at": "2026-12-03T00:07:16+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Recipe_contentednesscooking.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.574,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.574,
+   "api_seconds": 0.574,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.575,
+   "finished_at": "2026-12-03T00:07:17+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.7\",\"target\":\"right.13\",\"confidence\":0.85,\"rationale\":\"both represent ratings or review scores (e.g., 3.1 vs 4.7)\"}]}",
+   "matches": [
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_jasabandarq.co__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.48,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.48,
+   "api_seconds": 0.48,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.48,
+   "finished_at": "2026-12-03T00:07:17+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.8\",\"target\":\"right.3\",\"confidence\":0.75,\"rationale\":\"Both represent datetime/timestamp strings.\"}]}",
+   "matches": [
+    {
+     "source": "8",
+     "target": "3",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Event_datingagencyconference.com": {
+   "case_id": "Book_jasabandarq.co__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.407,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.407,
+   "api_seconds": 0.407,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.407,
+   "finished_at": "2026-12-03T00:07:18+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Event_idate2029.com": {
+   "case_id": "Book_jasabandarq.co__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.434,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.434,
+   "api_seconds": 0.434,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.434,
+   "finished_at": "2026-12-03T00:07:18+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Hotel_trivago.com.ph": {
+   "case_id": "Book_jasabandarq.co__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.469,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.469,
+   "api_seconds": 0.469,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.469,
+   "finished_at": "2026-12-03T00:07:19+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.689,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.689,
+   "api_seconds": 0.689,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.689,
+   "finished_at": "2026-12-03T00:07:19+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.436,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.436,
+   "api_seconds": 0.436,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.436,
+   "finished_at": "2026-12-03T00:07:20+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Movie_bollywoodmdb.com": {
+   "case_id": "Book_jasabandarq.co__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.571,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.571,
+   "api_seconds": 0.571,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.571,
+   "finished_at": "2026-12-03T00:07:20+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.5\",\n      \"target\": \"right.3\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both columns represent language values.\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "3",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__MusicAlbum_epitaph.com": {
+   "case_id": "Book_jasabandarq.co__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.635,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.635,
+   "api_seconds": 0.635,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.636,
+   "finished_at": "2026-12-03T00:07:21+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_jasabandarq.co__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.495,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.495,
+   "api_seconds": 0.495,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.495,
+   "finished_at": "2026-12-03T00:07:22+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Product_danvilleflorist.org": {
+   "case_id": "Book_jasabandarq.co__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.43,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.43,
+   "api_seconds": 0.43,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.43,
+   "finished_at": "2026-12-03T00:07:22+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Recipe_amycaseycooks.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.553,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.553,
+   "api_seconds": 0.553,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.554,
+   "finished_at": "2026-12-03T00:07:23+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Recipe_contentednesscooking.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.629,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.629,
+   "api_seconds": 0.629,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.629,
+   "finished_at": "2026-12-03T00:07:23+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.7\",\n      \"target\": \"right.13\",\n      \"confidence\": 0.85,\n      \"rationale\": \"both represent numerical ratings with similar scale values\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.102,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.686,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.686,
+   "api_seconds": 0.788,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.789,
+   "finished_at": "2026-12-03T00:07:30+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.8\",\"confidence\":0.9,\"rationale\":\"Both columns represent language/locale codes (en-gb vs en-US).\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "8",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Event_idate2029.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.484,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.484,
+   "api_seconds": 0.484,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.484,
+   "finished_at": "2026-12-03T00:07:31+00:00",
+   "raw": "{\"matches\": [{\"source\": \"left.4\", \"target\": \"right.7\", \"confidence\": 0.85, \"rationale\": \"both represent language codes\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "7",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph": {
+   "case_id": "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.422,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.422,
+   "api_seconds": 0.422,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.422,
+   "finished_at": "2026-12-03T00:07:31+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.789,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.789,
+   "api_seconds": 0.789,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.789,
+   "finished_at": "2026-12-03T00:07:32+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.1\",\n      \"target\": \"right.1\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both columns represent ISO-8601 formatted timestamps (dateCreated/dateModified).\"\n    },\n    {\n      \"source\": \"left.3\",\n      \"target\": \"right.5\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both columns represent ISO-8601 formatted modification timestamps.\"\n    },\n    {\n      \"source\": \"left.6\",\n      \"target\": \"right.6\",\n      \"confidence\": 0.65,\n      \"rationale\": \"Both represent person names (author/creator vs director/person associated with the creative work).\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "5",
+     "confidence": 0.85
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.65
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.625,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.625,
+   "api_seconds": 0.625,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.625,
+   "finished_at": "2026-12-03T00:07:32+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.6\",\n      \"target\": \"right.5\",\n      \"confidence\": 0.8,\n      \"rationale\": \"both represent creator or artist names\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "6",
+     "target": "5",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 4,
+   "attempt_log": [
+    {
+     "seconds": 0.09,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.173,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.684,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.684,
+   "api_seconds": 1.133,
+   "wait_seconds": 38.0,
+   "total_seconds": 39.134,
+   "finished_at": "2026-12-03T00:08:12+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.602,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.602,
+   "api_seconds": 0.602,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.602,
+   "finished_at": "2026-12-03T00:08:12+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.574,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.574,
+   "api_seconds": 0.574,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.574,
+   "finished_at": "2026-12-03T00:08:13+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Event_idate2029.com": {
+   "case_id": "Event_datingagencyconference.com__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.028,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.028,
+   "api_seconds": 2.028,
+   "wait_seconds": 0.0,
+   "total_seconds": 2.028,
+   "finished_at": "2026-12-03T00:08:15+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.0\",\n      \"target\": \"right.1\",\n      \"confidence\": 0.85,\n      \"rationale\": \"both represent event start date and time timestamps\"\n    },\n    {\n      \"source\": \"left.1\",\n      \"target\": \"right.0\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both contain long text descriptions and event names\"\n    },\n    {\n      \"source\": \"left.2\",\n      \"target\": \"right.2\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent event end date and time timestamps\"\n    },\n    {\n      \"source\": \"left.3\",\n      \"target\": \"right.3\",\n      \"confidence\": 0.99,\n      \"rationale\": \"both contain organizer/company name values like I.B.C. LTD.\"\n    },\n    {\n      \"source\": \"left.4\",\n      \"target\": \"right.4\",\n      \"confidence\": 0.99,\n      \"rationale\": \"both contain duration strings in ISO 8601 format\"\n    },\n    {\n      \"source\": \"left.5\",\n      \"target\": \"right.5\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both contain hyphenated code strings like room or offer identifiers\"\n    },\n    {\n      \"source\": \"left.6\",\n      \"target\": \"right.8\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both contain the event or organization name Internet Dating Conference\"\n    },\n    {\n      \"source\": \"left.7\",\n      \"target\": \"right.6\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent time offset values\"\n    },\n    {\n      \"source\": \"left.8\",\n      \"target\": \"right.7\",\n      \"confidence\": 0.99,\n      \"rationale\": \"both represent language codes such as en-US\"\n    },\n    {\n      \"source\": \"left.9\",\n      \"target\": \"right.12\",\n      \"confidence\": 0.75,\n      \"rationale\": \"both contain location or status descriptions such as To Be Announced\"\n    },\n    {\n      \"source\": \"left.10\",\n      \"target\": \"right.9\",\n      \"confidence\": 0.99,\n      \"rationale\": \"both contain schema.org availability URIs\"\n    },\n    {\n      \"source\": \"left.11\",\n      \"target\": \"right.10\",\n      \"confidence\": 0.99,\n      \"rationale\": \"both contain currency codes such as EURO\"\n    },\n    {\n      \"source\": \"left.12\",\n      \"target\": \"right.11\",\n      \"confidence\": 0.99,\n      \"rationale\": \"both contain default epoch timestamps\"\n    },\n    {\n      \"source\": \"left.13\",\n      \"target\": \"right.15\",\n      \"confidence\": 0.85,\n      \"rationale\": \"both represent numeric counts or identifiers\"\n    },\n    {\n      \"source\": \"left.14\",\n      \"target\": \"right.14\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both represent monetary values or large numeric quantities\"\n    },\n    {\n      \"source\": \"left.15\",\n      \"target\": \"right.13\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both represent rating values like 4.7\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.85
+    },
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.9
+    },
+    {
+     "source": "10",
+     "target": "9",
+     "confidence": 0.99
+    },
+    {
+     "source": "11",
+     "target": "10",
+     "confidence": 0.99
+    },
+    {
+     "source": "12",
+     "target": "11",
+     "confidence": 0.99
+    },
+    {
+     "source": "13",
+     "target": "15",
+     "confidence": 0.85
+    },
+    {
+     "source": "14",
+     "target": "14",
+     "confidence": 0.9
+    },
+    {
+     "source": "15",
+     "target": "13",
+     "confidence": 0.9
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.99
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.99
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.9
+    },
+    {
+     "source": "6",
+     "target": "8",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "6",
+     "confidence": 0.95
+    },
+    {
+     "source": "8",
+     "target": "7",
+     "confidence": 0.99
+    },
+    {
+     "source": "9",
+     "target": "12",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Hotel_trivago.com.ph": {
+   "case_id": "Event_datingagencyconference.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.558,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.558,
+   "api_seconds": 0.558,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.559,
+   "finished_at": "2026-12-03T00:08:15+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.575,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.575,
+   "api_seconds": 0.575,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.575,
+   "finished_at": "2026-12-03T00:08:16+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.15\",\"target\":\"right.10\",\"confidence\":0.75,\"rationale\":\"both represent numerical ratings or review counts\"}]}",
+   "matches": [
+    {
+     "source": "15",
+     "target": "10",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.435,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.435,
+   "api_seconds": 0.435,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.435,
+   "finished_at": "2026-12-03T00:08:17+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Movie_bollywoodmdb.com": {
+   "case_id": "Event_datingagencyconference.com__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.72,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.72,
+   "api_seconds": 0.72,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.72,
+   "finished_at": "2026-12-03T00:08:17+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.15\",\n      \"target\": \"right.8\",\n      \"confidence\": 0.85,\n      \"rationale\": \"both represent rating values\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "15",
+     "target": "8",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__MusicAlbum_epitaph.com": {
+   "case_id": "Event_datingagencyconference.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.427,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.427,
+   "api_seconds": 0.427,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.427,
+   "finished_at": "2026-12-03T00:08:18+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__MusicAlbum_linga.org": {
+   "case_id": "Event_datingagencyconference.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.435,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.435,
+   "api_seconds": 0.435,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.435,
+   "finished_at": "2026-12-03T00:08:18+00:00",
+   "raw": "{\n  \"matches\": []\n}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Event_datingagencyconference.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.635,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.635,
+   "api_seconds": 0.635,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.635,
+   "finished_at": "2026-12-03T00:08:19+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Product_danvilleflorist.org": {
+   "case_id": "Event_datingagencyconference.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.432,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.432,
+   "api_seconds": 0.432,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.432,
+   "finished_at": "2026-12-03T00:08:19+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Product_flowers-idaho.com": {
+   "case_id": "Event_datingagencyconference.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.434,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.434,
+   "api_seconds": 0.434,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.434,
+   "finished_at": "2026-12-03T00:08:20+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Recipe_amycaseycooks.com": {
+   "case_id": "Event_datingagencyconference.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.102,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.657,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.657,
+   "api_seconds": 0.759,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.759,
+   "finished_at": "2026-12-03T00:08:27+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.15\",\"target\":\"right.12\",\"confidence\":0.75,\"rationale\":\"both represent rating values\"}]}",
+   "matches": [
+    {
+     "source": "15",
+     "target": "12",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Recipe_contentednesscooking.com": {
+   "case_id": "Event_datingagencyconference.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.534,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.534,
+   "api_seconds": 0.534,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.534,
+   "finished_at": "2026-12-03T00:08:27+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.15\",\n      \"target\": \"right.13\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both represent rating values (e.g., 4.7)\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "15",
+     "target": "13",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Event_datingagencyconference.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.101,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.178,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.643,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.643,
+   "api_seconds": 0.922,
+   "wait_seconds": 17.0,
+   "total_seconds": 17.924,
+   "finished_at": "2026-12-03T00:08:45+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.85,\"rationale\":\"Both represent event start dates and times.\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.85,\"rationale\":\"Both represent event end dates and times.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.85
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__Hotel_trivago.com.ph": {
+   "case_id": "Event_idate2029.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.541,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.541,
+   "api_seconds": 0.541,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.541,
+   "finished_at": "2026-12-03T00:08:46+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.13\",\"target\":\"right.12\",\"confidence\":0.85,\"rationale\":\"Both columns represent ratings or review scores with similar sample values.\"}]}",
+   "matches": [
+    {
+     "source": "13",
+     "target": "12",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Event_idate2029.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.707,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.707,
+   "api_seconds": 0.707,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.708,
+   "finished_at": "2026-12-03T00:08:46+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.13\",\n      \"target\": \"right.10\",\n      \"confidence\": 0.7,\n      \"rationale\": \"both columns represent rating values\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "13",
+     "target": "10",
+     "confidence": 0.7
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Event_idate2029.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.09,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.562,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.562,
+   "api_seconds": 0.652,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.653,
+   "finished_at": "2026-12-03T00:08:53+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__Movie_bollywoodmdb.com": {
+   "case_id": "Event_idate2029.com__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.081,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.691,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.691,
+   "api_seconds": 0.772,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.772,
+   "finished_at": "2026-12-03T00:09:00+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__MusicAlbum_epitaph.com": {
+   "case_id": "Event_idate2029.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.42,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.42,
+   "api_seconds": 0.42,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.42,
+   "finished_at": "2026-12-03T00:09:00+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__MusicAlbum_linga.org": {
+   "case_id": "Event_idate2029.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.434,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.434,
+   "api_seconds": 0.434,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.434,
+   "finished_at": "2026-12-03T00:09:01+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Event_idate2029.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.424,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.424,
+   "api_seconds": 0.424,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.424,
+   "finished_at": "2026-12-03T00:09:01+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__Product_danvilleflorist.org": {
+   "case_id": "Event_idate2029.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.419,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.419,
+   "api_seconds": 0.419,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.419,
+   "finished_at": "2026-12-03T00:09:02+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__Product_flowers-idaho.com": {
+   "case_id": "Event_idate2029.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.56,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.56,
+   "api_seconds": 0.56,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.56,
+   "finished_at": "2026-12-03T00:09:02+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Event_idate2029.com__Recipe_contentednesscooking.com": {
+   "case_id": "Event_idate2029.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.689,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.689,
+   "api_seconds": 0.689,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.689,
+   "finished_at": "2026-12-03T00:09:03+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.13\",\n      \"target\": \"right.13\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent ratings with similar float values like 4.7\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "13",
+     "target": "13",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Event_idate2029.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Event_idate2029.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.514,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.514,
+   "api_seconds": 0.514,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.514,
+   "finished_at": "2026-12-03T00:09:03+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"Both represent event start time/date timestamps.\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.95,\"rationale\":\"Both represent event end time/date timestamps.\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__Hotel_trivago.com.ph": {
+   "case_id": "Hotel_elounda.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.022,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.022,
+   "api_seconds": 1.022,
+   "wait_seconds": 0.0,
+   "total_seconds": 1.022,
+   "finished_at": "2026-12-03T00:09:05+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.0\",\n      \"target\": \"right.0\",\n      \"confidence\": 0.95,\n      \"rationale\": \"Both columns represent hotel names.\"\n    },\n    {\n      \"source\": \"left.3\",\n      \"target\": \"right.3\",\n      \"confidence\": 0.9,\n      \"rationale\": \"Both columns represent check-in times.\"\n    },\n    {\n      \"source\": \"left.4\",\n      \"target\": \"right.11\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both represent geographic latitude coordinates.\"\n    },\n    {\n      \"source\": \"left.5\",\n      \"target\": \"right.10\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both represent geographic longitude coordinates.\"\n    },\n    {\n      \"source\": \"left.6\",\n      \"target\": \"right.1\",\n      \"confidence\": 0.9,\n      \"rationale\": \"Both columns represent check-out times.\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "11",
+     "confidence": 0.85
+    },
+    {
+     "source": "5",
+     "target": "10",
+     "confidence": 0.85
+    },
+    {
+     "source": "6",
+     "target": "1",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Hotel_elounda.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.634,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.634,
+   "api_seconds": 0.634,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.634,
+   "finished_at": "2026-12-03T00:09:05+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.85,\"rationale\":\"Both represent telephone numbers.\"},{\"source\":\"left.4\",\"target\":\"right.14\",\"confidence\":0.95,\"rationale\":\"Both represent latitude coordinates.\"},{\"source\":\"left.5\",\"target\":\"right.20\",\"confidence\":0.95,\"rationale\":\"Both represent longitude coordinates.\"}]}",
+   "matches": [
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.85
+    },
+    {
+     "source": "4",
+     "target": "14",
+     "confidence": 0.95
+    },
+    {
+     "source": "5",
+     "target": "20",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Hotel_elounda.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.63,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.63,
+   "api_seconds": 0.63,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.63,
+   "finished_at": "2026-12-03T00:09:06+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.9,\"rationale\":\"both represent business names\"},{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.9,\"rationale\":\"both represent telephone numbers\"},{\"source\":\"left.4\",\"target\":\"right.14\",\"confidence\":0.95,\"rationale\":\"both represent latitude coordinates\"},{\"source\":\"left.5\",\"target\":\"right.13\",\"confidence\":0.95,\"rationale\":\"both represent longitude coordinates\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.9
+    },
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "14",
+     "confidence": 0.95
+    },
+    {
+     "source": "5",
+     "target": "13",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_elounda.com__MusicAlbum_linga.org": {
+   "case_id": "Hotel_elounda.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.428,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.428,
+   "api_seconds": 0.428,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.428,
+   "finished_at": "2026-12-03T00:09:06+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Hotel_elounda.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Hotel_elounda.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.557,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.557,
+   "api_seconds": 0.557,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.557,
+   "finished_at": "2026-12-03T00:09:07+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Hotel_trivago.com.ph__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.074,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.074,
+   "api_seconds": 1.074,
+   "wait_seconds": 0.0,
+   "total_seconds": 1.074,
+   "finished_at": "2026-12-03T00:09:08+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.4\",\n      \"target\": \"right.5\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both represent country codes or country names\"\n    },\n    {\n      \"source\": \"left.5\",\n      \"target\": \"right.7\",\n      \"confidence\": 0.85,\n      \"rationale\": \"both represent street addresses\"\n    },\n    {\n      \"source\": \"left.6\",\n      \"target\": \"right.3\",\n      \"confidence\": 0.8,\n      \"rationale\": \"both represent postal codes\"\n    },\n    {\n      \"source\": \"left.7\",\n      \"target\": \"right.6\",\n      \"confidence\": 0.85,\n      \"rationale\": \"both represent city names\"\n    },\n    {\n      \"source\": \"left.10\",\n      \"target\": \"right.20\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both represent longitude coordinates\"\n    },\n    {\n      \"source\": \"left.11\",\n      \"target\": \"right.14\",\n      \"confidence\": 0.9,\n      \"rationale\": \"both represent latitude coordinates\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "10",
+     "target": "20",
+     "confidence": 0.9
+    },
+    {
+     "source": "11",
+     "target": "14",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "5",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.85
+    },
+    {
+     "source": "6",
+     "target": "3",
+     "confidence": 0.8
+    },
+    {
+     "source": "7",
+     "target": "6",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Hotel_trivago.com.ph__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.076,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.942,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.942,
+   "api_seconds": 1.018,
+   "wait_seconds": 6.0,
+   "total_seconds": 7.019,
+   "finished_at": "2026-12-03T00:09:15+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.85,\"rationale\":\"both represent the name of the business/hotel\"},{\"source\":\"left.2\",\"target\":\"right.5\",\"confidence\":0.85,\"rationale\":\"both list accepted payment methods/currencies or credit cards\"},{\"source\":\"left.4\",\"target\":\"right.6\",\"confidence\":0.9,\"rationale\":\"both represent country information\"},{\"source\":\"left.5\",\"target\":\"right.9\",\"confidence\":0.9,\"rationale\":\"both represent street address\"},{\"source\":\"left.6\",\"target\":\"right.10\",\"confidence\":0.9,\"rationale\":\"both represent postal code\"},{\"source\":\"left.7\",\"target\":\"right.11\",\"confidence\":0.9,\"rationale\":\"both represent city name\"},{\"source\":\"left.10\",\"target\":\"right.13\",\"confidence\":0.85,\"rationale\":\"both represent geographic coordinates (longitude)\"},{\"source\":\"left.11\",\"target\":\"right.14\",\"confidence\":0.85,\"rationale\":\"both represent geographic coordinates (latitude)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.85
+    },
+    {
+     "source": "10",
+     "target": "13",
+     "confidence": 0.85
+    },
+    {
+     "source": "11",
+     "target": "14",
+     "confidence": 0.85
+    },
+    {
+     "source": "2",
+     "target": "5",
+     "confidence": 0.85
+    },
+    {
+     "source": "4",
+     "target": "6",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "9",
+     "confidence": 0.9
+    },
+    {
+     "source": "6",
+     "target": "10",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "11",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__Movie_bollywoodmdb.com": {
+   "case_id": "Hotel_trivago.com.ph__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.612,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.612,
+   "api_seconds": 0.612,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.612,
+   "finished_at": "2026-12-03T00:09:16+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.9,\"rationale\":\"both represent countries (Spain, India, USA)\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__Person_fite.tv": {
+   "case_id": "Hotel_trivago.com.ph__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.478,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.478,
+   "api_seconds": 0.478,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.479,
+   "finished_at": "2026-12-03T00:09:16+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.6\",\"confidence\":0.85,\"rationale\":\"both represent country names\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "6",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__Recipe_contentednesscooking.com": {
+   "case_id": "Hotel_trivago.com.ph__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.082,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.57,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.57,
+   "api_seconds": 0.652,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.654,
+   "finished_at": "2026-12-03T00:09:23+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Hotel_trivago.com.ph__SportsEvent_footballzz.co.uk": {
+   "case_id": "Hotel_trivago.com.ph__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.091,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.163,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.643,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.643,
+   "api_seconds": 0.897,
+   "wait_seconds": 17.0,
+   "total_seconds": 17.898,
+   "finished_at": "2026-12-03T00:09:41+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.85,\"rationale\":\"Both columns represent countries (Spain, Switzerland, Australia, Iceland, etc.)\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__LocalBusiness_seedtechnologies.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.068,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.173,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.948,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.948,
+   "api_seconds": 1.189,
+   "wait_seconds": 17.0,
+   "total_seconds": 18.19,
+   "finished_at": "2026-12-03T00:09:59+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both represent the business name\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"Both represent telephone numbers\"},{\"source\":\"left.3\",\"target\":\"right.10\",\"confidence\":0.9,\"rationale\":\"Both represent postal codes\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.95,\"rationale\":\"Both represent email addresses\"},{\"source\":\"left.5\",\"target\":\"right.6\",\"confidence\":0.9,\"rationale\":\"Both represent country codes\"},{\"source\":\"left.6\",\"target\":\"right.11\",\"confidence\":0.9,\"rationale\":\"Both represent city names\"},{\"source\":\"left.7\",\"target\":\"right.9\",\"confidence\":0.9,\"rationale\":\"Both represent street addresses\"},{\"source\":\"left.13\",\"target\":\"right.8\",\"confidence\":0.9,\"rationale\":\"Both represent state/region codes\"},{\"source\":\"left.18\",\"target\":\"right.16\",\"confidence\":0.85,\"rationale\":\"Both represent department or service type descriptions\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "13",
+     "target": "8",
+     "confidence": 0.9
+    },
+    {
+     "source": "18",
+     "target": "16",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "10",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.95
+    },
+    {
+     "source": "5",
+     "target": "6",
+     "confidence": 0.9
+    },
+    {
+     "source": "6",
+     "target": "11",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "9",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Movie_bollywoodmdb.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.497,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.497,
+   "api_seconds": 0.497,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.497,
+   "finished_at": "2026-12-03T00:10:00+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Person_fite.tv": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.471,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.471,
+   "api_seconds": 0.471,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.471,
+   "finished_at": "2026-12-03T00:10:00+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Product_flowers-idaho.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.373,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.373,
+   "api_seconds": 0.373,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.373,
+   "finished_at": "2026-12-03T00:10:00+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Recipe_amycaseycooks.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.639,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.639,
+   "api_seconds": 0.639,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.639,
+   "finished_at": "2026-12-03T00:10:01+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Recipe_contentednesscooking.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.485,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.485,
+   "api_seconds": 0.485,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.485,
+   "finished_at": "2026-12-03T00:10:02+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "LocalBusiness_seedtechnologies.com__Person_fite.tv": {
+   "case_id": "LocalBusiness_seedtechnologies.com__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.704,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.704,
+   "api_seconds": 0.704,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.704,
+   "finished_at": "2026-12-03T00:10:02+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.6\",\n      \"target\": \"right.6\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both columns contain country information (US and United States, etc.).\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  },
+  "LocalBusiness_seedtechnologies.com__Recipe_amycaseycooks.com": {
+   "case_id": "LocalBusiness_seedtechnologies.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.493,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.493,
+   "api_seconds": 0.493,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.493,
+   "finished_at": "2026-12-03T00:10:03+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__MusicAlbum_epitaph.com": {
+   "case_id": "Movie_bollywoodmdb.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.432,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.432,
+   "api_seconds": 0.432,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.432,
+   "finished_at": "2026-12-03T00:10:03+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__MusicAlbum_linga.org": {
+   "case_id": "Movie_bollywoodmdb.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.447,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.447,
+   "api_seconds": 0.447,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.447,
+   "finished_at": "2026-12-03T00:10:04+00:00",
+   "raw": "{\n  \"matches\": []\n}",
+   "matches": [],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Movie_bollywoodmdb.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.69,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.69,
+   "api_seconds": 0.69,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.69,
+   "finished_at": "2026-12-03T00:10:05+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.0\",\n      \"target\": \"right.0\",\n      \"confidence\": 0.8,\n      \"rationale\": \"both represent the title of the creative work (movie name vs music recording title)\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__Recipe_amycaseycooks.com": {
+   "case_id": "Movie_bollywoodmdb.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.488,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.488,
+   "api_seconds": 0.488,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.488,
+   "finished_at": "2026-12-03T00:10:05+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Movie_bollywoodmdb.com__Recipe_contentednesscooking.com": {
+   "case_id": "Movie_bollywoodmdb.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.711,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.711,
+   "api_seconds": 0.711,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.711,
+   "finished_at": "2026-12-03T00:10:06+00:00",
+   "raw": "{\"matches\": [{\"source\": \"left.0\", \"target\": \"right.0\", \"confidence\": 0.85, \"rationale\": \"both represent the title/name of the item (movie vs recipe)\"}, {\"source\": \"left.8\", \"target\": \"right.13\", \"confidence\": 0.9, \"rationale\": \"both represent ratings out of 5 or numerical review ratings\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.85
+    },
+    {
+     "source": "8",
+     "target": "13",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__MusicAlbum_linga.org": {
+   "case_id": "MusicAlbum_epitaph.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.029,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.029,
+   "api_seconds": 1.029,
+   "wait_seconds": 0.0,
+   "total_seconds": 1.029,
+   "finished_at": "2026-12-03T00:10:07+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.1\",\n      \"target\": \"right.0\",\n      \"confidence\": 0.85,\n      \"rationale\": \"both represent the title of the music album or tracks\"\n    },\n    {\n      \"source\": \"left.0\",\n      \"target\": \"right.1\",\n      \"confidence\": 0.8,\n      \"rationale\": \"both represent numeric identifiers or counts associated with the music entries\"\n    },\n    {\n      \"source\": \"left.3\",\n      \"target\": \"right.3\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent URL identifiers for the music album\"\n    },\n    {\n      \"source\": \"left.4\",\n      \"target\": \"right.5\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent duration strings in ISO 8601 format (PT...S)\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.8
+    },
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.95
+    },
+    {
+     "source": "4",
+     "target": "5",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "MusicAlbum_epitaph.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.091,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.733,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.733,
+   "api_seconds": 0.824,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.824,
+   "finished_at": "2026-12-03T00:10:14+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.8,\"rationale\":\"both represent track or song names\"},{\"source\":\"left.2\",\"target\":\"right.4\",\"confidence\":0.5,\"rationale\":\"both represent release dates or years\"},{\"source\":\"left.5\",\"target\":\"right.2\",\"confidence\":0.9,\"rationale\":\"both represent artist or performer names\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.8
+    },
+    {
+     "source": "2",
+     "target": "4",
+     "confidence": 0.5
+    },
+    {
+     "source": "5",
+     "target": "2",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__Product_flowers-idaho.com": {
+   "case_id": "MusicAlbum_epitaph.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.485,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.485,
+   "api_seconds": 0.485,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.485,
+   "finished_at": "2026-12-03T00:10:14+00:00",
+   "raw": "{\n  \"matches\": []\n}",
+   "matches": [],
+   "warnings": []
+  },
+  "MusicAlbum_epitaph.com__Recipe_amycaseycooks.com": {
+   "case_id": "MusicAlbum_epitaph.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 4,
+   "attempt_log": [
+    {
+     "seconds": 0.069,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.194,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.159,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.675,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.675,
+   "api_seconds": 1.097,
+   "wait_seconds": 38.0,
+   "total_seconds": 39.098,
+   "finished_at": "2026-12-03T00:10:53+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.2\",\"target\":\"right.4\",\"confidence\":0.9,\"rationale\":\"both represent dates in ISO format (YYYY-MM-DD)\"}]}",
+   "matches": [
+    {
+     "source": "2",
+     "target": "4",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "MusicAlbum_linga.org__MusicRecording_fourfreshmen.com": {
+   "case_id": "MusicAlbum_linga.org__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.772,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.772,
+   "api_seconds": 0.772,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.772,
+   "finished_at": "2026-12-03T00:10:54+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.85,\"rationale\":\"Both represent track or song names.\"},{\"source\":\"left.5\",\"target\":\"right.1\",\"confidence\":0.90,\"rationale\":\"Both represent duration in ISO 8601 format.\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.80,\"rationale\":\"Both represent album or collection names.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.85
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.8
+    },
+    {
+     "source": "5",
+     "target": "1",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "MusicRecording_fourfreshmen.com__Product_danvilleflorist.org": {
+   "case_id": "MusicRecording_fourfreshmen.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 2,
+   "attempt_log": [
+    {
+     "seconds": 0.118,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.501,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.501,
+   "api_seconds": 0.619,
+   "wait_seconds": 6.0,
+   "total_seconds": 6.62,
+   "finished_at": "2026-12-03T00:11:01+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "MusicRecording_fourfreshmen.com__Recipe_amycaseycooks.com": {
+   "case_id": "MusicRecording_fourfreshmen.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.665,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.665,
+   "api_seconds": 0.665,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.666,
+   "finished_at": "2026-12-03T00:11:01+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.3\",\"confidence\":0.9,\"rationale\":\"Both columns represent duration values formatted in ISO 8601 duration format (e.g., PT5M4S)\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "3",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": []
+  },
+  "Person_fite.tv__Product_flowers-idaho.com": {
+   "case_id": "Person_fite.tv__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.43,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.43,
+   "api_seconds": 0.43,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.43,
+   "finished_at": "2026-12-03T00:11:02+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Person_fite.tv__Recipe_contentednesscooking.com": {
+   "case_id": "Person_fite.tv__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.414,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.414,
+   "api_seconds": 0.414,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.414,
+   "finished_at": "2026-12-03T00:11:02+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Person_fite.tv__TVEpisode_tvnz.co.nz": {
+   "case_id": "Person_fite.tv__TVEpisode_tvnz.co.nz",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.464,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.464,
+   "api_seconds": 0.464,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.464,
+   "finished_at": "2026-12-03T00:11:03+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Product_danvilleflorist.org__Product_flowers-idaho.com": {
+   "case_id": "Product_danvilleflorist.org__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.102,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.102,
+   "api_seconds": 1.102,
+   "wait_seconds": 0.0,
+   "total_seconds": 1.102,
+   "finished_at": "2026-12-03T00:11:04+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.0\",\n      \"target\": \"right.0\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent product names/titles\"\n    },\n    {\n      \"source\": \"left.1\",\n      \"target\": \"right.4\",\n      \"confidence\": 0.90,\n      \"rationale\": \"both represent categories, occasions, and descriptive tags for floral gifts\"\n    },\n    {\n      \"source\": \"left.2\",\n      \"target\": \"right.2\",\n      \"confidence\": 1.0,\n      \"rationale\": \"both represent the exact same delivery mode URL from GoodRelations ontology\"\n    },\n    {\n      \"source\": \"left.3\",\n      \"target\": \"right.3\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent product availability status\"\n    },\n    {\n      \"source\": \"left.4\",\n      \"target\": \"right.1\",\n      \"confidence\": 0.95,\n      \"rationale\": \"both represent product SKU codes with matching formats\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "4",
+     "confidence": 0.9
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 1.0
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.95
+    },
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": []
+  },
+  "Product_danvilleflorist.org__SportsEvent_footballzz.co.uk": {
+   "case_id": "Product_danvilleflorist.org__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.406,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.406,
+   "api_seconds": 0.406,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.406,
+   "finished_at": "2026-12-03T00:11:04+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Product_flowers-idaho.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Product_flowers-idaho.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.513,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.513,
+   "api_seconds": 0.513,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.513,
+   "finished_at": "2026-12-03T00:11:05+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Recipe_amycaseycooks.com__Recipe_contentednesscooking.com": {
+   "case_id": "Recipe_amycaseycooks.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.298,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.298,
+   "api_seconds": 2.298,
+   "wait_seconds": 0.0,
+   "total_seconds": 2.298,
+   "finished_at": "2026-12-03T00:11:07+00:00",
+   "raw": "{\"matches\": [\n  {\"source\": \"left.0\", \"target\": \"right.0\", \"confidence\": 0.95, \"rationale\": \"both contain recipe titles\"},\n  {\"source\": \"left.2\", \"target\": \"right.1\", \"confidence\": 0.85, \"rationale\": \"both represent recipe yield/servings\"},\n  {\"source\": \"left.4\", \"target\": \"right.2\", \"confidence\": 0.95, \"rationale\": \"both represent publication dates in YYYY-MM-DD format\"},\n  {\"source\": \"left.3\", \"target\": \"right.3\", \"confidence\": 0.95, \"rationale\": \"both represent prep time durations in ISO format\"},\n  {\"source\": \"left.5\", \"target\": \"right.5\", \"confidence\": 0.9, \"rationale\": \"both represent cook time durations in ISO format\"},\n  {\"source\": \"left.7\", \"target\": \"right.7\", \"confidence\": 0.9, \"rationale\": \"both represent recipe cuisine types\"},\n  {\"source\": \"left.8\", \"target\": \"right.8\", \"confidence\": 0.85, \"rationale\": \"both represent recipe keywords and tags\"},\n  {\"source\": \"left.10\", \"target\": \"right.12\", \"confidence\": 0.9, \"rationale\": \"both represent recipe instructions\"},\n  {\"source\": \"left.11\", \"target\": \"right.16\", \"confidence\": 0.9, \"rationale\": \"both represent the recipe author or website name\"},\n  {\"source\": \"left.12\", \"target\": \"right.13\", \"confidence\": 0.95, \"rationale\": \"both represent recipe ratings\"},\n  {\"source\": \"left.13\", \"target\": \"right.14\", \"confidence\": 0.85, \"rationale\": \"both represent rating counts\"},\n  {\"source\": \"left.15\", \"target\": \"right.20\", \"confidence\": 0.95, \"rationale\": \"both represent calorie counts\"},\n  {\"source\": \"left.16\", \"target\": \"right.21\", \"confidence\": 0.85, \"rationale\": \"both represent fiber nutritional content\"},\n  {\"source\": \"left.17\", \"target\": \"right.23\", \"confidence\": 0.85, \"rationale\": \"both represent carbohydrate nutritional content\"},\n  {\"source\": \"left.18\", \"target\": \"right.17\", \"confidence\": 0.85, \"rationale\": \"both represent serving size amounts\"},\n  {\"source\": \"left.19\", \"target\": \"right.24\", \"confidence\": 0.85, \"rationale\": \"both represent protein nutritional content\"},\n  {\"source\": \"left.20\", \"target\": \"right.18\", \"confidence\": 0.8, \"rationale\": \"both represent trans fat nutritional content\"},\n  {\"source\": \"left.21\", \"target\": \"right.25\", \"confidence\": 0.85, \"rationale\": \"both represent sugar nutritional content\"},\n  {\"source\": \"left.22\", \"target\": \"right.19\", \"confidence\": 0.8, \"rationale\": \"both represent unsaturated fat nutritional content\"},\n  {\"source\": \"left.23\", \"target\": \"right.26\", \"confidence\": 0.85, \"rationale\": \"both represent saturated fat nutritional content\"},\n  {\"source\": \"left.24\", \"target\": \"right.22\", \"confidence\": 0.85, \"rationale\": \"both represent cholesterol nutritional content\"},\n  {\"source\": \"left.25\", \"target\": \"right.27\", \"confidence\": 0.85, \"rationale\": \"both represent sodium nutritional content\"},\n  {\"source\": \"left.27\", \"target\": \"right.15\", \"confidence\": 0.85, \"rationale\": \"both represent total fat nutritional content\"}\n]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "10",
+     "target": "12",
+     "confidence": 0.9
+    },
+    {
+     "source": "11",
+     "target": "16",
+     "confidence": 0.9
+    },
+    {
+     "source": "12",
+     "target": "13",
+     "confidence": 0.95
+    },
+    {
+     "source": "13",
+     "target": "14",
+     "confidence": 0.85
+    },
+    {
+     "source": "15",
+     "target": "20",
+     "confidence": 0.95
+    },
+    {
+     "source": "16",
+     "target": "21",
+     "confidence": 0.85
+    },
+    {
+     "source": "17",
+     "target": "23",
+     "confidence": 0.85
+    },
+    {
+     "source": "18",
+     "target": "17",
+     "confidence": 0.85
+    },
+    {
+     "source": "19",
+     "target": "24",
+     "confidence": 0.85
+    },
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.85
+    },
+    {
+     "source": "20",
+     "target": "18",
+     "confidence": 0.8
+    },
+    {
+     "source": "21",
+     "target": "25",
+     "confidence": 0.85
+    },
+    {
+     "source": "22",
+     "target": "19",
+     "confidence": 0.8
+    },
+    {
+     "source": "23",
+     "target": "26",
+     "confidence": 0.85
+    },
+    {
+     "source": "24",
+     "target": "22",
+     "confidence": 0.85
+    },
+    {
+     "source": "25",
+     "target": "27",
+     "confidence": 0.85
+    },
+    {
+     "source": "27",
+     "target": "15",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.95
+    },
+    {
+     "source": "4",
+     "target": "2",
+     "confidence": 0.95
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.9
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": []
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "calls": {
+  "Book_helpp.me.uk__Book_jasabandarq.co": {
+   "case_id": "Book_helpp.me.uk__Book_jasabandarq.co",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.632,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.632,
+   "api_seconds": 1.632,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 707.164,
+   "total_seconds": 1.633,
+   "finished_at": "2026-12-03T03:10:21+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"both contain book titles with similar formatting and bracketed info\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.96,\"rationale\":\"both list author names\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.97,\"rationale\":\"both contain ISBN numbers\"},{\"source\":\"left.3\",\"target\":\"right.8\",\"confidence\":0.94,\"rationale\":\"both hold ISO\u20118601 timestamps\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.90,\"rationale\":\"both describe the book format/edition\"},{\"source\":\"left.5\",\"target\":\"right.5\",\"confidence\":0.99,\"rationale\":\"both indicate language (English)\"},{\"source\":\"left.6\",\"target\":\"right.6\",\"confidence\":0.93,\"rationale\":\"both repeat the list of author names\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.95,\"rationale\":\"both are numeric rating scores\"},{\"source\":\"left.8\",\"target\":\"right.4\",\"confidence\":0.85,\"rationale\":\"both are numeric values likely representing page counts\"},{\"source\":\"left.9\",\"target\":\"right.9\",\"confidence\":0.80,\"rationale\":\"both are numeric counts, possibly reviews or sales\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.96
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.97
+    },
+    {
+     "source": "3",
+     "target": "8",
+     "confidence": 0.94
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.99
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.93
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.95
+    },
+    {
+     "source": "8",
+     "target": "4",
+     "confidence": 0.85
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_helpp.me.uk__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.147,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.147,
+   "api_seconds": 1.147,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 672.947,
+   "total_seconds": 1.147,
+   "finished_at": "2026-12-03T03:21:35+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.92,\"rationale\":\"both columns contain language identifiers (e.g., 'English' vs 'en-gb')\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_datingagencyconference.com": {
+   "case_id": "Book_helpp.me.uk__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.592,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.592,
+   "api_seconds": 1.592,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 470.354,
+   "total_seconds": 1.592,
+   "finished_at": "2026-12-03T03:29:27+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.8\",\"confidence\":0.8,\"rationale\":\"both indicate language/locale (English vs en-US)\"},{\"source\":\"left.7\",\"target\":\"right.15\",\"confidence\":0.9,\"rationale\":\"both are numeric ratings of the item/event\"},{\"source\":\"left.3\",\"target\":\"right.0\",\"confidence\":0.6,\"rationale\":\"both contain ISO\u20118601 timestamps, likely representing a date/time attribute\"},{\"source\":\"left.8\",\"target\":\"right.13\",\"confidence\":0.5,\"rationale\":\"both are numeric counts; left appears to be page count, right could be attendee count\"},{\"source\":\"left.9\",\"target\":\"right.14\",\"confidence\":0.5,\"rationale\":\"both are numeric values that could represent a quantity such as capacity or price\"}]}",
+   "matches": [
+    {
+     "source": "3",
+     "target": "0",
+     "confidence": 0.6
+    },
+    {
+     "source": "5",
+     "target": "8",
+     "confidence": 0.8
+    },
+    {
+     "source": "7",
+     "target": "15",
+     "confidence": 0.9
+    },
+    {
+     "source": "8",
+     "target": "13",
+     "confidence": 0.5
+    },
+    {
+     "source": "9",
+     "target": "14",
+     "confidence": 0.5
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_idate2029.com": {
+   "case_id": "Book_helpp.me.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.157,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.157,
+   "api_seconds": 1.157,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.157,
+   "finished_at": "2026-12-03T03:40:09+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.7\",\"confidence\":0.95,\"rationale\":\"both indicate language of the item (English vs en-US)\"},{\"source\":\"left.7\",\"target\":\"right.13\",\"confidence\":0.93,\"rationale\":\"both represent a rating score for the item\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.95
+    },
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.93
+    }
+   ],
+   "warnings": []
+  }
+ }
+}

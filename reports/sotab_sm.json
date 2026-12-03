@@ -3412,15 +3412,15 @@
       "answered": 93,
       "pairs": 93,
       "test": {
-        "precision": 0.9608,
-        "recall": 0.4336,
-        "f1": 0.5976,
-        "tp": 98,
-        "fp": 4,
-        "fn": 128
+        "precision": 0.9175,
+        "recall": 0.3938,
+        "f1": 0.5511,
+        "tp": 89,
+        "fp": 8,
+        "fn": 137
       },
       "errors": [],
-      "seconds": 289.8
+      "seconds": 1.6
     },
     {
       "method": "groq",
@@ -3428,15 +3428,35 @@
       "answered": 93,
       "pairs": 93,
       "test": {
-        "precision": 0.8952,
-        "recall": 0.4159,
-        "f1": 0.568,
-        "tp": 94,
-        "fp": 11,
-        "fn": 132
+        "precision": 0.8899,
+        "recall": 0.4292,
+        "f1": 0.5791,
+        "tp": 97,
+        "fp": 12,
+        "fn": 129
       },
       "errors": [],
-      "seconds": 978.7
+      "seconds": 2.5
+    },
+    {
+      "method": "naive_average",
+      "model": "gemini-3.5-flash-lite + openai/gpt-oss-120b",
+      "threshold": 0.5,
+      "rule": "both models returned the pair and the mean confidence is above the threshold",
+      "agreed_pairs": 92,
+      "accepted_pairs": 92,
+      "answered": 93,
+      "pairs": 93,
+      "test": {
+        "precision": 0.9737,
+        "recall": 0.3274,
+        "f1": 0.4901,
+        "tp": 74,
+        "fp": 2,
+        "fn": 152
+      },
+      "errors": [],
+      "seconds": 1.5
     }
   ]
 }

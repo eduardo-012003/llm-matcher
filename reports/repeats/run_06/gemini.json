@@ -1,0 +1,1604 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "calls": {
+  "Book_helpp.me.uk__Book_jasabandarq.co": {
+   "case_id": "Book_helpp.me.uk__Book_jasabandarq.co",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.22,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.238,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.176,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.187,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.18,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.213,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.207,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.234,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.655,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.662,
+   "finished_at": "2026-12-03T00:49:57+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_helpp.me.uk__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 6,
+   "attempt_log": [
+    {
+     "seconds": 0.11,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.222,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.175,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.174,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.238,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.794,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.794,
+   "api_seconds": 1.713,
+   "wait_seconds": 160.0,
+   "total_seconds": 161.717,
+   "finished_at": "2026-12-03T00:52:39+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.3\",\n      \"target\": \"right.3\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both columns contain ISO date-time strings representing timestamps.\"\n    },\n    {\n      \"source\": \"left.5\",\n      \"target\": \"right.4\",\n      \"confidence\": 0.8,\n      \"rationale\": \"Both columns represent language codes or language descriptions.\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.85
+    },
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_datingagencyconference.com": {
+   "case_id": "Book_helpp.me.uk__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 6,
+   "attempt_log": [
+    {
+     "seconds": 0.103,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.254,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.195,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.18,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.218,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.557,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.557,
+   "api_seconds": 1.507,
+   "wait_seconds": 160.0,
+   "total_seconds": 161.511,
+   "finished_at": "2026-12-03T00:55:20+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_idate2029.com": {
+   "case_id": "Book_helpp.me.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 3,
+   "attempt_log": [
+    {
+     "seconds": 0.128,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.185,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.8,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.8,
+   "api_seconds": 1.113,
+   "wait_seconds": 17.0,
+   "total_seconds": 18.114,
+   "finished_at": "2026-12-03T00:55:38+00:00",
+   "raw": "{\n  \"matches\": [\n    {\n      \"source\": \"left.5\",\n      \"target\": \"right.7\",\n      \"confidence\": 0.85,\n      \"rationale\": \"Both represent language codes (e.g., English, en-US)\"\n    },\n    {\n      \"source\": \"left.7\",\n      \"target\": \"right.13\",\n      \"confidence\": 0.75,\n      \"rationale\": \"Both represent rating numbers with similar decimal format\"\n    }\n  ]\n}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.85
+    },
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Hotel_trivago.com.ph": {
+   "case_id": "Book_helpp.me.uk__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 4,
+   "attempt_log": [
+    {
+     "seconds": 0.105,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.276,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.199,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.602,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.602,
+   "api_seconds": 1.182,
+   "wait_seconds": 38.0,
+   "total_seconds": 39.186,
+   "finished_at": "2026-12-03T00:56:18+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.104,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.24,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.175,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.203,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.215,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.288,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.177,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.22,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.622,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.625,
+   "finished_at": "2026-12-03T01:02:01+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Movie_bollywoodmdb.com": {
+   "case_id": "Book_helpp.me.uk__Movie_bollywoodmdb.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.111,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.179,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.189,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.258,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.18,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.228,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.209,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.545,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.551,
+   "finished_at": "2026-12-03T01:07:45+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__MusicAlbum_epitaph.com": {
+   "case_id": "Book_helpp.me.uk__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 5,
+   "attempt_log": [
+    {
+     "seconds": 0.109,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.206,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.183,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.176,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.493,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.493,
+   "api_seconds": 1.167,
+   "wait_seconds": 79.0,
+   "total_seconds": 80.17,
+   "finished_at": "2026-12-03T01:09:05+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_helpp.me.uk__MusicRecording_fourfreshmen.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.105,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.178,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.199,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.174,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.193,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.214,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.205,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.176,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.444,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.452,
+   "finished_at": "2026-12-03T01:14:48+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Recipe_amycaseycooks.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 5,
+   "attempt_log": [
+    {
+     "seconds": 0.103,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.185,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.181,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.188,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.601,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.601,
+   "api_seconds": 1.258,
+   "wait_seconds": 79.0,
+   "total_seconds": 80.26,
+   "finished_at": "2026-12-03T01:16:09+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Recipe_contentednesscooking.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_contentednesscooking.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.112,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.21,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.2,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.221,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.196,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.176,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.221,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.349,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.685,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.691,
+   "finished_at": "2026-12-03T01:21:52+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_jasabandarq.co__CreativeWork_cdyer.co.uk",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.091,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.197,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.199,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.184,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.205,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.196,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.178,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.436,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.443,
+   "finished_at": "2026-12-03T01:27:36+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Event_datingagencyconference.com": {
+   "case_id": "Book_jasabandarq.co__Event_datingagencyconference.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.288,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.225,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.184,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.248,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.209,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.239,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.77,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.778,
+   "finished_at": "2026-12-03T01:33:20+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Event_idate2029.com": {
+   "case_id": "Book_jasabandarq.co__Event_idate2029.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.097,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.207,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.18,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.17,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.19,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.188,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.436,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.251,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.719,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.727,
+   "finished_at": "2026-12-03T01:39:04+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Hotel_trivago.com.ph": {
+   "case_id": "Book_jasabandarq.co__Hotel_trivago.com.ph",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.105,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.179,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.19,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.296,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.185,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.207,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.209,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.557,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.563,
+   "finished_at": "2026-12-03T01:44:47+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 0.509,
+     "error": null
+    }
+   ],
+   "latency_seconds": 0.509,
+   "api_seconds": 0.509,
+   "wait_seconds": 0.0,
+   "total_seconds": 0.509,
+   "finished_at": "2026-12-03T01:44:48+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.092,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.175,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.177,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.173,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.21,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.204,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.219,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.441,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.447,
+   "finished_at": "2026-12-03T01:50:31+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Movie_bollywoodmdb.com": {
+   "case_id": "Book_jasabandarq.co__Movie_bollywoodmdb.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.111,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.188,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.188,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.2,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.183,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.434,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.21,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.227,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.741,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.748,
+   "finished_at": "2026-12-03T01:56:15+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__MusicAlbum_epitaph.com": {
+   "case_id": "Book_jasabandarq.co__MusicAlbum_epitaph.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.108,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.188,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.356,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.196,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.205,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.204,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.315,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.224,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.796,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.804,
+   "finished_at": "2026-12-03T02:01:59+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_jasabandarq.co__MusicRecording_fourfreshmen.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.102,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.183,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.184,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.225,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.209,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.375,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.66,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.667,
+   "finished_at": "2026-12-03T02:07:42+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Product_danvilleflorist.org": {
+   "case_id": "Book_jasabandarq.co__Product_danvilleflorist.org",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.11,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.189,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.187,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.201,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.381,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.213,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.199,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.666,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.672,
+   "finished_at": "2026-12-03T02:13:25+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Recipe_amycaseycooks.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_amycaseycooks.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.111,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.19,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.187,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.189,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.169,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.17,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.222,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.424,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.43,
+   "finished_at": "2026-12-03T02:19:08+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Book_jasabandarq.co__Recipe_contentednesscooking.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_contentednesscooking.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.107,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.185,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.193,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.185,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.194,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.181,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.232,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.21,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.487,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.495,
+   "finished_at": "2026-12-03T02:24:52+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.099,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.221,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.172,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.223,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.185,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.234,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.239,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.564,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.57,
+   "finished_at": "2026-12-03T02:30:35+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Event_idate2029.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_idate2029.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.122,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.199,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.16,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.215,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.173,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.17,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.221,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.224,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.484,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.491,
+   "finished_at": "2026-12-03T02:36:19+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph": {
+   "case_id": "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.103,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.208,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.209,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.183,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.194,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.234,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.508,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.515,
+   "finished_at": "2026-12-03T02:42:02+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.115,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.19,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.351,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.176,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.191,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.212,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.229,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.65,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.655,
+   "finished_at": "2026-12-03T02:47:46+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.113,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.182,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.184,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.184,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.183,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.185,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.218,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.21,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.459,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.467,
+   "finished_at": "2026-12-03T02:53:30+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.109,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.186,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.168,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.182,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.209,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.22,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.23,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.222,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.526,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.533,
+   "finished_at": "2026-12-03T02:59:13+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.109,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.213,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.182,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.181,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.168,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.198,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.232,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.229,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.512,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.517,
+   "finished_at": "2026-12-03T03:04:57+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.119,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.194,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.348,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.267,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.178,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.222,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.177,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.367,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.872,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.879,
+   "finished_at": "2026-12-03T03:10:41+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Event_idate2029.com": {
+   "case_id": "Event_datingagencyconference.com__Event_idate2029.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.105,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.17,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.53,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.176,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.19,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.321,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.213,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.211,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.916,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.924,
+   "finished_at": "2026-12-03T03:16:24+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__Hotel_trivago.com.ph": {
+   "case_id": "Event_datingagencyconference.com__Hotel_trivago.com.ph",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.112,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.359,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.187,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.197,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.205,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.217,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.311,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.208,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.796,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.8,
+   "finished_at": "2026-12-03T03:22:08+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.107,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.206,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.171,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.202,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.321,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.204,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.224,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.183,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.618,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.626,
+   "finished_at": "2026-12-03T03:27:52+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  },
+  "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com",
+   "ok": false,
+   "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu",
+   "attempts": 8,
+   "attempt_log": [
+    {
+     "seconds": 0.113,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.173,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.178,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.175,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.227,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.203,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.213,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    },
+    {
+     "seconds": 0.232,
+     "error": "Gemini returned HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Qu"
+    }
+   ],
+   "latency_seconds": null,
+   "api_seconds": 1.514,
+   "wait_seconds": 342.0,
+   "total_seconds": 343.52,
+   "finished_at": "2026-12-03T03:33:35+00:00",
+   "raw": null,
+   "matches": [],
+   "warnings": []
+  }
+ }
+}

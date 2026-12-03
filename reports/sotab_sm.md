@@ -6,8 +6,9 @@
 | Cupid (Valentine) | 62.04 | 29.65 | 40.12 | n/a (label-based) |
 | Jaccard-Levenshtein (Valentine) | 66.67 | 26.55 | 37.97 | 44.29 |
 | schema-match baseline (lexical) | 46.67 | 21.68 | 29.61 |  |
-| Gemini (gemini-3.5-flash-lite) | 96.08 | 43.36 | 59.76 |  |
-| Groq (openai/gpt-oss-120b) | 89.52 | 41.59 | 56.80 |  |
+| Gemini (gemini-3.5-flash-lite) | 91.75 | 39.38 | 55.11 |  |
+| Groq (openai/gpt-oss-120b) | 88.99 | 42.92 | 57.91 |  |
+| Naive average confidence (Gemini and gpt-oss, above 0.50) | 97.37 | 32.74 | 49.01 |  |
 | RoBERTa (fine-tuned, 100 tables) | | | | 56.35 |
 | GPT-3.5, Table-GPT prompt | | | | 32.54 |
 | GPT-3.5, rules prompt | | | | 23.03 |

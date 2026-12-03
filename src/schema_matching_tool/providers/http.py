@@ -54,7 +54,7 @@ def _error_detail(response: httpx.Response) -> str:
         if isinstance(error, dict):
             message = error.get("message")
             if isinstance(message, str) and message.strip():
-                return message.strip()[:240]
+                return message.strip()[:1000]
         message = payload.get("message")
         if isinstance(message, str) and message.strip():
             return message.strip()[:240]
