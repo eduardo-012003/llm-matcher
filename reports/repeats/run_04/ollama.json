@@ -1,0 +1,3794 @@
+{
+ "provider": "ollama",
+ "model": "gpt-oss:20b",
+ "calls": {
+  "Book_helpp.me.uk__Book_jasabandarq.co": {
+   "case_id": "Book_helpp.me.uk__Book_jasabandarq.co",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 13.494,
+     "error": null
+    }
+   ],
+   "latency_seconds": 13.494,
+   "api_seconds": 13.494,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 13.495,
+   "finished_at": "2026-12-03T05:15:18+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain book titles with similar formatting and sample values.\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.97,\"rationale\":\"Both columns list author names.\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.96,\"rationale\":\"Both columns contain ISBN numbers.\"},{\"source\":\"left.3\",\"target\":\"right.8\",\"confidence\":0.93,\"rationale\":\"Both columns contain publication or upload timestamps.\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.90,\"rationale\":\"Both columns list book formats (e.g., Hardcover, Paperback).\"},{\"source\":\"left.5\",\"target\":\"right.5\",\"confidence\":0.99,\"rationale\":\"Both columns indicate language, all samples are English.\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.94,\"rationale\":\"Both columns contain numeric ratings.\"},{\"source\":\"left.8\",\"target\":\"right.4\",\"confidence\":0.88,\"rationale\":\"Both columns contain numeric values likely representing page counts.\"},{\"source\":\"left.9\",\"target\":\"right.9\",\"confidence\":0.85,\"rationale\":\"Both columns contain numeric values likely representing review counts.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.97
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.96
+    },
+    {
+     "source": "3",
+     "target": "8",
+     "confidence": 0.93
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.99
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.94
+    },
+    {
+     "source": "8",
+     "target": "4",
+     "confidence": 0.88
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1166,
+    "eval_count": 466,
+    "prompt_eval_duration": 1415745000,
+    "eval_duration": 12003048000,
+    "load_duration": 5880400
+   }
+  },
+  "Book_helpp.me.uk__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_helpp.me.uk__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 10.855,
+     "error": null
+    }
+   ],
+   "latency_seconds": 10.855,
+   "api_seconds": 10.855,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 10.855,
+   "finished_at": "2026-12-03T05:15:29+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.3\",\"target\":\"right.1\",\"confidence\":0.8,\"rationale\":\"both represent a timestamp value\"},{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.9,\"rationale\":\"both represent language codes\"},{\"source\":\"left.1\",\"target\":\"right.6\",\"confidence\":0.85,\"rationale\":\"both represent author names\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "6",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "1",
+     "confidence": 0.8
+    },
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1087,
+    "eval_count": 386,
+    "prompt_eval_duration": 946916000,
+    "eval_duration": 9863078000,
+    "load_duration": 6470900
+   }
+  },
+  "Book_helpp.me.uk__Event_datingagencyconference.com": {
+   "case_id": "Book_helpp.me.uk__Event_datingagencyconference.com",
+   "ok": false,
+   "error": "parse: response JSON must contain a matches list",
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.238,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.238,
+   "api_seconds": 3.238,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.238,
+   "finished_at": "2026-12-03T05:15:32+00:00",
+   "raw": "{}",
+   "matches": [],
+   "warnings": []
+  },
+  "Book_helpp.me.uk__Event_idate2029.com": {
+   "case_id": "Book_helpp.me.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.243,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.243,
+   "api_seconds": 11.243,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.243,
+   "finished_at": "2026-12-03T05:15:43+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the main descriptive title of the item (book title vs event title).\"},{\"source\":\"left.3\",\"target\":\"right.1\",\"confidence\":0.90,\"rationale\":\"Both columns hold a timestamp indicating when the item was published or scheduled (publication date vs event start time).\"},{\"source\":\"left.5\",\"target\":\"right.7\",\"confidence\":0.88,\"rationale\":\"Both columns specify language or locale information (English vs en-US).\"},{\"source\":\"left.7\",\"target\":\"right.13\",\"confidence\":0.92,\"rationale\":\"Both columns provide a numeric rating score for the item. \"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "1",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.88
+    },
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1235,
+    "eval_count": 398,
+    "prompt_eval_duration": 985766000,
+    "eval_duration": 10210757000,
+    "load_duration": 6082300
+   }
+  },
+  "Book_helpp.me.uk__Hotel_trivago.com.ph": {
+   "case_id": "Book_helpp.me.uk__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 12.041,
+     "error": null
+    }
+   ],
+   "latency_seconds": 12.041,
+   "api_seconds": 12.041,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 12.041,
+   "finished_at": "2026-12-03T05:15:55+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.6,\"rationale\":\"Both columns contain textual names of entities (book titles and hotel names).\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1394,
+    "eval_count": 418,
+    "prompt_eval_duration": 1230007000,
+    "eval_duration": 10760037000,
+    "load_duration": 6029800
+   }
+  },
+  "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_helpp.me.uk__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.223,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.223,
+   "api_seconds": 3.223,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.223,
+   "finished_at": "2026-12-03T05:15:59+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1117,
+    "eval_count": 85,
+    "prompt_eval_duration": 977634000,
+    "eval_duration": 2188884000,
+    "load_duration": 5389700
+   }
+  },
+  "Book_helpp.me.uk__Movie_bollywoodmdb.com": {
+   "case_id": "Book_helpp.me.uk__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.087,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.087,
+   "api_seconds": 11.087,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.087,
+   "finished_at": "2026-12-03T05:16:10+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the title of the item (book or movie).\"},{\"source\":\"left.3\",\"target\":\"right.1\",\"confidence\":0.90,\"rationale\":\"Both columns hold a timestamp of when the item was published or released. The format and sample values match ISO 8601 dates.\"},{\"source\":\"left.5\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"Both columns indicate the language of the item; samples show \\\"English\\\" and \\\"Hindi\\\" respectively. The column purpose is the same.{\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "1",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "3",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1457,
+    "eval_count": 372,
+    "prompt_eval_duration": 1427948000,
+    "eval_duration": 9612743000,
+    "load_duration": 6538800
+   }
+  },
+  "Book_helpp.me.uk__MusicAlbum_epitaph.com": {
+   "case_id": "Book_helpp.me.uk__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 9.767,
+     "error": null
+    }
+   ],
+   "latency_seconds": 9.767,
+   "api_seconds": 9.767,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 9.767,
+   "finished_at": "2026-12-03T05:16:20+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"Both columns contain the title of a creative work (book title vs. song title).\"},{\"source\":\"left.3\",\"target\":\"right.2\",\"confidence\":0.92,\"rationale\":\"Both columns contain publication/release dates in ISO 8601 format.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "2",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1243,
+    "eval_count": 331,
+    "prompt_eval_duration": 1191306000,
+    "eval_duration": 8524080000,
+    "load_duration": 5256300
+   }
+  },
+  "Book_helpp.me.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_helpp.me.uk__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.8,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.8,
+   "api_seconds": 3.8,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.8,
+   "finished_at": "2026-12-03T05:16:23+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.65,\"rationale\":\"Both columns contain textual titles of creative works (books in source, songs in target).\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.65
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 888,
+    "eval_count": 116,
+    "prompt_eval_duration": 776202000,
+    "eval_duration": 2972376000,
+    "load_duration": 5242400
+   }
+  },
+  "Book_helpp.me.uk__Recipe_amycaseycooks.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 108.819,
+     "error": null
+    }
+   ],
+   "latency_seconds": 108.819,
+   "api_seconds": 108.819,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 108.819,
+   "finished_at": "2026-12-03T05:18:12+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the title of the item (book title vs recipe title).\"},{\"source\":\"left.1\",\"target\":\"right.11\",\"confidence\":0.88,\"rationale\":\"Both columns list the creator of the content (author of the book vs username of the recipe author).\"},{\"source\":\"left.3\",\"target\":\"right.4\",\"confidence\":0.92,\"rationale\":\"Both columns contain a publication or posting date in ISO format. In the source it is the book release date; in the target it is the recipe posting date. In both cases the format is YYYY-MM-DD. The time component in the source is ignored for the match. The target date is in the same format. The match is based on the fact that both columns represent a date of creation or publication. The time component is not present in the target, but the date portion is identical. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high because the date format is the same. The match is not based on the time component. The confidence is high...\"}] }",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "11",
+     "confidence": 0.88
+    },
+    {
+     "source": "3",
+     "target": "4",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 2003,
+    "eval_count": 4160,
+    "prompt_eval_duration": 84605000,
+    "eval_duration": 108646716000,
+    "load_duration": 4790500
+   }
+  },
+  "Book_helpp.me.uk__Recipe_contentednesscooking.com": {
+   "case_id": "Book_helpp.me.uk__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.727,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.727,
+   "api_seconds": 11.727,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.727,
+   "finished_at": "2026-12-03T05:18:24+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"both represent the title of the item (book title vs recipe name)\"},\"{\"\n\n] }",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [
+    "dropped matches[1]: expected an object"
+   ],
+   "tokens": {
+    "prompt_eval_count": 1962,
+    "eval_count": 447,
+    "prompt_eval_duration": 76024000,
+    "eval_duration": 11567411000,
+    "load_duration": 5339300
+   }
+  },
+  "Book_jasabandarq.co__CreativeWork_cdyer.co.uk": {
+   "case_id": "Book_jasabandarq.co__CreativeWork_cdyer.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 9.613,
+     "error": null
+    }
+   ],
+   "latency_seconds": 9.613,
+   "api_seconds": 9.613,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 9.613,
+   "finished_at": "2026-12-03T05:18:34+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.95,\"rationale\":\"Both columns contain language codes (e.g., \\\"English\\\" vs. \\\"en-gb\\\")\"},{\"source\":\"left.1\",\"target\":\"right.6\",\"confidence\":0.90,\"rationale\":\"Both columns list the author or creator of the work (e.g., \\\"Frank McCourt\\\" vs. \\\"Chris Dyer\\\")\"},{\"source\":\"left.8\",\"target\":\"right.1\",\"confidence\":0.88,\"rationale\":\"Both columns contain timestamps of when the record was created or updated\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "6",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.95
+    },
+    {
+     "source": "8",
+     "target": "1",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1071,
+    "eval_count": 369,
+    "prompt_eval_duration": 73534000,
+    "eval_duration": 9477854000,
+    "load_duration": 5378300
+   }
+  },
+  "Book_jasabandarq.co__Event_datingagencyconference.com": {
+   "case_id": "Book_jasabandarq.co__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 4.764,
+     "error": null
+    }
+   ],
+   "latency_seconds": 4.764,
+   "api_seconds": 4.764,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 4.764,
+   "finished_at": "2026-12-03T05:18:38+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.8\",\"confidence\":0.65,\"rationale\":\"Both columns indicate language information: source uses 'English', target uses locale code 'en-US'\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "8",
+     "confidence": 0.65
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1138,
+    "eval_count": 182,
+    "prompt_eval_duration": 73899000,
+    "eval_duration": 4636708000,
+    "load_duration": 5477700
+   }
+  },
+  "Book_jasabandarq.co__Event_idate2029.com": {
+   "case_id": "Book_jasabandarq.co__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 10.003,
+     "error": null
+    }
+   ],
+   "latency_seconds": 10.003,
+   "api_seconds": 10.003,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 10.003,
+   "finished_at": "2026-12-03T05:18:48+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.7\",\"confidence\":0.95,\"rationale\":\"Both columns represent the language of the item, e.g., 'English' and 'en-US'.\"},{\"source\":\"left.7\",\"target\":\"right.13\",\"confidence\":0.92,\"rationale\":\"Both columns contain a numeric rating value, e.g., 4.2 and 4.7.\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.95
+    },
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1219,
+    "eval_count": 387,
+    "prompt_eval_duration": 74555000,
+    "eval_duration": 9871337000,
+    "load_duration": 6447500
+   }
+  },
+  "Book_jasabandarq.co__Hotel_trivago.com.ph": {
+   "case_id": "Book_jasabandarq.co__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.667,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.667,
+   "api_seconds": 3.667,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.667,
+   "finished_at": "2026-12-03T05:18:52+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1378,
+    "eval_count": 139,
+    "prompt_eval_duration": 77159000,
+    "eval_duration": 3529876000,
+    "load_duration": 5869200
+   }
+  },
+  "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.01,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.01,
+   "api_seconds": 2.01,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.01,
+   "finished_at": "2026-12-03T05:18:54+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1101,
+    "eval_count": 75,
+    "prompt_eval_duration": 74128000,
+    "eval_duration": 1883554000,
+    "load_duration": 5580200
+   }
+  },
+  "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Book_jasabandarq.co__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.899,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.899,
+   "api_seconds": 1.899,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.899,
+   "finished_at": "2026-12-03T05:18:56+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1035,
+    "eval_count": 69,
+    "prompt_eval_duration": 71285000,
+    "eval_duration": 1776507000,
+    "load_duration": 6598100
+   }
+  },
+  "Book_jasabandarq.co__Movie_bollywoodmdb.com": {
+   "case_id": "Book_jasabandarq.co__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 13.49,
+     "error": null
+    }
+   ],
+   "latency_seconds": 13.49,
+   "api_seconds": 13.49,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 13.491,
+   "finished_at": "2026-12-03T05:19:10+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the title of the item (book title vs movie title).\"},{\"source\":\"left.1\",\"target\":\"right.6\",\"confidence\":0.88,\"rationale\":\"Both columns list the creator of the work: author for books and director for movies. They are names of individuals who produced the content. In the source, left.1 contains author names; in the target, right.6 contains director names. The role of creating the work is analogous. However, because the roles are not identical, the confidence is slightly lower. \"},{\"source\":\"left.5\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"Both columns indicate the language of the content. left.5 lists a language code or name (e.g., English), and right.3 lists a language (e.g., Hindi). The data type and purpose match. \"},{\"source\":\"left.7\",\"target\":\"right.8\",\"confidence\":0.90,\"rationale\":\"Both columns provide a rating score. left.7 contains numeric ratings (e.g., 3.2, 4.9), while right.8 contains ratings expressed as a fraction out of 5 (e.g., 3.6/5). They represent the same concept of user or critic rating. \"},{\"source\":\"left.8\",\"target\":\"right.1\",\"confidence\":0.93,\"rationale\":\"Both columns contain timestamps. left.8 holds the time a book record was added or updated, and right.1 holds the release date of a movie. They are both datetime values indicating when the item was made available. \"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "6",
+     "confidence": 0.88
+    },
+    {
+     "source": "5",
+     "target": "3",
+     "confidence": 0.92
+    },
+    {
+     "source": "7",
+     "target": "8",
+     "confidence": 0.9
+    },
+    {
+     "source": "8",
+     "target": "1",
+     "confidence": 0.93
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1441,
+    "eval_count": 521,
+    "prompt_eval_duration": 75903000,
+    "eval_duration": 13358688000,
+    "load_duration": 5377200
+   }
+  },
+  "Book_jasabandarq.co__MusicAlbum_epitaph.com": {
+   "case_id": "Book_jasabandarq.co__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 8.862,
+     "error": null
+    }
+   ],
+   "latency_seconds": 8.862,
+   "api_seconds": 8.862,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 8.862,
+   "finished_at": "2026-12-03T05:19:18+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"Both columns contain the title of the work (book title vs. music track title).\"},{\"source\":\"left.1\",\"target\":\"right.5\",\"confidence\":0.92,\"rationale\":\"Both columns list the creator of the work (author vs. artist).\"},{\"source\":\"left.8\",\"target\":\"right.2\",\"confidence\":0.90,\"rationale\":\"Both columns contain a date in ISO format (publication date vs. release date).\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "5",
+     "confidence": 0.92
+    },
+    {
+     "source": "8",
+     "target": "2",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1227,
+    "eval_count": 342,
+    "prompt_eval_duration": 72100000,
+    "eval_duration": 8730455000,
+    "load_duration": 6941300
+   }
+  },
+  "Book_jasabandarq.co__MusicRecording_fourfreshmen.com": {
+   "case_id": "Book_jasabandarq.co__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 7.38,
+     "error": null
+    }
+   ],
+   "latency_seconds": 7.38,
+   "api_seconds": 7.38,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 7.38,
+   "finished_at": "2026-12-03T05:19:26+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.2\",\"confidence\":0.95,\"rationale\":\"Both columns list the primary creator of the work: left.1 contains author names for books, right.2 contains the artist name for music recordings.\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "2",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 872,
+    "eval_count": 285,
+    "prompt_eval_duration": 71453000,
+    "eval_duration": 7254685000,
+    "load_duration": 7293100
+   }
+  },
+  "Book_jasabandarq.co__Product_danvilleflorist.org": {
+   "case_id": "Book_jasabandarq.co__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 4.402,
+     "error": null
+    }
+   ],
+   "latency_seconds": 4.402,
+   "api_seconds": 4.402,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 4.402,
+   "finished_at": "2026-12-03T05:19:30+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 915,
+    "eval_count": 169,
+    "prompt_eval_duration": 71678000,
+    "eval_duration": 4280979000,
+    "load_duration": 6606800
+   }
+  },
+  "Book_jasabandarq.co__Recipe_amycaseycooks.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 10.282,
+     "error": null
+    }
+   ],
+   "latency_seconds": 10.282,
+   "api_seconds": 10.282,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 10.283,
+   "finished_at": "2026-12-03T05:19:41+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the title of the item: book titles in the source and recipe titles in the target.\"},{\"source\":\"left.7\",\"target\":\"right.12\",\"confidence\":0.90,\"rationale\":\"Both columns represent a numeric rating score (e.g., 3.2, 4.9 in source; 5.0, 6.0 in target).\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "7",
+     "target": "12",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1987,
+    "eval_count": 395,
+    "prompt_eval_duration": 92635000,
+    "eval_duration": 10116006000,
+    "load_duration": 6373800
+   }
+  },
+  "Book_jasabandarq.co__Recipe_contentednesscooking.com": {
+   "case_id": "Book_jasabandarq.co__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.591,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.591,
+   "api_seconds": 11.591,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.591,
+   "finished_at": "2026-12-03T05:19:52+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.7\",\"target\":\"right.13\",\"confidence\":0.92,\"rationale\":\"both represent a numeric rating of the item\"},{\"source\":\"left.8\",\"target\":\"right.2\",\"confidence\":0.88,\"rationale\":\"both are timestamps/dates of when the item was published or created\"}]}",
+   "matches": [
+    {
+     "source": "7",
+     "target": "13",
+     "confidence": 0.92
+    },
+    {
+     "source": "8",
+     "target": "2",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1946,
+    "eval_count": 447,
+    "prompt_eval_duration": 74183000,
+    "eval_duration": 11449309000,
+    "load_duration": 6466600
+   }
+  },
+  "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_datingagencyconference.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.875,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.875,
+   "api_seconds": 11.875,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.875,
+   "finished_at": "2026-12-03T05:20:04+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"Both columns contain the event title or name.\"},{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.92,\"rationale\":\"Both columns hold the event start datetime.\"},{\"source\":\"left.3\",\"target\":\"right.2\",\"confidence\":0.90,\"rationale\":\"Both columns hold the event end datetime.\"},{\"source\":\"left.4\",\"target\":\"right.8\",\"confidence\":0.88,\"rationale\":\"Both columns indicate the language of the event.\"},{\"source\":\"left.6\",\"target\":\"right.3\",\"confidence\":0.85,\"rationale\":\"Both columns identify the organizer or author of the event.\"},{\"source\":\"left.7\",\"target\":\"right.3\",\"confidence\":0.85,\"rationale\":\"Duplicate of organizer information, matched to the same target column.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.92
+    },
+    {
+     "source": "3",
+     "target": "2",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "8",
+     "confidence": 0.88
+    },
+    {
+     "source": "6",
+     "target": "3",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": [
+    "dropped left.7 -> right.3: column already matched"
+   ],
+   "tokens": {
+    "prompt_eval_count": 1059,
+    "eval_count": 460,
+    "prompt_eval_duration": 72868000,
+    "eval_duration": 11737921000,
+    "load_duration": 8421100
+   }
+  },
+  "CreativeWork_cdyer.co.uk__Event_idate2029.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 8.206,
+     "error": null
+    }
+   ],
+   "latency_seconds": 8.206,
+   "api_seconds": 8.206,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 8.207,
+   "finished_at": "2026-12-03T05:20:12+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.85,\"rationale\":\"Both columns contain ISO\u20118601 timestamps that represent event start times.\"},{\"source\":\"left.3\",\"target\":\"right.2\",\"confidence\":0.80,\"rationale\":\"Both columns contain ISO\u20118601 timestamps that represent event end times.\"},{\"source\":\"left.4\",\"target\":\"right.7\",\"confidence\":0.90,\"rationale\":\"Both columns store language codes (left uses en\u2011gb, right uses en\u2011US).\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "2",
+     "confidence": 0.8
+    },
+    {
+     "source": "4",
+     "target": "7",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1140,
+    "eval_count": 316,
+    "prompt_eval_duration": 73732000,
+    "eval_duration": 8078306000,
+    "load_duration": 6536500
+   }
+  },
+  "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph": {
+   "case_id": "CreativeWork_cdyer.co.uk__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 7.542,
+     "error": null
+    }
+   ],
+   "latency_seconds": 7.542,
+   "api_seconds": 7.542,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 7.542,
+   "finished_at": "2026-12-03T05:20:20+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1299,
+    "eval_count": 290,
+    "prompt_eval_duration": 71121000,
+    "eval_duration": 7411741000,
+    "load_duration": 7653400
+   }
+  },
+  "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 12.077,
+     "error": null
+    }
+   ],
+   "latency_seconds": 12.077,
+   "api_seconds": 12.077,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 12.078,
+   "finished_at": "2026-12-03T05:20:32+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"Both columns contain ISO\u20118601 timestamps of events\"},{\"source\":\"left.3\",\"target\":\"right.5\",\"confidence\":0.90,\"rationale\":\"Both columns contain ISO\u20118601 timestamps of events (different time points)\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"Both columns contain language codes (en\u2011gb vs Hindi)\"},{\"source\":\"left.6\",\"target\":\"right.6\",\"confidence\":0.88,\"rationale\":\"Both columns list creators (Chris Dyer vs film directors)\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "5",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.92
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1362,
+    "eval_count": 467,
+    "prompt_eval_duration": 77368000,
+    "eval_duration": 11937437000,
+    "load_duration": 6361600
+   }
+  },
+  "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 7.026,
+     "error": null
+    }
+   ],
+   "latency_seconds": 7.026,
+   "api_seconds": 7.026,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 7.026,
+   "finished_at": "2026-12-03T05:20:39+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.2\",\"confidence\":0.95,\"rationale\":\"Both columns contain date-time values in ISO 8601 format, representing timestamps of events.\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "2",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1148,
+    "eval_count": 270,
+    "prompt_eval_duration": 71235000,
+    "eval_duration": 6894084000,
+    "load_duration": 8219000
+   }
+  },
+  "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 6.198,
+     "error": null
+    }
+   ],
+   "latency_seconds": 6.198,
+   "api_seconds": 6.198,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 6.198,
+   "finished_at": "2026-12-03T05:20:45+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.95,\"rationale\":\"both represent the release year of the content\"},{\"source\":\"left.6\",\"target\":\"right.2\",\"confidence\":0.92,\"rationale\":\"both identify the creator/artist of the work\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.95
+    },
+    {
+     "source": "6",
+     "target": "2",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 793,
+    "eval_count": 238,
+    "prompt_eval_duration": 77658000,
+    "eval_duration": 6064217000,
+    "load_duration": 8271000
+   }
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 12.691,
+     "error": null
+    }
+   ],
+   "latency_seconds": 12.691,
+   "api_seconds": 12.691,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 12.691,
+   "finished_at": "2026-12-03T05:20:58+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"both represent the recipe title\"},{\"source\":\"left.1\",\"target\":\"right.4\",\"confidence\":0.90,\"rationale\":\"both are timestamps indicating when the recipe was published\"},{\"source\":\"left.6\",\"target\":\"right.11\",\"confidence\":0.92,\"rationale\":\"both identify the author of the recipe\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "4",
+     "confidence": 0.9
+    },
+    {
+     "source": "6",
+     "target": "11",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1908,
+    "eval_count": 487,
+    "prompt_eval_duration": 106031000,
+    "eval_duration": 12504692000,
+    "load_duration": 7076800
+   }
+  },
+  "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com": {
+   "case_id": "CreativeWork_cdyer.co.uk__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 9.743,
+     "error": null
+    }
+   ],
+   "latency_seconds": 9.743,
+   "api_seconds": 9.743,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 9.744,
+   "finished_at": "2026-12-03T05:21:08+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.6\",\"target\":\"right.16\",\"confidence\":0.95,\"rationale\":\"Both columns contain author or creator names (e.g., \\\"Chris Dyer\\\" in source and \\\"Contentedness Cooking, Florian\\\" in target).\"},{\"source\":\"left.5\",\"target\":\"right.2\",\"confidence\":0.90,\"rationale\":\"Both columns represent dates in 2020 (source has \\\"2020.0\\\" and target has dates like \\\"2020-08-17\\\").\"}]}",
+   "matches": [
+    {
+     "source": "5",
+     "target": "2",
+     "confidence": 0.9
+    },
+    {
+     "source": "6",
+     "target": "16",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1867,
+    "eval_count": 369,
+    "prompt_eval_duration": 129002000,
+    "eval_duration": 9522565000,
+    "load_duration": 7079600
+   }
+  },
+  "Event_datingagencyconference.com__Event_idate2029.com": {
+   "case_id": "Event_datingagencyconference.com__Event_idate2029.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 28.722,
+     "error": null
+    }
+   ],
+   "latency_seconds": 28.722,
+   "api_seconds": 28.722,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 28.722,
+   "finished_at": "2026-12-03T05:21:36+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"both represent the event start datetime\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.95,\"rationale\":\"both represent the event end datetime\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"both identify the organizer or host\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.90,\"rationale\":\"both represent the event duration in ISO 8601 format\"},{\"source\":\"left.5\",\"target\":\"right.5\",\"confidence\":0.88,\"rationale\":\"both list room or venue identifiers\"},{\"source\":\"left.6\",\"target\":\"right.8\",\"confidence\":0.93,\"rationale\":\"both contain the event name\"},{\"source\":\"left.7\",\"target\":\"right.6\",\"confidence\":0.90,\"rationale\":\"both provide the time zone offset\"},{\"source\":\"left.8\",\"target\":\"right.7\",\"confidence\":0.90,\"rationale\":\"both indicate the language locale\"},{\"source\":\"left.9\",\"target\":\"right.12\",\"confidence\":0.85,\"rationale\":\"both describe event status or venue details\"},{\"source\":\"left.10\",\"target\":\"right.9\",\"confidence\":0.92,\"rationale\":\"both provide a URL for limited availability\"},{\"source\":\"left.11\",\"target\":\"right.10\",\"confidence\":0.90,\"rationale\":\"both specify the currency code\"},{\"source\":\"left.12\",\"target\":\"right.11\",\"confidence\":0.88,\"rationale\":\"both contain a default or reference datetime\"},{\"source\":\"left.13\",\"target\":\"right.15\",\"confidence\":0.95,\"rationale\":\"both represent the maximum attendee capacity\"},{\"source\":\"left.14\",\"target\":\"right.14\",\"confidence\":0.95,\"rationale\":\"both represent the ticket price or cost\"},{\"source\":\"left.15\",\"target\":\"right.13\",\"confidence\":0.95,\"rationale\":\"both represent the event rating\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "10",
+     "target": "9",
+     "confidence": 0.92
+    },
+    {
+     "source": "11",
+     "target": "10",
+     "confidence": 0.9
+    },
+    {
+     "source": "12",
+     "target": "11",
+     "confidence": 0.88
+    },
+    {
+     "source": "13",
+     "target": "15",
+     "confidence": 0.95
+    },
+    {
+     "source": "14",
+     "target": "14",
+     "confidence": 0.95
+    },
+    {
+     "source": "15",
+     "target": "13",
+     "confidence": 0.95
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.92
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "confidence": 0.88
+    },
+    {
+     "source": "6",
+     "target": "8",
+     "confidence": 0.93
+    },
+    {
+     "source": "7",
+     "target": "6",
+     "confidence": 0.9
+    },
+    {
+     "source": "8",
+     "target": "7",
+     "confidence": 0.9
+    },
+    {
+     "source": "9",
+     "target": "12",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1207,
+    "eval_count": 1114,
+    "prompt_eval_duration": 117249000,
+    "eval_duration": 28524265000,
+    "load_duration": 6286700
+   }
+  },
+  "Event_datingagencyconference.com__Hotel_trivago.com.ph": {
+   "case_id": "Event_datingagencyconference.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.331,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.331,
+   "api_seconds": 2.331,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.331,
+   "finished_at": "2026-12-03T05:21:39+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1366,
+    "eval_count": 86,
+    "prompt_eval_duration": 80923000,
+    "eval_duration": 2182510000,
+    "load_duration": 5362600
+   }
+  },
+  "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.551,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.551,
+   "api_seconds": 1.551,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.551,
+   "finished_at": "2026-12-03T05:21:40+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1089,
+    "eval_count": 57,
+    "prompt_eval_duration": 68534000,
+    "eval_duration": 1419136000,
+    "load_duration": 5394600
+   }
+  },
+  "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Event_datingagencyconference.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 17.898,
+     "error": null
+    }
+   ],
+   "latency_seconds": 17.898,
+   "api_seconds": 17.898,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 17.899,
+   "finished_at": "2026-12-03T05:21:58+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.3\",\"target\":\"right.0\",\"confidence\":0.85,\"rationale\":\"Both represent the name of the organization involved: left.3 is the event organizer \\\"I.B.C. LTD.\\\" and right.0 is the business name \\\"Seed Technologies\\\".\"},{\"source\":\"left.8\",\"target\":\"right.6\",\"confidence\":0.80,\"rationale\":\"left.8 holds the locale \\\"en-US\\\" which indicates the country/region, matching right.6 which specifies the country \\\"US\\\".\"},{\"source\":\"left.9\",\"target\":\"right.8\",\"confidence\":0.75,\"rationale\":\"left.9 indicates the event status \\\"To Be Announced\\\" while right.8 indicates a status value \\\"OK\\\"; both are status indicators for the entity.\"},{\"source\":\"left.11\",\"target\":\"right.7\",\"confidence\":0.70,\"rationale\":\"left.11 contains the currency code \\\"EURO\\\" and right.7 contains the currency \\\"US Dollars\\\"; both columns store currency information.\"}]}",
+   "matches": [
+    {
+     "source": "11",
+     "target": "7",
+     "confidence": 0.7
+    },
+    {
+     "source": "3",
+     "target": "0",
+     "confidence": 0.85
+    },
+    {
+     "source": "8",
+     "target": "6",
+     "confidence": 0.8
+    },
+    {
+     "source": "9",
+     "target": "8",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1023,
+    "eval_count": 694,
+    "prompt_eval_duration": 69110000,
+    "eval_duration": 17766962000,
+    "load_duration": 6547400
+   }
+  },
+  "Event_datingagencyconference.com__Movie_bollywoodmdb.com": {
+   "case_id": "Event_datingagencyconference.com__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 15.308,
+     "error": null
+    }
+   ],
+   "latency_seconds": 15.308,
+   "api_seconds": 15.308,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 15.308,
+   "finished_at": "2026-12-03T05:22:14+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.85,\"rationale\":\"both represent a full datetime stamp for the event\"},{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.90,\"rationale\":\"both contain the event title or name\"},{\"source\":\"left.4\",\"target\":\"right.7\",\"confidence\":0.80,\"rationale\":\"both express a duration (e.g., 4.7 hours vs 2 hrs 22 mins)\"},{\"source\":\"left.8\",\"target\":\"right.3\",\"confidence\":0.75,\"rationale\":\"both indicate language/locale (en-US vs Hindi)\"},{\"source\":\"left.12\",\"target\":\"right.2\",\"confidence\":0.70,\"rationale\":\"both are dates in a human\u2011readable format (e.g., 1970-01-01T12:00:00 vs 02 February)\"},{\"source\":\"left.15\",\"target\":\"right.8\",\"confidence\":0.80,\"rationale\":\"both are rating scores (4.7 vs 3.6/5)\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.85
+    },
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.9
+    },
+    {
+     "source": "12",
+     "target": "2",
+     "confidence": 0.7
+    },
+    {
+     "source": "15",
+     "target": "8",
+     "confidence": 0.8
+    },
+    {
+     "source": "4",
+     "target": "7",
+     "confidence": 0.8
+    },
+    {
+     "source": "8",
+     "target": "3",
+     "confidence": 0.75
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1429,
+    "eval_count": 592,
+    "prompt_eval_duration": 76407000,
+    "eval_duration": 15161540000,
+    "load_duration": 6440500
+   }
+  },
+  "Event_datingagencyconference.com__MusicAlbum_epitaph.com": {
+   "case_id": "Event_datingagencyconference.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 10.71,
+     "error": null
+    }
+   ],
+   "latency_seconds": 10.71,
+   "api_seconds": 10.71,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 10.71,
+   "finished_at": "2026-12-03T05:22:24+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.2\",\"confidence\":0.85,\"rationale\":\"both represent a date value related to a scheduled event or release\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.92,\"rationale\":\"both are duration values expressed in ISO 8601 format\"},{\"source\":\"left.3\",\"target\":\"right.5\",\"confidence\":0.78,\"rationale\":\"both identify an organization or artist associated with the event or release\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "2",
+     "confidence": 0.85
+    },
+    {
+     "source": "3",
+     "target": "5",
+     "confidence": 0.78
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1215,
+    "eval_count": 413,
+    "prompt_eval_duration": 77735000,
+    "eval_duration": 10567695000,
+    "load_duration": 4925400
+   }
+  },
+  "Event_datingagencyconference.com__MusicAlbum_linga.org": {
+   "case_id": "Event_datingagencyconference.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 6.493,
+     "error": null
+    }
+   ],
+   "latency_seconds": 6.493,
+   "api_seconds": 6.493,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 6.493,
+   "finished_at": "2026-12-03T05:22:31+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.5\",\"confidence\":0.6,\"rationale\":\"Both columns contain duration values expressed in ISO 8601 duration format (e.g., P0Y0M2DT0H0M0S for events and PT04M15S for music tracks).\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "5",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1191,
+    "eval_count": 249,
+    "prompt_eval_duration": 76463000,
+    "eval_duration": 6347387000,
+    "load_duration": 8470100
+   }
+  },
+  "Event_datingagencyconference.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Event_datingagencyconference.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.483,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.483,
+   "api_seconds": 2.483,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.483,
+   "finished_at": "2026-12-03T05:22:33+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 860,
+    "eval_count": 93,
+    "prompt_eval_duration": 73240000,
+    "eval_duration": 2353593000,
+    "load_duration": 7838300
+   }
+  },
+  "Event_datingagencyconference.com__Product_danvilleflorist.org": {
+   "case_id": "Event_datingagencyconference.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 6.758,
+     "error": null
+    }
+   ],
+   "latency_seconds": 6.758,
+   "api_seconds": 6.758,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 6.758,
+   "finished_at": "2026-12-03T05:22:40+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 903,
+    "eval_count": 259,
+    "prompt_eval_duration": 71354000,
+    "eval_duration": 6623529000,
+    "load_duration": 9663700
+   }
+  },
+  "Event_datingagencyconference.com__Product_flowers-idaho.com": {
+   "case_id": "Event_datingagencyconference.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 6.25,
+     "error": null
+    }
+   ],
+   "latency_seconds": 6.25,
+   "api_seconds": 6.25,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 6.25,
+   "finished_at": "2026-12-03T05:22:46+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.6\",\"target\":\"right.0\",\"confidence\":0.8,\"rationale\":\"Both columns contain the primary name of the item being described \u2013 the event title in the source and the product name in the target.\"}]}",
+   "matches": [
+    {
+     "source": "6",
+     "target": "0",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 888,
+    "eval_count": 241,
+    "prompt_eval_duration": 71505000,
+    "eval_duration": 6120774000,
+    "load_duration": 7866400
+   }
+  },
+  "Event_datingagencyconference.com__Recipe_amycaseycooks.com": {
+   "case_id": "Event_datingagencyconference.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 5.755,
+     "error": null
+    }
+   ],
+   "latency_seconds": 5.755,
+   "api_seconds": 5.755,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 5.755,
+   "finished_at": "2026-12-03T05:22:52+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.4\",\"confidence\":0.85,\"rationale\":\"Both columns contain date values in ISO format, representing event dates in the source and recipe publication dates in the target.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "4",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1975,
+    "eval_count": 220,
+    "prompt_eval_duration": 75029000,
+    "eval_duration": 5605822000,
+    "load_duration": 5360700
+   }
+  },
+  "Event_datingagencyconference.com__Recipe_contentednesscooking.com": {
+   "case_id": "Event_datingagencyconference.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 13.913,
+     "error": null
+    }
+   ],
+   "latency_seconds": 13.913,
+   "api_seconds": 13.913,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 13.913,
+   "finished_at": "2026-12-03T05:23:06+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.2\",\"confidence\":0.85,\"rationale\":\"both represent a date value\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.80,\"rationale\":\"both represent a duration expressed in ISO 8601 format\"},{\"source\":\"left.13\",\"target\":\"right.1\",\"confidence\":0.75,\"rationale\":\"both represent a numeric quantity that could be interpreted as a count (capacity vs servings)\"},{\"source\":\"left.15\",\"target\":\"right.13\",\"confidence\":0.90,\"rationale\":\"both represent a numeric rating\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "2",
+     "confidence": 0.85
+    },
+    {
+     "source": "13",
+     "target": "1",
+     "confidence": 0.75
+    },
+    {
+     "source": "15",
+     "target": "13",
+     "confidence": 0.9
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1934,
+    "eval_count": 537,
+    "prompt_eval_duration": 79174000,
+    "eval_duration": 13746601000,
+    "load_duration": 5335800
+   }
+  },
+  "Event_datingagencyconference.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Event_datingagencyconference.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 7.69,
+     "error": null
+    }
+   ],
+   "latency_seconds": 7.69,
+   "api_seconds": 7.69,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 7.69,
+   "finished_at": "2026-12-03T05:23:14+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"both represent the start datetime of an event\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.95,\"rationale\":\"both represent the end datetime of an event\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1231,
+    "eval_count": 295,
+    "prompt_eval_duration": 77307000,
+    "eval_duration": 7537054000,
+    "load_duration": 7213100
+   }
+  },
+  "Event_idate2029.com__Hotel_trivago.com.ph": {
+   "case_id": "Event_idate2029.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 12.351,
+     "error": null
+    }
+   ],
+   "latency_seconds": 12.351,
+   "api_seconds": 12.351,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 12.351,
+   "finished_at": "2026-12-03T05:23:26+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.12\",\"target\":\"right.0\",\"confidence\":0.85,\"rationale\":\"both contain names of venues/hotels where events or services are offered\"},{\"source\":\"left.13\",\"target\":\"right.8\",\"confidence\":0.80,\"rationale\":\"both represent a rating score for the venue or event\"},{\"source\":\"left.14\",\"target\":\"right.9\",\"confidence\":0.78,\"rationale\":\"both represent a monetary value associated with the venue or event\"}]}",
+   "matches": [
+    {
+     "source": "12",
+     "target": "0",
+     "confidence": 0.85
+    },
+    {
+     "source": "13",
+     "target": "8",
+     "confidence": 0.8
+    },
+    {
+     "source": "14",
+     "target": "9",
+     "confidence": 0.78
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1447,
+    "eval_count": 477,
+    "prompt_eval_duration": 98304000,
+    "eval_duration": 12178929000,
+    "load_duration": 5449400
+   }
+  },
+  "Event_idate2029.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Event_idate2029.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.812,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.812,
+   "api_seconds": 2.812,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.812,
+   "finished_at": "2026-12-03T05:23:29+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1170,
+    "eval_count": 105,
+    "prompt_eval_duration": 74238000,
+    "eval_duration": 2676652000,
+    "load_duration": 4891800
+   }
+  },
+  "Event_idate2029.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Event_idate2029.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 18.139,
+     "error": null
+    }
+   ],
+   "latency_seconds": 18.139,
+   "api_seconds": 18.139,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 18.139,
+   "finished_at": "2026-12-03T05:23:47+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.3\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"both contain the name of the organization hosting the event\"},{\"source\":\"left.10\",\"target\":\"right.7\",\"confidence\":0.92,\"rationale\":\"both represent the currency used (EURO vs US Dollars)\"}]}",
+   "matches": [
+    {
+     "source": "10",
+     "target": "7",
+     "confidence": 0.92
+    },
+    {
+     "source": "3",
+     "target": "0",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1104,
+    "eval_count": 705,
+    "prompt_eval_duration": 78439000,
+    "eval_duration": 17996426000,
+    "load_duration": 4848500
+   }
+  },
+  "Event_idate2029.com__Movie_bollywoodmdb.com": {
+   "case_id": "Event_idate2029.com__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 12.497,
+     "error": null
+    }
+   ],
+   "latency_seconds": 12.497,
+   "api_seconds": 12.497,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 12.497,
+   "finished_at": "2026-12-03T05:24:00+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.92,\"rationale\":\"Both columns contain titles of events or movies, e.g., \\\"Internet Dating Conference\\\" and \\\"Kuldip Patwal: I Didn't Do It!\\\"\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.88,\"rationale\":\"Both are timestamps indicating when the event or movie occurs/released, e.g., \\\"2021-05-21T07:00:00\\\" and \\\"2019-10-27T10:54:58+00:00\\\"\"},{\"source\":\"left.13\",\"target\":\"right.8\",\"confidence\":0.85,\"rationale\":\"Both represent a rating score, e.g., \\\"4.7\\\" and \\\"3.6/5\\\"\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.92
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.88
+    },
+    {
+     "source": "13",
+     "target": "8",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1510,
+    "eval_count": 483,
+    "prompt_eval_duration": 74975000,
+    "eval_duration": 12349072000,
+    "load_duration": 5473400
+   }
+  },
+  "Event_idate2029.com__MusicAlbum_epitaph.com": {
+   "case_id": "Event_idate2029.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.037,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.037,
+   "api_seconds": 11.037,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.037,
+   "finished_at": "2026-12-03T05:24:11+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.2\",\"confidence\":0.92,\"rationale\":\"both represent event dates/times\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.88,\"rationale\":\"both represent durations in ISO 8601 format\"},{\"source\":\"left.15\",\"target\":\"right.0\",\"confidence\":0.85,\"rationale\":\"both are numeric identifiers likely representing a sequence or track number\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "2",
+     "confidence": 0.92
+    },
+    {
+     "source": "15",
+     "target": "0",
+     "confidence": 0.85
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1296,
+    "eval_count": 427,
+    "prompt_eval_duration": 76749000,
+    "eval_duration": 10884603000,
+    "load_duration": 7865700
+   }
+  },
+  "Event_idate2029.com__MusicAlbum_linga.org": {
+   "case_id": "Event_idate2029.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.841,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.841,
+   "api_seconds": 1.841,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.841,
+   "finished_at": "2026-12-03T05:24:13+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1272,
+    "eval_count": 67,
+    "prompt_eval_duration": 72072000,
+    "eval_duration": 1705811000,
+    "load_duration": 7792300
+   }
+  },
+  "Event_idate2029.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Event_idate2029.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 6.989,
+     "error": null
+    }
+   ],
+   "latency_seconds": 6.989,
+   "api_seconds": 6.989,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 6.989,
+   "finished_at": "2026-12-03T05:24:20+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.1\",\"confidence\":0.88,\"rationale\":\"Both columns contain duration values expressed in ISO 8601 duration format (e.g., P0Y0M2DT0H0M0S vs PT5M4S).\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 941,
+    "eval_count": 270,
+    "prompt_eval_duration": 68593000,
+    "eval_duration": 6865733000,
+    "load_duration": 5375600
+   }
+  },
+  "Event_idate2029.com__Product_danvilleflorist.org": {
+   "case_id": "Event_idate2029.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 5.334,
+     "error": null
+    }
+   ],
+   "latency_seconds": 5.334,
+   "api_seconds": 5.334,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 5.334,
+   "finished_at": "2026-12-03T05:24:25+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 984,
+    "eval_count": 205,
+    "prompt_eval_duration": 72439000,
+    "eval_duration": 5201932000,
+    "load_duration": 7777500
+   }
+  },
+  "Event_idate2029.com__Product_flowers-idaho.com": {
+   "case_id": "Event_idate2029.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 4.363,
+     "error": null
+    }
+   ],
+   "latency_seconds": 4.363,
+   "api_seconds": 4.363,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 4.363,
+   "finished_at": "2026-12-03T05:24:29+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 969,
+    "eval_count": 166,
+    "prompt_eval_duration": 73518000,
+    "eval_duration": 4227944999,
+    "load_duration": 6883900
+   }
+  },
+  "Event_idate2029.com__Recipe_contentednesscooking.com": {
+   "case_id": "Event_idate2029.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.82,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.82,
+   "api_seconds": 1.82,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.82,
+   "finished_at": "2026-12-03T05:24:31+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 2015,
+    "eval_count": 66,
+    "prompt_eval_duration": 77379000,
+    "eval_duration": 1674442000,
+    "load_duration": 5437900
+   }
+  },
+  "Event_idate2029.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Event_idate2029.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.082,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.082,
+   "api_seconds": 11.082,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.083,
+   "finished_at": "2026-12-03T05:24:42+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the names or titles of events (e.g., conference titles vs. sports match names).\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"Both columns hold start timestamps for the events. The format and sample values match ISO 8601 datetime strings. {\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.92,\"rationale\":\"Both columns hold end timestamps for the events, matching the same ISO 8601 datetime format as the start times.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.92
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1312,
+    "eval_count": 429,
+    "prompt_eval_duration": 74598000,
+    "eval_duration": 10941209000,
+    "load_duration": 5317500
+   }
+  },
+  "Hotel_elounda.com__Hotel_trivago.com.ph": {
+   "case_id": "Hotel_elounda.com__Hotel_trivago.com.ph",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 8.997,
+     "error": null
+    }
+   ],
+   "latency_seconds": 8.997,
+   "api_seconds": 8.997,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 8.997,
+   "finished_at": "2026-12-03T05:24:51+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain hotel names.\"},{\"source\":\"left.1\",\"target\":\"right.5\",\"confidence\":0.90,\"rationale\":\"Both columns contain full addresses.\"},{\"source\":\"left.3\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"Both columns contain check\u2011in times.\"},{\"source\":\"left.4\",\"target\":\"right.10\",\"confidence\":0.93,\"rationale\":\"Both columns contain latitude values.\"},{\"source\":\"left.5\",\"target\":\"right.11\",\"confidence\":0.93,\"rationale\":\"Both columns contain longitude values.\"},{\"source\":\"left.6\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"Both columns contain check\u2011out times.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "5",
+     "confidence": 0.9
+    },
+    {
+     "source": "3",
+     "target": "1",
+     "confidence": 0.92
+    },
+    {
+     "source": "4",
+     "target": "10",
+     "confidence": 0.93
+    },
+    {
+     "source": "5",
+     "target": "11",
+     "confidence": 0.93
+    },
+    {
+     "source": "6",
+     "target": "3",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1241,
+    "eval_count": 346,
+    "prompt_eval_duration": 94620000,
+    "eval_duration": 8831920000,
+    "load_duration": 7959700
+   }
+  },
+  "Hotel_elounda.com__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Hotel_elounda.com__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 12.215,
+     "error": null
+    }
+   ],
+   "latency_seconds": 12.215,
+   "api_seconds": 12.215,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 12.216,
+   "finished_at": "2026-12-03T05:25:04+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both contain the business name.\"},{\"source\":\"left.1\",\"target\":\"right.6\",\"confidence\":0.85,\"rationale\":\"Both contain city/location information.\"},{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.90,\"rationale\":\"Both contain phone numbers.\"},{\"source\":\"left.3\",\"target\":\"right.15\",\"confidence\":0.88,\"rationale\":\"Both contain opening times.\"},{\"source\":\"left.4\",\"target\":\"right.14\",\"confidence\":0.92,\"rationale\":\"Both contain latitude coordinates.\"},{\"source\":\"left.6\",\"target\":\"right.17\",\"confidence\":0.87,\"rationale\":\"Both contain closing times.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "6",
+     "confidence": 0.85
+    },
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.9
+    },
+    {
+     "source": "3",
+     "target": "15",
+     "confidence": 0.88
+    },
+    {
+     "source": "4",
+     "target": "14",
+     "confidence": 0.92
+    },
+    {
+     "source": "6",
+     "target": "17",
+     "confidence": 0.87
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 964,
+    "eval_count": 474,
+    "prompt_eval_duration": 71819000,
+    "eval_duration": 12083529000,
+    "load_duration": 6096000
+   }
+  },
+  "Hotel_elounda.com__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Hotel_elounda.com__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 10.04,
+     "error": null
+    }
+   ],
+   "latency_seconds": 10.04,
+   "api_seconds": 10.04,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 10.04,
+   "finished_at": "2026-12-03T05:25:14+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"both contain the business name\"},{\"source\":\"left.1\",\"target\":\"right.9\",\"confidence\":0.92,\"rationale\":\"both contain the street address\"},{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.93,\"rationale\":\"both contain a phone number\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.88,\"rationale\":\"both represent opening hours (time of day)\"},{\"source\":\"left.4\",\"target\":\"right.14\",\"confidence\":0.90,\"rationale\":\"both are latitude values\"},{\"source\":\"left.5\",\"target\":\"right.13\",\"confidence\":0.90,\"rationale\":\"both are longitude values\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "9",
+     "confidence": 0.92
+    },
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.93
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.88
+    },
+    {
+     "source": "4",
+     "target": "14",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "13",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 898,
+    "eval_count": 389,
+    "prompt_eval_duration": 69471000,
+    "eval_duration": 9917639000,
+    "load_duration": 7178700
+   }
+  },
+  "Hotel_elounda.com__MusicAlbum_linga.org": {
+   "case_id": "Hotel_elounda.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.086,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.086,
+   "api_seconds": 2.086,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.086,
+   "finished_at": "2026-12-03T05:25:16+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1066,
+    "eval_count": 76,
+    "prompt_eval_duration": 70797000,
+    "eval_duration": 1955394000,
+    "load_duration": 8898400
+   }
+  },
+  "Hotel_elounda.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Hotel_elounda.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.312,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.312,
+   "api_seconds": 1.312,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.312,
+   "finished_at": "2026-12-03T05:25:17+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 735,
+    "eval_count": 45,
+    "prompt_eval_duration": 67930000,
+    "eval_duration": 1192139000,
+    "load_duration": 10732200
+   }
+  },
+  "Hotel_trivago.com.ph__LocalBusiness_bricklayersnearme.com.au": {
+   "case_id": "Hotel_trivago.com.ph__LocalBusiness_bricklayersnearme.com.au",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 17.285,
+     "error": null
+    }
+   ],
+   "latency_seconds": 17.285,
+   "api_seconds": 17.285,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 17.285,
+   "finished_at": "2026-12-03T05:25:34+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the business name.\"},{\"source\":\"left.4\",\"target\":\"right.5\",\"confidence\":0.90,\"rationale\":\"Both columns list the country of the business.\"},{\"source\":\"left.7\",\"target\":\"right.6\",\"confidence\":0.88,\"rationale\":\"Both columns contain the city where the business is located.\"},{\"source\":\"left.5\",\"target\":\"right.7\",\"confidence\":0.85,\"rationale\":\"Both columns contain the street address of the business.\"},{\"source\":\"left.10\",\"target\":\"right.14\",\"confidence\":0.80,\"rationale\":\"Both columns contain latitude coordinates.\"},{\"source\":\"left.11\",\"target\":\"right.14\",\"confidence\":0.80,\"rationale\":\"Both columns contain longitude coordinates (same column in target holds both lat/lon).\"},{\"source\":\"left.1\",\"target\":\"right.15\",\"confidence\":0.75,\"rationale\":\"Both columns contain opening times.\"},{\"source\":\"left.3\",\"target\":\"right.17\",\"confidence\":0.75,\"rationale\":\"Both columns contain closing times.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "15",
+     "confidence": 0.75
+    },
+    {
+     "source": "10",
+     "target": "14",
+     "confidence": 0.8
+    },
+    {
+     "source": "3",
+     "target": "17",
+     "confidence": 0.75
+    },
+    {
+     "source": "4",
+     "target": "5",
+     "confidence": 0.9
+    },
+    {
+     "source": "5",
+     "target": "7",
+     "confidence": 0.85
+    },
+    {
+     "source": "7",
+     "target": "6",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [
+    "dropped left.11 -> right.14: column already matched"
+   ],
+   "tokens": {
+    "prompt_eval_count": 1329,
+    "eval_count": 670,
+    "prompt_eval_duration": 94013000,
+    "eval_duration": 17122990000,
+    "load_duration": 6744000
+   }
+  },
+  "Hotel_trivago.com.ph__LocalBusiness_seedtechnologies.com": {
+   "case_id": "Hotel_trivago.com.ph__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 17.18,
+     "error": null
+    }
+   ],
+   "latency_seconds": 17.18,
+   "api_seconds": 17.18,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 17.18,
+   "finished_at": "2026-12-03T05:25:52+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.3\",\"confidence\":0.95,\"rationale\":\"both represent business hours or opening times\"},{\"source\":\"left.2\",\"target\":\"right.5\",\"confidence\":0.92,\"rationale\":\"both list accepted payment methods\"},{\"source\":\"left.5\",\"target\":\"right.9\",\"confidence\":0.93,\"rationale\":\"both contain street addresses\"},{\"source\":\"left.6\",\"target\":\"right.10\",\"confidence\":0.90,\"rationale\":\"both are postal/ZIP codes\"},{\"source\":\"left.8\",\"target\":\"right.12\",\"confidence\":0.88,\"rationale\":\"both appear to be rating scores\"},{\"source\":\"left.10\",\"target\":\"right.13\",\"confidence\":0.94,\"rationale\":\"both are longitude coordinates\"},{\"source\":\"left.11\",\"target\":\"right.14\",\"confidence\":0.94,\"rationale\":\"both are latitude coordinates\"},{\"source\":\"left.12\",\"target\":\"right.15\",\"confidence\":0.87,\"rationale\":\"both represent a numeric rating or score\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "3",
+     "confidence": 0.95
+    },
+    {
+     "source": "10",
+     "target": "13",
+     "confidence": 0.94
+    },
+    {
+     "source": "11",
+     "target": "14",
+     "confidence": 0.94
+    },
+    {
+     "source": "12",
+     "target": "15",
+     "confidence": 0.87
+    },
+    {
+     "source": "2",
+     "target": "5",
+     "confidence": 0.92
+    },
+    {
+     "source": "5",
+     "target": "9",
+     "confidence": 0.93
+    },
+    {
+     "source": "6",
+     "target": "10",
+     "confidence": 0.9
+    },
+    {
+     "source": "8",
+     "target": "12",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1263,
+    "eval_count": 665,
+    "prompt_eval_duration": 74804000,
+    "eval_duration": 17036650000,
+    "load_duration": 5526000
+   }
+  },
+  "Hotel_trivago.com.ph__Movie_bollywoodmdb.com": {
+   "case_id": "Hotel_trivago.com.ph__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 9.729,
+     "error": null
+    }
+   ],
+   "latency_seconds": 9.729,
+   "api_seconds": 9.729,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 9.729,
+   "finished_at": "2026-12-03T05:26:01+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.85,\"rationale\":\"Both columns list country names; left.4 contains multiple countries including India, which matches the single country value in right.4.\"},{\"source\":\"left.8\",\"target\":\"right.8\",\"confidence\":0.78,\"rationale\":\"Both columns represent a rating score; left.8 contains numeric ratings (e.g., 10.0) while right.8 contains rating strings (e.g., 3.6/5).\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.85
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "confidence": 0.78
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1669,
+    "eval_count": 374,
+    "prompt_eval_duration": 77112000,
+    "eval_duration": 9581219000,
+    "load_duration": 5452800
+   }
+  },
+  "Hotel_trivago.com.ph__Person_fite.tv": {
+   "case_id": "Hotel_trivago.com.ph__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 7.928,
+     "error": null
+    }
+   ],
+   "latency_seconds": 7.928,
+   "api_seconds": 7.928,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 7.929,
+   "finished_at": "2026-12-03T05:26:09+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.6\",\"confidence\":0.92,\"rationale\":\"both list country names\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.88,\"rationale\":\"both list city names\"}]}",
+   "matches": [
+    {
+     "source": "4",
+     "target": "6",
+     "confidence": 0.92
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1420,
+    "eval_count": 305,
+    "prompt_eval_duration": 74727000,
+    "eval_duration": 7788421000,
+    "load_duration": 4960900
+   }
+  },
+  "Hotel_trivago.com.ph__Recipe_contentednesscooking.com": {
+   "case_id": "Hotel_trivago.com.ph__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 4.063,
+     "error": null
+    }
+   ],
+   "latency_seconds": 4.063,
+   "api_seconds": 4.063,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 4.064,
+   "finished_at": "2026-12-03T05:26:13+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 2174,
+    "eval_count": 152,
+    "prompt_eval_duration": 76858000,
+    "eval_duration": 3908896000,
+    "load_duration": 5920700
+   }
+  },
+  "Hotel_trivago.com.ph__SportsEvent_footballzz.co.uk": {
+   "case_id": "Hotel_trivago.com.ph__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 11.369,
+     "error": null
+    }
+   ],
+   "latency_seconds": 11.369,
+   "api_seconds": 11.369,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 11.369,
+   "finished_at": "2026-12-03T05:26:25+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.95,\"rationale\":\"Both columns list country names (e.g., Spain, Switzerland, India, Hong Kong, USA) and (Australia, Iceland, Sudan, USA, Faroe Islands).\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.88,\"rationale\":\"Both columns contain time stamps in HH:MM:SS or ISO format, representing start times (e.g., 11:00:00 vs. 2020-10-01T08:30:00).\"},{\"source\":\"left.3\",\"target\":\"right.2\",\"confidence\":0.88,\"rationale\":\"Both columns contain time stamps representing end times (e.g., 14:00:00 vs. 2020-10-01T10:30:00).\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.88
+    },
+    {
+     "source": "3",
+     "target": "2",
+     "confidence": 0.88
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1471,
+    "eval_count": 439,
+    "prompt_eval_duration": 75766000,
+    "eval_duration": 11224240000,
+    "load_duration": 6135900
+   }
+  },
+  "LocalBusiness_bricklayersnearme.com.au__LocalBusiness_seedtechnologies.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__LocalBusiness_seedtechnologies.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 22.834,
+     "error": null
+    }
+   ],
+   "latency_seconds": 22.834,
+   "api_seconds": 22.834,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 22.834,
+   "finished_at": "2026-12-03T05:26:48+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both contain the business name\"},{\"source\":\"left.1\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"Both contain the phone number\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.90,\"rationale\":\"Both represent the price range or price level\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.93,\"rationale\":\"Both are the email address\"},{\"source\":\"left.5\",\"target\":\"right.6\",\"confidence\":0.88,\"rationale\":\"Both are the country code (AU vs US)\"},{\"source\":\"left.6\",\"target\":\"right.11\",\"confidence\":0.85,\"rationale\":\"Both are the city name\"},{\"source\":\"left.7\",\"target\":\"right.9\",\"confidence\":0.90,\"rationale\":\"Both are the street address\"},{\"source\":\"left.13\",\"target\":\"right.11\",\"confidence\":0.80,\"rationale\":\"Both are the city name (state omitted in target)\"},{\"source\":\"left.14\",\"target\":\"right.13\",\"confidence\":0.88,\"rationale\":\"Both are latitude values\"},{\"source\":\"left.15\",\"target\":\"right.3\",\"confidence\":0.80,\"rationale\":\"Both contain opening hours information\"},{\"source\":\"left.16\",\"target\":\"right.3\",\"confidence\":0.80,\"rationale\":\"Both contain days of operation information\"},{\"source\":\"left.17\",\"target\":\"right.3\",\"confidence\":0.80,\"rationale\":\"Both contain closing time information\"},{\"source\":\"left.18\",\"target\":\"right.16\",\"confidence\":0.90,\"rationale\":\"Both describe the type of customer service offered\"},{\"source\":\"left.20\",\"target\":\"right.15\",\"confidence\":0.75,\"rationale\":\"Both represent a numeric rating count\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "confidence": 0.92
+    },
+    {
+     "source": "14",
+     "target": "13",
+     "confidence": 0.88
+    },
+    {
+     "source": "15",
+     "target": "3",
+     "confidence": 0.8
+    },
+    {
+     "source": "18",
+     "target": "16",
+     "confidence": 0.9
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.9
+    },
+    {
+     "source": "20",
+     "target": "15",
+     "confidence": 0.75
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.93
+    },
+    {
+     "source": "5",
+     "target": "6",
+     "confidence": 0.88
+    },
+    {
+     "source": "6",
+     "target": "11",
+     "confidence": 0.85
+    },
+    {
+     "source": "7",
+     "target": "9",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": [
+    "dropped left.13 -> right.11: column already matched",
+    "dropped left.16 -> right.3: column already matched",
+    "dropped left.17 -> right.3: column already matched"
+   ],
+   "tokens": {
+    "prompt_eval_count": 986,
+    "eval_count": 886,
+    "prompt_eval_duration": 75987000,
+    "eval_duration": 22684765000,
+    "load_duration": 5414300
+   }
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Movie_bollywoodmdb.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Movie_bollywoodmdb.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.332,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.332,
+   "api_seconds": 2.332,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.332,
+   "finished_at": "2026-12-03T05:26:50+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1392,
+    "eval_count": 86,
+    "prompt_eval_duration": 74288000,
+    "eval_duration": 2194673000,
+    "load_duration": 5462100
+   }
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Person_fite.tv": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.223,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.223,
+   "api_seconds": 1.223,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.223,
+   "finished_at": "2026-12-03T05:26:51+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1143,
+    "eval_count": 44,
+    "prompt_eval_duration": 69953000,
+    "eval_duration": 1094751000,
+    "load_duration": 5360200
+   }
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Product_flowers-idaho.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.259,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.259,
+   "api_seconds": 1.259,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.259,
+   "finished_at": "2026-12-03T05:26:53+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 851,
+    "eval_count": 45,
+    "prompt_eval_duration": 92149000,
+    "eval_duration": 1113465000,
+    "load_duration": 5208300
+   }
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Recipe_amycaseycooks.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.159,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.159,
+   "api_seconds": 2.159,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.159,
+   "finished_at": "2026-12-03T05:26:55+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1938,
+    "eval_count": 78,
+    "prompt_eval_duration": 107158000,
+    "eval_duration": 1969594000,
+    "load_duration": 6903000
+   }
+  },
+  "LocalBusiness_bricklayersnearme.com.au__Recipe_contentednesscooking.com": {
+   "case_id": "LocalBusiness_bricklayersnearme.com.au__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.922,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.922,
+   "api_seconds": 1.922,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.922,
+   "finished_at": "2026-12-03T05:26:57+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1897,
+    "eval_count": 70,
+    "prompt_eval_duration": 87520000,
+    "eval_duration": 1754868000,
+    "load_duration": 5214500
+   }
+  },
+  "LocalBusiness_seedtechnologies.com__Person_fite.tv": {
+   "case_id": "LocalBusiness_seedtechnologies.com__Person_fite.tv",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.9,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.9,
+   "api_seconds": 1.9,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.9,
+   "finished_at": "2026-12-03T05:26:59+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1077,
+    "eval_count": 70,
+    "prompt_eval_duration": 71685000,
+    "eval_duration": 1768199000,
+    "load_duration": 4843200
+   }
+  },
+  "LocalBusiness_seedtechnologies.com__Recipe_amycaseycooks.com": {
+   "case_id": "LocalBusiness_seedtechnologies.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.694,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.694,
+   "api_seconds": 2.694,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.694,
+   "finished_at": "2026-12-03T05:27:01+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1872,
+    "eval_count": 101,
+    "prompt_eval_duration": 70857000,
+    "eval_duration": 2559790000,
+    "load_duration": 4899800
+   }
+  },
+  "Movie_bollywoodmdb.com__MusicAlbum_epitaph.com": {
+   "case_id": "Movie_bollywoodmdb.com__MusicAlbum_epitaph.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 12.478,
+     "error": null
+    }
+   ],
+   "latency_seconds": 12.478,
+   "api_seconds": 12.478,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 12.478,
+   "finished_at": "2026-12-03T05:27:14+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.1\",\"confidence\":0.95,\"rationale\":\"both contain the title of a music release\"},{\"source\":\"left.1\",\"target\":\"right.2\",\"confidence\":0.92,\"rationale\":\"both are release dates in ISO 8601 format\"},{\"source\":\"left.7\",\"target\":\"right.4\",\"confidence\":0.90,\"rationale\":\"both represent the duration of the release\"},{\"source\":\"left.6\",\"target\":\"right.5\",\"confidence\":0.88,\"rationale\":\"both list the primary artist or performer of the release\"},{\"source\":\"left.8\",\"target\":\"right.0\",\"confidence\":0.85,\"rationale\":\"both provide a numeric rating or score for the release\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "1",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "2",
+     "confidence": 0.92
+    },
+    {
+     "source": "6",
+     "target": "5",
+     "confidence": 0.88
+    },
+    {
+     "source": "7",
+     "target": "4",
+     "confidence": 0.9
+    },
+    {
+     "source": "8",
+     "target": "0",
+     "confidence": 0.85
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1518,
+    "eval_count": 482,
+    "prompt_eval_duration": 88186000,
+    "eval_duration": 12316899000,
+    "load_duration": 5815900
+   }
+  },
+  "Movie_bollywoodmdb.com__MusicAlbum_linga.org": {
+   "case_id": "Movie_bollywoodmdb.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 9.108,
+     "error": null
+    }
+   ],
+   "latency_seconds": 9.108,
+   "api_seconds": 9.108,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 9.108,
+   "finished_at": "2026-12-03T05:27:23+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain the titles of the items (movie titles in source, music album titles in target).\"},{\"source\":\"left.7\",\"target\":\"right.5\",\"confidence\":0.92,\"rationale\":\"Both columns represent the duration of the item; source uses a human\u2011readable format (e.g., \\\"2 hrs 22 mins\\\"), target uses ISO 8601 duration strings (e.g., \\\"PT04M15S\\\").\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "7",
+     "target": "5",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1494,
+    "eval_count": 347,
+    "prompt_eval_duration": 129518000,
+    "eval_duration": 8899018000,
+    "load_duration": 5938200
+   }
+  },
+  "Movie_bollywoodmdb.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "Movie_bollywoodmdb.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 8.339,
+     "error": null
+    }
+   ],
+   "latency_seconds": 8.339,
+   "api_seconds": 8.339,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 8.339,
+   "finished_at": "2026-12-03T05:27:31+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain song or movie titles.\"},{\"source\":\"left.7\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"Both columns represent durations (e.g., \\\"2 hrs 22 mins\\\" vs. ISO 8601 \\\"PT5M4S\\\").\"},{\"source\":\"left.2\",\"target\":\"right.4\",\"confidence\":0.88,\"rationale\":\"Both columns contain dates or years; left.2 holds release dates, right.4 holds the release year.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "2",
+     "target": "4",
+     "confidence": 0.88
+    },
+    {
+     "source": "7",
+     "target": "1",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1163,
+    "eval_count": 322,
+    "prompt_eval_duration": 71710000,
+    "eval_duration": 8205750000,
+    "load_duration": 6643400
+   }
+  },
+  "Movie_bollywoodmdb.com__Recipe_amycaseycooks.com": {
+   "case_id": "Movie_bollywoodmdb.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 18.164,
+     "error": null
+    }
+   ],
+   "latency_seconds": 18.164,
+   "api_seconds": 18.164,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 18.164,
+   "finished_at": "2026-12-03T05:27:50+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"both are the primary title of the item\"},{\"source\":\"left.8\",\"target\":\"right.12\",\"confidence\":0.92,\"rationale\":\"both represent a numeric rating score\"},{\"source\":\"left.9\",\"target\":\"right.13\",\"confidence\":0.88,\"rationale\":\"both represent the number of ratings or reviews\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "8",
+     "target": "12",
+     "confidence": 0.92
+    },
+    {
+     "source": "9",
+     "target": "13",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 2278,
+    "eval_count": 701,
+    "prompt_eval_duration": 79399000,
+    "eval_duration": 17996231000,
+    "load_duration": 6434500
+   }
+  },
+  "Movie_bollywoodmdb.com__Recipe_contentednesscooking.com": {
+   "case_id": "Movie_bollywoodmdb.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 5.797,
+     "error": null
+    }
+   ],
+   "latency_seconds": 5.797,
+   "api_seconds": 5.797,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 5.797,
+   "finished_at": "2026-12-03T05:27:55+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.6,\"rationale\":\"Both columns contain dates in a similar format (e.g., '02 February', '2020-08-17').\"}]}",
+   "matches": [
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.6
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 2237,
+    "eval_count": 220,
+    "prompt_eval_duration": 78195000,
+    "eval_duration": 5631986000,
+    "load_duration": 5354400
+   }
+  },
+  "MusicAlbum_epitaph.com__MusicAlbum_linga.org": {
+   "case_id": "MusicAlbum_epitaph.com__MusicAlbum_linga.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 10.061,
+     "error": null
+    }
+   ],
+   "latency_seconds": 10.061,
+   "api_seconds": 10.061,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 10.061,
+   "finished_at": "2026-12-03T05:28:05+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain album titles (e.g., \\\"Slow Motion Riot\\\", \\\"Selections\\\")\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"Both columns contain URLs pointing to the album page on their respective sites\"},{\"source\":\"left.4\",\"target\":\"right.5\",\"confidence\":0.88,\"rationale\":\"Both columns contain track durations in ISO 8601 format (e.g., PT3M08S, PT04M15S)\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.92
+    },
+    {
+     "source": "4",
+     "target": "5",
+     "confidence": 0.88
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1280,
+    "eval_count": 388,
+    "prompt_eval_duration": 79307000,
+    "eval_duration": 9905581000,
+    "load_duration": 9015300
+   }
+  },
+  "MusicAlbum_epitaph.com__MusicRecording_fourfreshmen.com": {
+   "case_id": "MusicAlbum_epitaph.com__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 7.723,
+     "error": null
+    }
+   ],
+   "latency_seconds": 7.723,
+   "api_seconds": 7.723,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 7.723,
+   "finished_at": "2026-12-03T05:28:13+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain song titles.\"},{\"source\":\"left.4\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"Both columns contain track durations in ISO 8601 format.\"},{\"source\":\"left.5\",\"target\":\"right.2\",\"confidence\":0.90,\"rationale\":\"Both columns list the performing artist(s).\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.92
+    },
+    {
+     "source": "5",
+     "target": "2",
+     "confidence": 0.9
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 949,
+    "eval_count": 297,
+    "prompt_eval_duration": 72216000,
+    "eval_duration": 7591866000,
+    "load_duration": 8951300
+   }
+  },
+  "MusicAlbum_epitaph.com__Product_flowers-idaho.com": {
+   "case_id": "MusicAlbum_epitaph.com__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.66,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.66,
+   "api_seconds": 3.66,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.66,
+   "finished_at": "2026-12-03T05:28:17+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 977,
+    "eval_count": 139,
+    "prompt_eval_duration": 72172000,
+    "eval_duration": 3527307000,
+    "load_duration": 9043600
+   }
+  },
+  "MusicAlbum_epitaph.com__Recipe_amycaseycooks.com": {
+   "case_id": "MusicAlbum_epitaph.com__Recipe_amycaseycooks.com",
+   "ok": false,
+   "error": "parse: response JSON must contain a matches list",
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 2.102,
+     "error": null
+    }
+   ],
+   "latency_seconds": 2.102,
+   "api_seconds": 2.102,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 2.102,
+   "finished_at": "2026-12-03T05:28:19+00:00",
+   "raw": "{}",
+   "matches": [],
+   "warnings": []
+  },
+  "MusicAlbum_linga.org__MusicRecording_fourfreshmen.com": {
+   "case_id": "MusicAlbum_linga.org__MusicRecording_fourfreshmen.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 9.079,
+     "error": null
+    }
+   ],
+   "latency_seconds": 9.079,
+   "api_seconds": 9.079,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 9.079,
+   "finished_at": "2026-12-03T05:28:28+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain song titles.\"},{\"source\":\"left.5\",\"target\":\"right.1\",\"confidence\":0.92,\"rationale\":\"Both columns contain track durations in ISO 8601 time format.\"},{\"source\":\"left.4\",\"target\":\"right.3\",\"confidence\":0.88,\"rationale\":\"Both columns list album or collection names.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "4",
+     "target": "3",
+     "confidence": 0.88
+    },
+    {
+     "source": "5",
+     "target": "1",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 925,
+    "eval_count": 351,
+    "prompt_eval_duration": 70378000,
+    "eval_duration": 8945104000,
+    "load_duration": 11276500
+   }
+  },
+  "MusicRecording_fourfreshmen.com__Product_danvilleflorist.org": {
+   "case_id": "MusicRecording_fourfreshmen.com__Product_danvilleflorist.org",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 4.507,
+     "error": null
+    }
+   ],
+   "latency_seconds": 4.507,
+   "api_seconds": 4.507,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 4.507,
+   "finished_at": "2026-12-03T05:28:33+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain product or track titles\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 637,
+    "eval_count": 173,
+    "prompt_eval_duration": 71133000,
+    "eval_duration": 4380919000,
+    "load_duration": 8976900
+   }
+  },
+  "MusicRecording_fourfreshmen.com__Recipe_amycaseycooks.com": {
+   "case_id": "MusicRecording_fourfreshmen.com__Recipe_amycaseycooks.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 7.523,
+     "error": null
+    }
+   ],
+   "latency_seconds": 7.523,
+   "api_seconds": 7.523,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 7.523,
+   "finished_at": "2026-12-03T05:28:40+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.1\",\"target\":\"right.3\",\"confidence\":0.88,\"rationale\":\"both contain ISO 8601 duration strings for media length\"},{\"source\":\"left.4\",\"target\":\"right.4\",\"confidence\":0.92,\"rationale\":\"both represent dates, left as year, right as full date\"}]}",
+   "matches": [
+    {
+     "source": "1",
+     "target": "3",
+     "confidence": 0.88
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "confidence": 0.92
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1709,
+    "eval_count": 289,
+    "prompt_eval_duration": 79036000,
+    "eval_duration": 7372657000,
+    "load_duration": 5898400
+   }
+  },
+  "Person_fite.tv__Product_flowers-idaho.com": {
+   "case_id": "Person_fite.tv__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.214,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.214,
+   "api_seconds": 1.214,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.214,
+   "finished_at": "2026-12-03T05:28:41+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 942,
+    "eval_count": 43,
+    "prompt_eval_duration": 76512000,
+    "eval_duration": 1076514000,
+    "load_duration": 7132500
+   }
+  },
+  "Person_fite.tv__Recipe_contentednesscooking.com": {
+   "case_id": "Person_fite.tv__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 1.681,
+     "error": null
+    }
+   ],
+   "latency_seconds": 1.681,
+   "api_seconds": 1.681,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 1.681,
+   "finished_at": "2026-12-03T05:28:43+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1988,
+    "eval_count": 60,
+    "prompt_eval_duration": 67952000,
+    "eval_duration": 1544102000,
+    "load_duration": 5405700
+   }
+  },
+  "Person_fite.tv__TVEpisode_tvnz.co.nz": {
+   "case_id": "Person_fite.tv__TVEpisode_tvnz.co.nz",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.784,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.784,
+   "api_seconds": 3.784,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.784,
+   "finished_at": "2026-12-03T05:28:47+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 882,
+    "eval_count": 145,
+    "prompt_eval_duration": 68534000,
+    "eval_duration": 3661121000,
+    "load_duration": 6593200
+   }
+  },
+  "Product_danvilleflorist.org__Product_flowers-idaho.com": {
+   "case_id": "Product_danvilleflorist.org__Product_flowers-idaho.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 8.023,
+     "error": null
+    }
+   ],
+   "latency_seconds": 8.023,
+   "api_seconds": 8.023,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 8.024,
+   "finished_at": "2026-12-03T05:28:55+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain product names such as \\\"Enduring Love Wreath\\\" and \\\"Shake Things Up Cocktail Basket\\\".\"},{\"source\":\"left.1\",\"target\":\"right.4\",\"confidence\":0.88,\"rationale\":\"Both columns list product categories or descriptive tags (e.g., \\\"Roses Valentine's Day\\\" and \\\"Roses Anniversary Orchids Love and Romance\\\").\"},{\"source\":\"left.2\",\"target\":\"right.2\",\"confidence\":0.99,\"rationale\":\"Both columns contain the same delivery mode URI \\\"http://purl.org/goodrelations/v1#DeliveryModeOwnFleet\\\".\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.97,\"rationale\":\"Both columns indicate stock status with values like \\\"InStock\\\" and \\\"OutOfStock\\\".\"},{\"source\":\"left.4\",\"target\":\"right.1\",\"confidence\":0.93,\"rationale\":\"Both columns contain product identifiers such as \\\"UFN1188\\\" and \\\"UFN1516\\\".\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "4",
+     "confidence": 0.88
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "confidence": 0.99
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.97
+    },
+    {
+     "source": "4",
+     "target": "1",
+     "confidence": 0.93
+    }
+   ],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 665,
+    "eval_count": 310,
+    "prompt_eval_duration": 71181000,
+    "eval_duration": 7902025000,
+    "load_duration": 5420500
+   }
+  },
+  "Product_danvilleflorist.org__SportsEvent_footballzz.co.uk": {
+   "case_id": "Product_danvilleflorist.org__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.051,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.051,
+   "api_seconds": 3.051,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.051,
+   "finished_at": "2026-12-03T05:28:58+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 1008,
+    "eval_count": 116,
+    "prompt_eval_duration": 70324000,
+    "eval_duration": 2918995000,
+    "load_duration": 10954000
+   }
+  },
+  "Product_flowers-idaho.com__SportsEvent_footballzz.co.uk": {
+   "case_id": "Product_flowers-idaho.com__SportsEvent_footballzz.co.uk",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 3.935,
+     "error": null
+    }
+   ],
+   "latency_seconds": 3.935,
+   "api_seconds": 3.935,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 3.935,
+   "finished_at": "2026-12-03T05:29:02+00:00",
+   "raw": "{\"matches\":[]}",
+   "matches": [],
+   "warnings": [],
+   "tokens": {
+    "prompt_eval_count": 993,
+    "eval_count": 150,
+    "prompt_eval_duration": 72512000,
+    "eval_duration": 3804912000,
+    "load_duration": 11277500
+   }
+  },
+  "Recipe_amycaseycooks.com__Recipe_contentednesscooking.com": {
+   "case_id": "Recipe_amycaseycooks.com__Recipe_contentednesscooking.com",
+   "ok": true,
+   "error": null,
+   "attempts": 1,
+   "attempt_log": [
+    {
+     "seconds": 25.503,
+     "error": null
+    }
+   ],
+   "latency_seconds": 25.503,
+   "api_seconds": 25.503,
+   "wait_seconds": 0.0,
+   "quota_wait_seconds": 0.0,
+   "total_seconds": 25.503,
+   "finished_at": "2026-12-03T05:29:28+00:00",
+   "raw": "{\"matches\":[{\"source\":\"left.0\",\"target\":\"right.0\",\"confidence\":0.95,\"rationale\":\"Both columns contain recipe titles.\"},{\"source\":\"left.1\",\"target\":\"right.10\",\"confidence\":0.90,\"rationale\":\"Both list ingredient descriptions.\"},{\"source\":\"left.2\",\"target\":\"right.1\",\"confidence\":0.88,\"rationale\":\"Both indicate number of servings or portions.\"},{\"source\":\"left.3\",\"target\":\"right.3\",\"confidence\":0.92,\"rationale\":\"Both represent preparation time in ISO 8601 duration format.\"},{\"source\":\"left.4\",\"target\":\"right.2\",\"confidence\":0.93,\"rationale\":\"Both are publication dates.\"},{\"source\":\"left.5\",\"target\":\"right.4\",\"confidence\":0.90,\"rationale\":\"Both represent cooking time in ISO 8601 duration format.\"},{\"source\":\"left.6\",\"target\":\"right.5\",\"confidence\":0.90,\"rationale\":\"Both represent total time in ISO 8601 duration format.\"},{\"source\":\"left.7\",\"target\":\"right.7\",\"confidence\":0.88,\"rationale\":\"Both list cuisine types.\"},{\"source\":\"left.8\",\"target\":\"right.6\",\"confidence\":0.85,\"rationale\":\"Both list dish categories or meal types.\"},{\"source\":\"left.9\",\"target\":\"right.9\",\"confidence\":0.80,\"rationale\":\"Both list cooking methods or techniques.\"},{\"source\":\"left.10\",\"target\":\"right.12\",\"confidence\":0.88,\"rationale\":\"Both contain cooking instructions.\"},{\"source\":\"left.11\",\"target\":\"right.16\",\"confidence\":0.90,\"rationale\":\"Both contain author or source names.\"},{\"source\":\"left.12\",\"target\":\"right.13\",\"confidence\":0.92,\"rationale\":\"Both contain average rating scores.\"},{\"source\":\"left.13\",\"target\":\"right.14\",\"confidence\":0.88,\"rationale\":\"Both contain number of ratings or reviews.\"},{\"source\":\"left.14\",\"target\":\"right.6\",\"confidence\":0.80,\"rationale\":\"Both contain dish category (appetizer, entree, etc.).\"},{\"source\":\"left.15\",\"target\":\"right.20\",\"confidence\":0.90,\"rationale\":\"Both contain calorie counts.\"},{\"source\":\"left.16\",\"target\":\"right.15\",\"confidence\":0.92,\"rationale\":\"Both contain total fat amounts.\"},{\"source\":\"left.17\",\"target\":\"right.18\",\"confidence\":0.90,\"rationale\":\"Both contain protein amounts.\"},{\"source\":\"left.19\",\"target\":\"right.19\",\"confidence\":0.88,\"rationale\":\"Both contain unsaturated fat amounts.\"},{\"source\":\"left.20\",\"target\":\"right.18\",\"confidence\":0.85,\"rationale\":\"Both contain trans fat amounts.\"},{\"source\":\"left.21\",\"target\":\"right.21\",\"confidence\":0.90,\"rationale\":\"Both contain fiber amounts.\"},{\"source\":\"left.22\",\"target\":\"right.22\",\"confidence\":0.88,\"rationale\":\"Both contain cholesterol amounts.\"},{\"source\":\"left.23\",\"target\":\"right.23\",\"confidence\":0.90,\"rationale\":\"Both contain carbohydrate amounts.\"},{\"source\":\"left.24\",\"target\":\"right.24\",\"confidence\":0.90,\"rationale\":\"Both contain protein amounts.\"},{\"source\":\"left.25\",\"target\":\"right.25\",\"confidence\":0.88,\"rationale\":\"Both contain sugar amounts.\"},{\"source\":\"left.26\",\"target\":\"right.26\",\"confidence\":0.90,\"rationale\":\"Both contain saturated fat amounts.\"},{\"source\":\"left.27\",\"target\":\"right.27\",\"confidence\":0.88,\"rationale\":\"Both contain sodium amounts.\"}]}",
+   "matches": [
+    {
+     "source": "0",
+     "target": "0",
+     "confidence": 0.95
+    },
+    {
+     "source": "1",
+     "target": "10",
+     "confidence": 0.9
+    },
+    {
+     "source": "10",
+     "target": "12",
+     "confidence": 0.88
+    },
+    {
+     "source": "11",
+     "target": "16",
+     "confidence": 0.9
+    },
+    {
+     "source": "12",
+     "target": "13",
+     "confidence": 0.92
+    },
+    {
+     "source": "13",
+     "target": "14",
+     "confidence": 0.88
+    },
+    {
+     "source": "15",
+     "target": "20",
+     "confidence": 0.9
+    },
+    {
+     "source": "16",
+     "target": "15",
+     "confidence": 0.92
+    },
+    {
+     "source": "17",
+     "target": "18",
+     "confidence": 0.9
+    },
+    {
+     "source": "19",
+     "target": "19",
+     "confidence": 0.88
+    },
+    {
+     "source": "2",
+     "target": "1",
+     "confidence": 0.88
+    },
+    {
+     "source": "21",
+     "target": "21",
+     "confidence": 0.9
+    },
+    {
+     "source": "22",
+     "target": "22",
+     "confidence": 0.88
+    },
+    {
+     "source": "23",
+     "target": "23",
+     "confidence": 0.9
+    },
+    {
+     "source": "24",
+     "target": "24",
+     "confidence": 0.9
+    },
+    {
+     "source": "25",
+     "target": "25",
+     "confidence": 0.88
+    },
+    {
+     "source": "26",
+     "target": "26",
+     "confidence": 0.9
+    },
+    {
+     "source": "27",
+     "target": "27",
+     "confidence": 0.88
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "confidence": 0.92
+    },
+    {
+     "source": "4",
+     "target": "2",
+     "confidence": 0.93
+    },
+    {
+     "source": "5",
+     "target": "4",
+     "confidence": 0.9
+    },
+    {
+     "source": "6",
+     "target": "5",
+     "confidence": 0.9
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "confidence": 0.88
+    },
+    {
+     "source": "8",
+     "target": "6",
+     "confidence": 0.85
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "confidence": 0.8
+    }
+   ],
+   "warnings": [
+    "dropped left.20 -> right.18: column already matched",
+    "dropped left.14 -> right.6: column already matched"
+   ],
+   "tokens": {
+    "prompt_eval_count": 2783,
+    "eval_count": 981,
+    "prompt_eval_duration": 85650000,
+    "eval_duration": 25330262000,
+    "load_duration": 4425300
+   }
+  }
+ }
+}

@@ -1,0 +1,191 @@
+{
+  "id": "university",
+  "description": "Registrar student and enrollment tables aligned to a student information system. Advisor name and the waitlist flag have no counterpart.",
+  "source": {
+    "name": "registrar",
+    "tables": [
+      {
+        "name": "student",
+        "columns": [
+          {
+            "name": "student_id",
+            "type": "int",
+            "description": "Unique student identifier",
+            "samples": ["24001"]
+          },
+          {
+            "name": "first_name",
+            "type": "varchar",
+            "description": "Student given name",
+            "samples": ["Ada"]
+          },
+          {
+            "name": "last_name",
+            "type": "varchar",
+            "description": "Student family name",
+            "samples": ["Lovelace"]
+          },
+          {
+            "name": "date_of_birth",
+            "type": "date",
+            "description": "Date the student was born",
+            "samples": ["1815-12-10"]
+          },
+          {
+            "name": "email",
+            "type": "varchar",
+            "description": "Campus email address",
+            "samples": ["ada@university.edu"]
+          },
+          {
+            "name": "gpa",
+            "type": "decimal",
+            "description": "Cumulative grade point average",
+            "samples": ["3.80"]
+          }
+        ]
+      },
+      {
+        "name": "enrollment",
+        "columns": [
+          {
+            "name": "enrollment_id",
+            "type": "int",
+            "description": "Unique enrollment identifier",
+            "samples": ["88"]
+          },
+          {
+            "name": "student_id",
+            "type": "int",
+            "description": "Student who enrolled",
+            "samples": ["24001"]
+          },
+          {
+            "name": "course_code",
+            "type": "varchar",
+            "description": "Course catalog code",
+            "samples": ["CS101"]
+          },
+          {
+            "name": "term",
+            "type": "varchar",
+            "description": "Academic term of the enrollment",
+            "samples": ["2024F"]
+          },
+          {
+            "name": "grade",
+            "type": "varchar",
+            "description": "Letter grade awarded",
+            "samples": ["A"]
+          }
+        ]
+      }
+    ]
+  },
+  "target": {
+    "name": "sis",
+    "tables": [
+      {
+        "name": "person",
+        "columns": [
+          {
+            "name": "person_id",
+            "type": "int",
+            "description": "Person identifier in the student system",
+            "samples": ["24001"]
+          },
+          {
+            "name": "given_name",
+            "type": "varchar",
+            "description": "Given name",
+            "samples": ["Ada"]
+          },
+          {
+            "name": "family_name",
+            "type": "varchar",
+            "description": "Family name",
+            "samples": ["Lovelace"]
+          },
+          {
+            "name": "birth_date",
+            "type": "date",
+            "description": "Birth date",
+            "samples": ["1815-12-10"]
+          },
+          {
+            "name": "email",
+            "type": "varchar",
+            "description": "Email address",
+            "samples": ["ada@university.edu"]
+          },
+          {
+            "name": "cumulative_gpa",
+            "type": "decimal",
+            "description": "Cumulative GPA on a 4-point scale",
+            "samples": ["3.80"]
+          },
+          {
+            "name": "advisor_name",
+            "type": "varchar",
+            "description": "Name of the assigned academic advisor",
+            "samples": ["Charles Babbage"]
+          }
+        ]
+      },
+      {
+        "name": "registration",
+        "columns": [
+          {
+            "name": "registration_id",
+            "type": "int",
+            "description": "Registration record identifier",
+            "samples": ["88"]
+          },
+          {
+            "name": "person_id",
+            "type": "int",
+            "description": "Person this registration belongs to",
+            "samples": ["24001"]
+          },
+          {
+            "name": "course_number",
+            "type": "varchar",
+            "description": "Catalog number of the course",
+            "samples": ["CS101"]
+          },
+          {
+            "name": "academic_term",
+            "type": "varchar",
+            "description": "Term code",
+            "samples": ["2024F"]
+          },
+          {
+            "name": "letter_grade",
+            "type": "varchar",
+            "description": "Final letter grade",
+            "samples": ["A"]
+          },
+          {
+            "name": "waitlisted",
+            "type": "boolean",
+            "description": "Whether the student is still on the waitlist",
+            "samples": ["false"]
+          }
+        ]
+      }
+    ]
+  },
+  "matches": [
+    {"source": "student.student_id", "target": "person.person_id"},
+    {"source": "student.first_name", "target": "person.given_name"},
+    {"source": "student.last_name", "target": "person.family_name"},
+    {"source": "student.date_of_birth", "target": "person.birth_date"},
+    {"source": "student.email", "target": "person.email"},
+    {"source": "student.gpa", "target": "person.cumulative_gpa"},
+    {"source": "enrollment.enrollment_id", "target": "registration.registration_id"},
+    {"source": "enrollment.student_id", "target": "registration.person_id"},
+    {"source": "enrollment.course_code", "target": "registration.course_number"},
+    {"source": "enrollment.term", "target": "registration.academic_term"},
+    {"source": "enrollment.grade", "target": "registration.letter_grade"}
+  ]
+}
